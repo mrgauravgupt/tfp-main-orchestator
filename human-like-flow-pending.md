@@ -1,11 +1,51 @@
 # Human-like E2E flow tracker
 
-Updated: 21 November 2026. The original matrix was reconciled on 19 November 2026 at 23:55:58 IST.
+Updated: 1 December 2026. The original matrix was reconciled on 19 November 2026 at 23:55:58 IST.
 
 For pending release tasks, CI/tooling fixes, the twelve production settings and
 host commissioning, use the [web readiness checklist](web-readiness-checklist.md).
 This file continues to own the source-specific journey execution record; the
 canonical use-case ledger continues to own requirements and implementation status.
+
+<!-- locale-ssot:start -->
+<a id="locale-ssot-20261201"></a>
+## ✅ Locale persistence, cache isolation and RTL cards — 1 December
+
+Final app/harness `563cd068bea0f1d9263ac6328815e49ab1879382` passed the two
+affected existing journeys across the three supported web projects. This is
+**6/6 leaves, zero failures/skips/retries, three exact read-only profile DB
+receipts and 36 captures**. Saved language, region and compatibility locale are
+checked through the existing typed persistence owner; no DB mutation shortcut.
+
+| Existing journey | Chromium | Firefox | Mobile Chromium |
+| --- | --- | --- | --- |
+| WEB-E2E-PUB-032 — anonymous language/market save, preserved query, reload/navigation, cancellation and unsupported-market recovery | ✅ Passed | ✅ Passed | ✅ Passed |
+| WEB-E2E-PUB-026 — Arabic member preference save, restored event draft, real cover upload/publication, reload/search and text/action geometry | ✅ Passed | ✅ Passed | ✅ Passed |
+
+Evidence: `/Users/hexa/.codex/artifacts/tfp-locale-ssot-20261201-vwtq85ta`.
+`locale-final-browser-reconciliation.json` validates the final child/context,
+actual leaf diagnostics, three-field receipts and all captures against the
+canonical owners. `api-proof-locale-a4/executed-api.json` records 106/106 selected
+API methods; admin lower-level sources remain not-run. The final canonical
+strict-human guard passes 90/90 and its CLI, without a policy exemption.
+All six leaves have empty console/page/request/server error arrays.
+
+The [locale implementation and results record](tfpphotographers/docs/operations/LOCALE_DETECTION_AND_SSOT_2026_12_01.md)
+owns shared resolver/cookie/timezone/cache changes and the reproduced tablet
+RTL collision. The compiled layout correction passed 42 focused samples,
+including English/Arabic and all four result types. The final owned install was
+aligned with the frozen lockfile before the final source proof. The preceding
+2f32306ea pass used an older installed Astro and does not replace this final run.
+Original private-provider setup, Python path, disk/model-cache, guard and layout
+driver failures remain separate. The November temporary locale receipts were
+already absent at resumption; their bytes are not reconstructed or claimed kept.
+
+Only the admitted new TEST cluster was reset. Four final DB dumps, preceding
+attempt dumps/media and cluster data remain. Owned services and PG15566 are
+stopped; manual FE3000/API4000 retain original healthy PIDs. Admin/email remain
+deferred, native is Phase 2, and broader acceptance/host/operator gates remain
+open. No full suite, production deployment, purchase or credential change.
+<!-- locale-ssot:end -->
 
 <!-- local-policy-timezones:start -->
 <a id="local-policy-timezones-20261121"></a>

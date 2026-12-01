@@ -1,6 +1,6 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
-**Reviewed and implemented locally: 20–21 November 2026 (IST). Phase 1: web. Phase 2: native mobile.**
+**Latest scoped follow-up: 1 December 2026 (IST). Original review: 20–21 November 2026. Phase 1: web. Phase 2: native mobile.**
 
 This is the work checklist for a defensible web release, not a promise of zero
 future bugs. It separates confirmed tooling/configuration problems, uncompleted
@@ -22,6 +22,33 @@ domain/API coverage is distinguished from missing strict-human execution.
 - **Per-journey execution status, deferred titles and original attempts:** [human-like-flow-pending.md](human-like-flow-pending.md).
 - **Providers, secure configuration and operator inputs:** the [provider inventory](tfpphotographers/docs/operations/PROVIDER_AND_SERVICE_INVENTORY.md).
 - **This file:** remaining release tasks and acceptance evidence. It does not replace those owners or maintain another set of per-case pass/fail results. Update the journey tracker first when a flow completes, then link its actual receipt here.
+
+<!-- locale-ssot:start -->
+## ✅ Locale detection and SSOT follow-up — 1 December
+
+- [x] **Unify locale preference handling.** Shared weighted language negotiation,
+  canonical/legacy cookie validation and timezone validation now serve web/API/
+  i18n adapters. API cookies are parsed before request context. Failed member
+  saves retain previous preferences; partial updates preserve the other axis.
+- [x] **Isolate localized public API caches.** Existing keys include resolved
+  language/region; response variation includes Cookie. List/detail/global
+  responses reuse the configured header and authentication owners.
+- [x] **Fix the reproduced RTL result-card collision.** The shared search-context
+  card uses a natural action column, existing design tokens and logical padding.
+  The reusable strict-human check reads real locator rectangles and verifies the
+  tablet boundary; no forced interaction or guard exception was introduced.
+
+Final source `563cd068b` has passing affected-only API, browser and compiled
+layout proof after a frozen offline install aligned actual packages with the
+lockfile. Exact source-specific totals and original attempts are in the
+[journey tracker](human-like-flow-pending.md#locale-ssot-20261201) and
+[implementation/results record](tfpphotographers/docs/operations/LOCALE_DETECTION_AND_SSOT_2026_12_01.md).
+Storage URLs/adapters, moderation, checksums and evidence/retention owners remain
+intact. Existing manual data/services are preserved; owned test resources are
+closed with snapshots retained. No full suite or production deployment occurred.
+This closes the locale subset; linguistic review, broader accessibility/browser
+acceptance, admin/email deferrals and host/operator release gates remain open.
+<!-- locale-ssot:end -->
 
 ## ✅ Local request, event-date and token follow-up — 21 November
 
@@ -78,6 +105,7 @@ still reports **12 deferred settings**; no full release certificate is claimed.
 | Scoped hosted-CI checkout access | An approved contents-read-only credential for the private auxiliary repositories is still needed. Existing broad personal credentials must not be copied into Actions. Then run the affected hosted workflow. |
 | Legal/contact, alert and recovery decisions | The six legal values in section 5 need real operator approval, plus the intended contacts/alert recipient and go-live decision. Engineering defaults cannot supply this authority. |
 | Historical credential retirement | Explicitly deferred by the operator. Preserve the recorded findings and validate every consumer before any future approved replacement/retirement. |
+| Dated dependency-patch reviews | The checked-in local patch policy still expires Deepmerge on 24 November 2026 and Picomatch on 2 December 2026. The Deepmerge review is overdue as of this follow-up. Complete the current advisory/consumer/installed-byte and regression review before any extension; the locale fixes and lock-aligned install do not renew these release exceptions. No exception deadline was changed here. |
 | Broader web acceptance evidence | Performance/capacity, real assistive technology/zoom, priority-locale/long-copy, remaining date/deadline boundaries, supported-browser promises, recovery and artifact-access checks remain uncompleted proof. The specific event venue/DST and Origin/cookie checks above now pass; those scoped successes do not certify the broader areas. |
 | Host and deployed-artifact commissioning | Configure the six technical values, private services/TLS/network controls, final artifact/restart/rollback, real edge/B2/moderation access, backup/audit schedules and restore, telemetry/alert delivery, public indexing and measured load on the authorized host. Existing providers are already inventoried. |
 | Complete current-source matrix and deployed-target certificate | Deferred under the explicit affected-only/no-deploy instruction. Do not start a full suite, weaken release gates or splice earlier passing leaves into a new certificate. |
@@ -252,7 +280,7 @@ requirement of this release.
 - [ ] **Measure production-like web performance and capacity.** First repair authenticated measurement above, then record page weight, loading/rendering timings and responsiveness for representative public/member pages. Check concurrent browsing/uploads, database/outbox backlog and recovery on the chosen host. No capacity or worldwide latency guarantee follows from local functional passes.
 - [ ] **Confirm the browser support promise.** Safari/WebKit and real iPhone Safari are not executable projects in the current matrix. If Safari is a Phase 1 target, add/run the appropriate web verification and document actual engine/device results; desktop Chromium emulation is insufficient. Native app work remains Phase 2. Do not advertise other browsers as tested without their evidence.
 - [ ] **Complete a focused assistive-technology review.** Existing keyboard/modal and responsive checks passed at their scopes. Verify representative forms, errors, navigation and reporting with a real screen reader and browser zoom; retain contrast/focus/overflow findings and fix confirmed problems. Do not call the existing visual scan full accessibility certification.
-- [ ] **Review priority public locales and legal/contact copy.** Existing catalog/schema/RTL checks are useful but do not prove linguistic accuracy in every supported language. Record reviewed languages, long-copy behavior and approved legal text; avoid treating translation inventory counts as human language approval.
+- [ ] **Review priority public locales and legal/contact copy.** Existing catalog/schema/RTL checks are useful but do not prove linguistic accuracy in every supported language. The 1 December locale/cookie/partial-save and sampled Arabic layout subset above now passes; it does not certify all translations. Record reviewed languages, long-copy behavior and approved legal text; avoid treating translation inventory counts as human language approval.
 - [x] **Close the reproduced event venue/DST and token-control gaps locally.** The expanded existing event journey passes in all three admitted browsers with exact UTC/zone DB readback, replacement image content, public date/search retrieval and sign-in size/modal focus. Seven real PostgreSQL/HTTP event cases also prove both DST-fold instants, unchanged seconds, active edits, invalid dates and zone fallback preservation. This closes that event subset; broader deadline/timezone and real AT/zoom acceptance remain open.
 - [ ] **Close the historical credential-exposure gate after explicit operator authorization.** The [security record](tfpphotographers/docs/operations/DEPENDENCY_SECURITY_FOLLOWUP_2026_11_18.md#historical-credential-findings--operator-approval-required) retains 47 historical entries, with 28 configuration matches across 13 names; these are not counts of distinct active keys. The user deferred rotation/retirement. Review actual key ownership/consumers and validate replacements before any approved retirement; no revocation, history rewrite or suppression is authorized by this file. A host purchase does not resolve this gate.
 
