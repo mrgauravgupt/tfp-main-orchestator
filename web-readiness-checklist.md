@@ -1,5 +1,7 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+> 1 December follow-up: [local archive/container and cleanup results](tfpphotographers/docs/operations/LOCAL_BUILD_CLEANUP_AND_MAIN_2026_12_01.md). Clean archive build and isolated Docker operational checks passed; earlier failures and deferred target/business gates remain separate.
+
 **Latest scoped follow-up: 1 December 2026 (IST). Original review: 20–21 November 2026. Phase 1: web. Phase 2: native mobile.**
 
 This is the work checklist for a defensible web release, not a promise of zero

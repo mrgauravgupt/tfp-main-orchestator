@@ -1,5 +1,7 @@
 # Workspace-Wide Agent Notes
 
+> **Mobile Testing Rule:** For local mobile testing, use only **one latest simulator/emulator** (`android-35` on Android, `iOS 26.5` on iOS); do not create or retain multiple older OS images or duplicate clones.
+
 ## Production handoff and supported UI fixes — 17 November 2026
 
 The canonical [provider inventory ownership table](tfpphotographers/docs/operations/PROVIDER_AND_SERVICE_INVENTORY.md#production-inputs-and-setup-ownership--17-november-2026)
@@ -118,6 +120,49 @@ and source manifests are under `/private/tmp/tfp-providers-live-20261116-aOBYuHE
 The report distinguishes final-source provider proof, focused tests and the older
 preview's render-only browser smoke. Feature branches were published; no production
 deployment, route/policy change, key rotation or scheduled job occurred.
+
+## Upload recovery and payment/telemetry fixes — 15 November 2026
+
+Local product candidate `004a0b8c3` on `codex/cloudflare-upload-cache-20261115`
+supersedes the earlier upload candidate below. Read the
+[recovery and policy runbook](tfpphotographers/docs/operations/UPLOAD_RECOVERY_AND_POLICY_2026_11_15.md)
+before changing completion, payment signals or contract diagnostics. Completion
+retains private bytes through commit, retries the same intent, enqueues moderation
+once, and records cleanup debt transactionally on completion/expiry. Evidence
+ownership, holds, attribution and retention stay with their existing owners.
+Payment destinations and completion retry policy each have one shared owner;
+contract failures report static identifiers/issue codes without rejected payloads.
+
+Final normal compiled preview uses web 3125, API 4125, Worker 8895 and loopback
+MinIO 9215. Only the fresh `tfp_recovery_test_20261115t143900` and matching shadow
+database belong to this task. Runtime bindings, source pins, original failures,
+passing receipts and process identities are private under
+`/private/tmp/tfp-recovery-20261115-SpPT1zLJ`. Fault injection was removed from
+the final preview; synthetic moderation remains disabled/noop. The runbook records
+the full-suite and incremental evidence boundaries, browser recovery and actual
+application-handler payment control. Do not reset other databases or restart
+other previews. No source push, production activation or schedule occurred.
+
+## Cloudflare upload and cache implementation — 15 November 2026
+
+Read the [edge upload and cache runbook](tfpphotographers/docs/operations/CLOUDFLARE_UPLOAD_AND_CACHE.md)
+before changing upload transport, CDN caching or edge attribution. The opt-in
+Worker streams API-authorized private originals to B2, supplies independently
+observed IP/location and checksum receipts, and retains the existing evidence
+and cleanup owners. Public versioned renditions use the shared cache policy;
+signed/private/session responses and nonce-bearing HTML remain excluded.
+Production defaults stay on API ingress until the host, real B2 and scoped
+Cloudflare route/purge checks pass. Provider procurement still belongs to the
+inventory below. Actual local validation scopes are recorded in the runbook.
+
+Local product candidate `39f5d0d7` is on
+`codex/cloudflare-upload-cache-20261115`. Its compiled preview uses web 3115,
+API 4115, Worker 8795 and loopback MinIO 9115, with moderation disabled/noop
+only for this owned fixture. Runtime bindings, process identities, original
+failures and passing receipts are private under
+`/private/tmp/tfp-edge-upload-20261115-9sytc3ky`. Use the runbook's database
+identities and evidence limits; do not reset other databases or restart other
+local services. No source push, production activation or scheduled job occurred.
 
 ## Provider and hosting decisions — 10 November 2026
 

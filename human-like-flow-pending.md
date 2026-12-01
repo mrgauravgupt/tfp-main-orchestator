@@ -1,5 +1,7 @@
 # Human-like E2E flow tracker
 
+> 1 December follow-up: [local archive/container and cleanup results](tfpphotographers/docs/operations/LOCAL_BUILD_CLEANUP_AND_MAIN_2026_12_01.md). Clean archive build and isolated Docker operational checks passed; earlier failures and deferred target/business gates remain separate.
+
 Updated: 1 December 2026. The original matrix was reconciled on 19 November 2026 at 23:55:58 IST.
 
 For pending release tasks, CI/tooling fixes, the twelve production settings and
