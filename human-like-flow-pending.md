@@ -7,6 +7,44 @@ host commissioning, use the [web readiness checklist](web-readiness-checklist.md
 This file continues to own the source-specific journey execution record; the
 canonical use-case ledger continues to own requirements and implementation status.
 
+<a id="uat-readiness-20261201"></a>
+## ✅ UAT audit and shared UI follow-up — 1 December
+
+Final application/harness `13fc292347efb812c953763af1535dea84903597`
+passed the affected declarations below. **6/6 leaves, zero failures/skips/retries,
+36 captures, and empty console/page/request/server diagnostics**. The canonical
+guard remains unchanged. These readonly cases require no UI DB receipt; the
+separate final **46-method API selection** verifies exact locale persistence,
+upload attribution/integrity/evidence cleanup and observability bootstrap.
+
+| Existing declaration / canonical case IDs | Chromium | Firefox | Mobile Chromium |
+| --- | --- | --- | --- |
+| Public home/discovery/search/navigation — PUB-001/002/004, including shared narrow card geometry | ✅ Passed | ✅ Passed | ✅ Passed |
+| Anonymous member-route gates, member create hub and ordinary-member contest restriction — PUB-031 | ✅ Passed | ✅ Passed | ✅ Passed |
+
+Evidence: `/Users/hexa/.codex/artifacts/tfp-uat-readiness-20261201-xv2243on`.
+`browser-matrix-a3`, `api-proof-final-ssot` and
+`final-ssot-browser-reconciliation.json` bind actual leaves/context/receipts to
+that source. Earlier 530fbcb72/5d8b23617 matrices remain separate and are never
+restamped. The subsequent packaging-only archive correction does not change
+application sources or turn this partial matrix into a full release certificate.
+
+The [UAT implementation/readiness record](tfpphotographers/docs/operations/UAT_READINESS_AND_UI_2026_12_01.md)
+records the audit fixes, withdrawn patches/current pins, reporter redaction,
+shared Sentry validation and actual compiled checks: **36 home layout samples,
+nine member pages, five quota states**, plus three public/two local TEST member
+performance pages. Actual delivered OTP is not claimed. The UAT doctor passes;
+production retains its twelve deferred settings.
+
+The current source archive includes active patch payloads and canonical build
+entrypoints. A fresh archive reinstall/rebuild is not-run due local disk admission
+(roughly 255 MiB free); final Docker image proof is also unproven because the
+existing daemon is unresponsive. These are explicit verification limits.
+Existing databases/evidence/manual services are preserved. No full suite,
+deployment, credential change or schedule occurred; admin/email/native UI remain
+deferred. Continue the remaining checklist scope without replaying passed cases
+unless a new change or failure justifies it.
+
 <!-- locale-ssot:start -->
 <a id="locale-ssot-20261201"></a>
 ## ✅ Locale persistence, cache isolation and RTL cards — 1 December

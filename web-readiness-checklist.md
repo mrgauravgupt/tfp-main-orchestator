@@ -24,6 +24,47 @@ domain/API coverage is distinguished from missing strict-human execution.
 - **This file:** remaining release tasks and acceptance evidence. It does not replace those owners or maintain another set of per-case pass/fail results. Update the journey tracker first when a flow completes, then link its actual receipt here.
 
 <!-- locale-ssot:start -->
+## ✅ UAT candidate, shared UI and audit follow-up — 1 December
+
+The [UAT readiness and UI record](tfpphotographers/docs/operations/UAT_READINESS_AND_UI_2026_12_01.md)
+owns the current changes, source-specific results and limitations. Application/
+harness `13fc292347efb812c953763af1535dea84903597` passed **46 focused API
+methods and six human-like leaves** across Chromium, Firefox and mobile Chromium,
+with zero retries/skips and 36 verified captures. Only two affected declarations
+(PUB-001/002/004 and PUB-031) ran; this is not the full member matrix.
+
+- [x] Fail closed on failed/error/incomplete dependency audits; remove withdrawn
+  Deepmerge/Picomatch patch/waiver/date clutter; use current compatible Glob and
+  cross-spawn pins. The final production audit has zero advisories/exceptions.
+- [x] Reject error/non-HTML/wrong-page performance scores and reuse shared URL/
+  credential redaction. Five reporter contracts pass. Actual compiled measurements
+  cover three public and two member pages; anonymous protected navigation is
+  Not measured. The member session is a local TEST bridge, not delivered email.
+- [x] Fix homepage badge wrapping/tiny phone-only text/duplicate icon and the
+  misleading zero-of-zero creation quota. **36 compiled layout samples**, nine
+  member pages and five controlled quota states passed. English/Arabic/German
+  samples are layout checks, not translation approval.
+- [x] Share the Sentry DSN validator between runtime and doctor, including IPv6
+  loopback rejection; retain the existing localization owner and strict parser
+  guards. Sixteen doctor and ten shared observability methods pass.
+- [x] Validate UAT configuration: **zero doctor findings**. Production still has
+  exactly the canonical twelve DB/service/legal settings below. Existing keys,
+  provider setup and credentials remain untouched.
+- [x] Deliver active pnpm patch payloads in the existing UAT archive and validate
+  actual bytes plus omission rejection. A private source archive/manifest is ready.
+- [ ] **Clean archive reinstall/rebuild:** not started because local free disk
+  fell to roughly 255 MiB, below the 1 GiB admission budget. The workspace build
+  passed; it is separate proof. Preserve data/evidence while restoring capacity.
+- [ ] **Final container proof:** existing Docker info/socket probes timed out;
+  its workloads were not restarted. UAT's systemd path does not require Docker.
+
+Full workspace types/build, architecture and affected lint passed at their
+recorded scopes. The unchanged canonical human guard passes 90/90. The report
+retains all earlier candidate/failure boundaries, including the 320px correction,
+the new registry advisories and the archive payload omission. No production/UAT
+deployment, credentials/keys change, paid plan or schedule occurred. Admin,
+delivered-email and native UI acceptance remain deferred.
+
 ## ✅ Locale detection and SSOT follow-up — 1 December
 
 - [x] **Unify locale preference handling.** Shared weighted language negotiation,
@@ -105,8 +146,7 @@ still reports **12 deferred settings**; no full release certificate is claimed.
 | Scoped hosted-CI checkout access | An approved contents-read-only credential for the private auxiliary repositories is still needed. Existing broad personal credentials must not be copied into Actions. Then run the affected hosted workflow. |
 | Legal/contact, alert and recovery decisions | The six legal values in section 5 need real operator approval, plus the intended contacts/alert recipient and go-live decision. Engineering defaults cannot supply this authority. |
 | Historical credential retirement | Explicitly deferred by the operator. Preserve the recorded findings and validate every consumer before any future approved replacement/retirement. |
-| Dated dependency-patch reviews | The checked-in local patch policy still expires Deepmerge on 24 November 2026 and Picomatch on 2 December 2026. The Deepmerge review is overdue as of this follow-up. Complete the current advisory/consumer/installed-byte and regression review before any extension; the locale fixes and lock-aligned install do not renew these release exceptions. No exception deadline was changed here. |
-| Broader web acceptance evidence | Performance/capacity, real assistive technology/zoom, priority-locale/long-copy, remaining date/deadline boundaries, supported-browser promises, recovery and artifact-access checks remain uncompleted proof. The specific event venue/DST and Origin/cookie checks above now pass; those scoped successes do not certify the broader areas. |
+| Broader web acceptance evidence | Target performance/capacity, real assistive technology/zoom, linguistic review, remaining date/deadline boundaries, supported-browser promises, recovery and artifact-access checks remain uncompleted proof. Local compiled performance and sampled long-copy/layout checks now pass at the scopes above. The specific event venue/DST and Origin/cookie checks above now pass; those scoped successes do not certify the broader areas. |
 | Host and deployed-artifact commissioning | Configure the six technical values, private services/TLS/network controls, final artifact/restart/rollback, real edge/B2/moderation access, backup/audit schedules and restore, telemetry/alert delivery, public indexing and measured load on the authorized host. Existing providers are already inventoried. |
 | Complete current-source matrix and deployed-target certificate | Deferred under the explicit affected-only/no-deploy instruction. Do not start a full suite, weaken release gates or splice earlier passing leaves into a new certificate. |
 
@@ -207,7 +247,7 @@ reports the same 12 settings. No purchase, paid upgrade or deployment occurred.
 - [x] **Repair moderation/autofix CI database bindings.** The workflow now supplies the canonical admin role, owner, password and shadow URL matching its Postgres service. The owned local database bootstrap and actual API/regression execution passed. A hosted run of this changed workflow is still unverified; do not replace the retained failed run with a green claim.
 - [ ] **Complete secure CI repository access.** The existing Geoapify key is now bound as `GEOAPIFY_API_KEY`; `TFP_CI_OPENROUTER_API_KEY` already exists. `TFP_CROSS_REPO_READ_TOKEN` remains absent. The private user-owned repository has no organization/environment credential supplying it. Provide approved contents-read-only access to the existing AI/image repositories; do not copy the broad personal local credential into Actions. Real auxiliary checkouts and hosted browser execution remain the acceptance gate.
 - [x] **Replace unsupported paid Dependency Review.** Every PR retains the supported whole production-tree vulnerability audit, frozen install, installed-byte safeguards and Gitleaks. The unsupported duplicate paid action is removed. This does not claim differential/license review. Local frozen-install checks and production audit passed; no purchase or paid feature activation occurred.
-- [x] **Repair OTP-compatible authenticated performance tooling.** Use a private `--storage-state` exported after normal OTP login, read-only `/auth/me` verification and redacted failures. Two actual HTTP/cookie/private-file methods passed; the anonymous two-page CLI smoke ran successfully. Real authenticated measurements remain deferred with delivered email and are not claimed from those component tests.
+- [x] **Repair OTP-compatible authenticated performance tooling.** Use a private `--storage-state` exported after normal OTP login, read-only `/auth/me` verification and redacted failures. Two actual HTTP/cookie/private-file methods passed; the anonymous two-page CLI smoke ran successfully. Normal delivered-OTP and deployed member measurements remain deferred. The 1 December local TEST member measurements above are separately labelled and do not prove email delivery.
 - [x] **Review dated dependency safeguards.** The primary Deepmerge/Picomatch advisories are withdrawn; conservative patches and installed-byte safeguards remain. Effect is centrally pinned to the fixed 3.22.1 patch. Frozen-install safeguards passed 6/6 and the production audit passed. Deepmerge **24 November** and Picomatch **2 December** review dates remain unchanged; review again if launch crosses them.
 
 Actual sources, commands, original failures, provider-binding scope and receipts
@@ -277,7 +317,7 @@ requirement of this release.
 
 ## 🔍 3. Additional confidence checks — uncompleted proof, not confirmed defects
 
-- [ ] **Measure production-like web performance and capacity.** First repair authenticated measurement above, then record page weight, loading/rendering timings and responsiveness for representative public/member pages. Check concurrent browsing/uploads, database/outbox backlog and recovery on the chosen host. No capacity or worldwide latency guarantee follows from local functional passes.
+- [ ] **Measure target web performance and capacity.** The repaired reporter and local compiled public/member measurements are recorded above. On the chosen target, record page weight, loading/rendering timings and responsiveness for representative pages. Check concurrent browsing/uploads, database/outbox backlog and recovery on the chosen host. No capacity or worldwide latency guarantee follows from local functional passes.
 - [ ] **Confirm the browser support promise.** Safari/WebKit and real iPhone Safari are not executable projects in the current matrix. If Safari is a Phase 1 target, add/run the appropriate web verification and document actual engine/device results; desktop Chromium emulation is insufficient. Native app work remains Phase 2. Do not advertise other browsers as tested without their evidence.
 - [ ] **Complete a focused assistive-technology review.** Existing keyboard/modal and responsive checks passed at their scopes. Verify representative forms, errors, navigation and reporting with a real screen reader and browser zoom; retain contrast/focus/overflow findings and fix confirmed problems. Do not call the existing visual scan full accessibility certification.
 - [ ] **Review priority public locales and legal/contact copy.** Existing catalog/schema/RTL checks are useful but do not prove linguistic accuracy in every supported language. The 1 December locale/cookie/partial-save and sampled Arabic layout subset above now passes; it does not certify all translations. Record reviewed languages, long-copy behavior and approved legal text; avoid treating translation inventory counts as human language approval.
@@ -303,7 +343,7 @@ Cloudflare, OpenRouter, Sentry, Axiom and Resend accounts remain the starting po
 
 ## 📝 5. All 12 unresolved production settings
 
-Verified by the current local `doctor.mjs --target production --strict` output.
+Verified again on 1 December by local `doctor.mjs --target production --strict`; the UAT profile independently has zero findings.
 The [provider inventory ownership table](tfpphotographers/docs/operations/PROVIDER_AND_SERVICE_INVENTORY.md#production-inputs-and-setup-ownership--17-november-2026)
 remains the canonical configuration handoff; this table lists the pending values
 without copying their secrets.
@@ -533,7 +573,7 @@ legal approvals, scoped repository access, retention acceptance and go-live
 authority. No production deployment is authorized.
 
 1. **Reconcile scope before adding tests.** Work through section 6 item 1 using actual UI behavior and existing canonical cases, including the concrete public-user scenarios in section 8. Classify coverage and existing proof, preserve the admin/email deferrals and native Phase 2 boundary, and identify only genuinely missing assertions/branches. Decide the final supported web browser scope explicitly.
-2. **Repair prerequisites and add the missing checks.** Address section 1's confirmed CI/performance-tool issues and dependency review dates. Extend existing tests/helpers for section 6 items 2–7 and the section 8 scenarios where evidence is missing; follow section 8's risk order and reuse instructions. Keep security/adversarial/concurrency tests at their appropriate layer; no duplicate storage, logging, upload or coverage implementation. Account bindings/credential changes still follow their separate authorization boundaries.
+2. **Repair prerequisites and add the missing checks.** Address remaining approved CI access and target performance checks; use the current advisory audit and compatibility pins. The withdrawn patch/date-policy work is closed by the 1 December record. Extend existing tests/helpers for section 6 items 2–7 and the section 8 scenarios where evidence is missing; follow section 8's risk order and reuse instructions. Keep security/adversarial/concurrency tests at their appropriate layer; no duplicate storage, logging, upload or coverage implementation. Account bindings/credential changes still follow their separate authorization boundaries.
 3. **Run focused local proof once per meaningful change.** Use fresh owned TEST/shadow resources and unused ports, restore retained checkout dependencies if needed, and check disk/provider readiness. Execute affected API/PostgreSQL/contract checks and strict human journeys across the supported browsers. Inspect actual UI captures, exact DB receipts, negative outcomes and diagnostics. Fix confirmed defects; preserve failed attempts and stop unchanged automatic retry loops.
 4. **Freeze the affected local candidate.** Review the complete scoped diff and affected consumers; run the required affected types/lint/build/guard/inventory and compatible lower-level proof. Execute only the impacted journeys under the latest user instruction; the complete member-browser matrix remains explicitly deferred in section 2. Record the exact source, selected declarations, environment, zero-retry leaf totals and original receipts. Prior source-specific successes remain historical; do not splice them into a new certificate.
 5. **Commission and verify targets only when authorized.** Meet section 6 item 8 first, then complete section 4's host/network/provider/backup work and the target-dependent security, maintenance and SEO checks. Keep the strict production doctor, same-source deployed identity and release verifier fail-closed. No production deployment, public Worker activation, account purchase or schedule installation is authorized now.
