@@ -1,5 +1,8 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+> 2 December: [provider ports and moderation fixes](tfpphotographers/docs/operations/PROVIDER_PORTS_AND_MODERATION_2026_12_02.md) records normalized provider signals, optional in-house gateway integration, fail-closed response handling and affected local results. Default runtime provider remains unchanged; host/legal/deferred acceptance gates remain open.
+
+
 > 1 December follow-up: [local archive/container and cleanup results](tfpphotographers/docs/operations/LOCAL_BUILD_CLEANUP_AND_MAIN_2026_12_01.md). Clean archive build and isolated Docker operational checks passed; earlier failures and deferred target/business gates remain separate.
 
 **Latest scoped follow-up: 1 December 2026 (IST). Original review: 20–21 November 2026. Phase 1: web. Phase 2: native mobile.**
