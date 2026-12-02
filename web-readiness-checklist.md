@@ -904,3 +904,69 @@ No reset,max5 maintained,review website remains running.
 
 Full source/licence and actual-result record:
 `tfpphotographers/docs/operations/CURATED_HUMAN_E2E_2026_12_02.md`.
+
+## UAT checkpoint — 2 December: authorized reset and real-mail execution
+
+- [x] Deploy product main `18615da3` to UAT only; API/Web health and readiness passed.
+- [x] Preserve pre-reset UAT PostgreSQL dump and checksum, then hard reset UAT with migrations and **no seed**.
+- [x] Provision only approved operator administrator; baseline one user, zero business content/media.
+- [x] Disable target seed-login and remove actor preparation from the human-target launcher.
+- [x] Validate affected target harness: 29 contracts, TypeScript, lint, shell syntax and strict-human guard.
+- [ ] Finish seven selected curated corpus/media Chromium declarations with actual delivered Gmail OTP, normal moderation and max five opportunity images. Run is active; no terminal/all-browser pass claimed.
+- [ ] Review actual UAT failures and exact persisted/image evidence, then record final scope.
+
+Details: [UAT curated human run](tfpphotographers/docs/operations/UAT_CURATED_HUMAN_RUN_2026_12_02.md). Local review data/site remain unchanged; production excluded.
+
+### UAT receipt-source correction and session reuse review
+
+- [x] Retain Gemini's per-test owner session reuse and separate guest readback; correct two invalid type imports.
+- [x] Fix DB receipt source attribution through validated frozen context; keep exact source rejection and record deployed/harness identities separately.
+- [x] Reject invalid/empty resume suffixes; retain all original failed reports.
+- [x] 20 focused tests, Playwright TypeScript, lint, strict-human guard and actual UAT read-only CLI receipt passed.
+- [ ] Rerun remaining browser coverage using only independently verified completed-prefix boundaries. Historical `7`/`3` start indexes are not accepted solely from row counts.
+- [ ] Reconcile the six failed resumed cases with new actual browser results; no current full-UAT certificate.
+
+See [UAT execution and correction record](tfpphotographers/docs/operations/UAT_CURATED_HUMAN_RUN_2026_12_02.md).
+
+### Pending-only UAT continuation dispatched
+
+- [x] Verified completed prefixes from original exact receipts and visual actions: opportunities 0–6; events 0–2.
+- [x] Started six failed/pending declarations with session reuse, one Chromium worker, zero retries and independent evidence directory `chromium-session-source-fix`.
+- [x] Collected terminal results and fixed the observed continuation failures; see the 3 December completion record below. Creator catalog stayed excluded and original failures remain preserved.
+- [x] Completed six genuine OTP authentications; the subsequent saved-session-only resume requested no more OTPs. No auth bypass or DB reset.
+
+### Record-aware UAT resume and actor reuse
+
+- [x] Stop the duplicate-producing runner and retain actual failed/interrupted/not-run leaves.
+- [x] Bind scenario recovery to existing owner/title/route and input-image hashes; refuse ambiguous create retries.
+- [x] Adopt twenty saved scenario records from read-only UAT inventory; preserve all earlier duplicates and evidence.
+- [x] Reuse six existing core actors; initially configured only UAT monthly/active limits to six with a private rollback copy; the later fixed-roster allowance is opportunities 20/events 12 as recorded below. Production unchanged.
+- [x] Focused journal regression, TypeScript, lint, strict-human policy and service health checks passed.
+- [x] Collected `chromium-record-resume` results and subsequent focused passes; original outcomes are retained. This is not an all-browser/full-suite UAT certificate.
+- [ ] Chat/blocking flows remain a separate coverage scope; this six-case continuation does not certify them.
+
+### Six-user authentication gate and safe parallel plan
+
+- [x] Selected exactly six runtime actors including administrator and required preserved-record owners; no ownership transfers.
+- [x] Added genuine Chromium profile persistence, exact username checks, actor leasing and retained diagnostics/evidence; no auth-state injection.
+- [x] Added a six-OTP authentication gate, with real automatic TOTP entry for admin MFA. Business work waits for all six profiles.
+- [x] Implemented two independent canonical child lanes with separate journals/OTP channels, conflict-safe merge and a prerequisite-gated dependent engagement stage.
+- [x] Fixed draft restoration overwriting server-owned media keys; regression passed and source `6fb0970a` deployed only to UAT. Health/readiness passed, no reset/seed.
+- [x] Configured ordinary UAT quotas for the fixed roster (opportunities 20 monthly/active; events 12 monthly/active). Production unchanged.
+- [x] 193 harness checks, browser profile/draft regressions, resume and lane tests, types/lint/guard passed.
+- [x] Completed six actual UAT authentications; saved profiles were subsequently reopened and verified with no additional OTP requests.
+- [x] Finished the selected pending catalogue/all-reject and dependent engagement checks; actual attempt results and retained failures are recorded below.
+
+### Pending-only UAT completion — 3 December 2026
+
+- [x] Fixed checkpoint composition: enforced read-only SQL closes before B2 byte verification; shared bounded deadlines preserve all exact checks.
+- [x] Pending opportunity suffix 10–22 passed: 52 exact DB/storage receipts and 156 captures, zero retries.
+- [x] Retained earlier event/all-reject passes without replay. Fixed missing read dependencies in the engagement lane.
+- [x] All 13 contests and three submissions/nine reactions were created through normal UI. Original failed attempt remains preserved.
+- [x] Remaining RSVP, exact application and three lifecycle edits passed in the focused resume: 24 exact receipts / 66 captures / zero retries.
+- [x] Six saved sessions reused; zero new OTP requests. Saved-session-only mode blocks expired-session work before email, without stopping unrelated work or bypassing authentication.
+- [x] Affected local contracts 12/12, real local PostgreSQL checkpoints 16/16 and Resend HTTP contracts 7/7 passed. Types/lint/strict-human guard passed; no test case removed.
+- [x] Data, original attempts, earlier duplicates, images and evidence preserved. No DB reset/seed or production deployment. Ten-minute monitoring stopped after completion.
+- [ ] Separate scopes remain: chat/blocking coverage, other browsers/full-suite certification and actual email delivery after quota recovery. These are not certified by this focused continuation.
+
+Canonical details and recovery rules: [UAT curated human execution record](tfpphotographers/docs/operations/UAT_CURATED_HUMAN_RUN_2026_12_02.md#completed-pending-only-continuation--3-december-2026). Latest private journal/report: `/private/tmp/tfp-uat-human-20261202/engagement-pending-20261203/`. UAT stays running for review.
