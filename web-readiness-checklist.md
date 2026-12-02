@@ -1,4 +1,12 @@
+> **Data ownership correction:** Human E2E now owns copied realistic content and58local photos, independent of seed scripts. Technical prerequisite copy is updated; existing stored rows require the next controlled local run. Reject inputs stay separate. Actual rerun and remaining browser verification are pending; see the curated execution record.
+
+> **Latest actual result:** the complete 16-role creator catalog passed in Chromium, including exact DB/retrieval and public avatar/portfolio image checks. The 45-listing catalog run remains in progress; other browsers and the final retained preview remain pending. See the linked curated execution record.
+
+> **2 December continuation:** [curated E2E record](tfpphotographers/docs/operations/CURATED_HUMAN_E2E_2026_12_02.md#expanded-seed-and-professional-catalog--current-continuation) now records the shared seed catalog (45 content items), all 16 creator-role personas, two confirmed fixes, and the prior completed Chromium result 113 passed / 2 failed. Expanded local browser validation is running; no final matrix/retained-preview pass is claimed. All original cases and evidence are preserved; admin/email stay deferred.
+
 # ✅ TFP Web — readiness and pending verification checklist
+
+> 2 December curated-data follow-up: [strict-human curation and actual results](tfpphotographers/docs/operations/CURATED_HUMAN_E2E_2026_12_02.md). All128 original blocks are preserved, with three added (131 total); 16 shared stories and eight attributed themed images are implemented. The partial baseline is retained; final local reset/cross-browser execution is pending. Admin/email and UAT seed/reset remain excluded.
 
 > 2 December: [provider ports and moderation fixes](tfpphotographers/docs/operations/PROVIDER_PORTS_AND_MODERATION_2026_12_02.md) records normalized provider signals, optional in-house gateway integration, fail-closed response handling and affected local results. Default runtime provider remains unchanged; host/legal/deferred acceptance gates remain open.
 
@@ -828,3 +836,71 @@ canonical count at that review was 200 cases / 121 declarations / 28 specs. That
 eight initially unchecked scenario tasks without editing executable tests, the ledger,
 existing run receipts or any provider configuration. No app service restart,
 browser journey execution or deployment occurred for this documentation update.
+
+### 2 December — curated retained-data E2E follow-up
+
+- [x] Retained-data Chromium rerun:5declarations passed (16creator roles,
+  20opportunity stories,positive/all-reject/mixed-image combinations),1event
+  declaration failed after10verified events. Exact DB/image/map owners retained.
+- [x] Diagnosed event failure as a real empty San Francisco autocomplete response;
+  added bounded same-query visible retyping to the shared human helper, retaining
+  real provider selection and all exact-value assertions. Types/guard passed.
+- [x] Event-only recovery terminal result:1passed/0failed,all13event stories,39DB receipts,zero test retries (6.6minutes). Private task directory
+  `/private/tmp/tfp-curated-local-20261202-v8_ooa2z/event-location-recovery/`.
+- [x] Retained all DB/media/evidence and keptreview Web3144/API4144 running.
+  No reset after the run. Wider browsers/admin/external email are not certified.
+
+See the canonical `CURATED_HUMAN_E2E_2026_12_02.md` record for exact result scopes.
+
+Event recovery verified2December16:57IST:all13events completed real moderation,
+exact saved-value/location/map/image retrieval checks. Prior10events retained;
+23APPROVED events now exist. Review Web3144 and API4144health bothHTTP200. No
+reset,seed,service restart,full-suite replay or deployment. Original failures
+remain preserved; canonical curated-human E2E report records terminal scopes.
+
+### Seed image and participant expansion — five-image cap retained
+
+- [x] Retained maximum5images; existing editorial counts3/2/2 and two new
+  opportunities5/1 cover all13unique photos in the15seed image entries.
+- [x] Added ordinary pending-story catalog copy and explicit lingerie/boudoir
+  contest wording without forced approval/rejection or permanent pending state.
+- [ ] Runtime proof for updated image scenarios, real contest entries/reactions,
+  opportunity application,GOING RSVP and owner-edited lifecycle examples:
+  `/private/tmp/tfp-curated-local-20261202-v8_ooa2z/seed-image-and-engagement-validation/`.
+  Two existing declarations selected only; no reset or service shutdown.
+
+Seed-image expansion result:positive-image declaration PASSED (all revised
+image sets,normal moderation,exact DB/private bytes/public collage checks).
+Contest declaration FAILED at local MFA503. Canonical TEST launch binding
+restored after the image run; only owned API restarted,DB unchanged and Web3144
+stillHTTP200. Contest-only recovery is running in
+`/private/tmp/tfp-curated-local-20261202-v8_ooa2z/contest-mfa-binding-recovery/`.
+New engagement/lifecycle runtime proof remains pending. Five-image cap retained.
+
+Latest contest continuation:real MFA and all13contest creations succeeded;
+3submissions,9reactions,1RSVP and1application retained. Exact message assertion
+corrected for the normal selected-role prefix (no weakening or DB rewrite).
+Contest-only rerun:`contest-application-expectation-recovery/` in the existing
+private task directory. Lifecycle proof pending; image pass retained separately.
+No reset,max5 maintained,review website remains running.
+
+## Latest checkpoint — 2 December: photo fixtures ready for later UAT
+
+- [x] Prior selected image E2E passed; final contest/engagement/lifecycle rerun
+  passed1/1 in8minutes with zero test retries. Original failed attempts retained.
+- [x] Replaced34repeated catalog photo slots using verified free Unsplash photos.
+  Fiftylisting stories now have90public image slots with90distinct file hashes.
+- [x] Maximum5images per opportunity retained. No DB reset,seed or deletion.
+- [x] Recursive workspace typechecks,full lint,6asset/content checks,shell syntax
+  and Playwright types passed. Harness had202passes/2stale seed-login failures;
+  both declarations were updated for real OTP contracts and passed2/2 separately.
+- [ ] Future authorized UAT run must validate the newly selected images through
+  real uploads and moderation. No E2E rerun was performed after photo changes.
+- [x] Product source committed onmain:`18615da3992efacd696f9b7a2f994af39228dc5b`.
+  Single-commit CI-skip marker honours the explicit no-browser-rerun instruction;
+  no workflow policy or deployment change. Publication is not UAT certification.
+- [x] Local review website remains running with its existing data and images.
+  Fixture edits affect future runs,not stored media already created in the DB.
+
+Full source/licence and actual-result record:
+`tfpphotographers/docs/operations/CURATED_HUMAN_E2E_2026_12_02.md`.
