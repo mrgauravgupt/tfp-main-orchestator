@@ -1,10 +1,45 @@
+# ✅ TFP Web — readiness and pending verification checklist
+
+## 📌 Current result — 3–4 December continuation
+
+**All 27 audited additions are implemented.** The [audit and implementation record](tfpphotographers/docs/operations/WEB_END_USER_E2E_COVERAGE_AUDIT_2026_12_03.md) maps each addition to shared actor, action, media and read-only persistence owners. All **215 original case IDs** remain; the ledger now has **237 cases**, including the same seven blocked delivered-email cases.
+
+Latest executed result per affected slot, across retained source-specific attempts:
+
+| Browser project | Passing slots | Failed / unproven | Not run |
+| --- | ---: | ---: | ---: |
+| Chromium | 36 | 1 — genuine device location | 0 |
+| Firefox | 36 | 1 — genuine device location | 0 |
+| Mobile Chromium | 36 | 1 — genuine device location | 0 |
+
+That is **108 passing selected business-flow slots**. The three device-location attempts correctly rejected preserved autocomplete coordinates; no GPS/provider value was injected. This is selected Web evidence across attempts, not a full same-source, Safari, native-mobile or deployed-host certificate.
+
+The final correction passed **6/6 focused upload controls**, two per browser, with zero retries/skips/new OTPs, **36 unique captures** and six exact DB/media receipts. The prepared form settles before its deliberate offline fault. Capture identities include describe groups and files cannot overwrite prior captures/manifests. Earlier upload variants shared custom screenshot paths: original per-leaf videos, reports, final-state attachments and DB receipts remain, but those shared paths are not independent per-variant responsive proof. Lost captures are not reconstructed or restamped.
+
+Saved profiles were admitted upfront and reused. Final business continuations requested zero ordinary login OTPs; private-venue sharing retained normal same-account security confirmation. Max five opportunity moodboards, moderation, ownership, private-source checksums and retention rules remain unchanged. Normal UI test actions use the existing DB; no reset, seed, deployment, provider/key change, purchase or new schedule occurred.
+
+- [x] Implement all 27 source additions without deleting original cases.
+- [x] Fix confirmed application and driver failures; retain exact DB/count/media and zero-write denial checks.
+- [x] Finish the affected three-browser selection, then rerun only failed/impacted controls.
+- [x] Verify the final unique captures, source attribution and focused contracts/types/lint/strict-human guard; inspect responsive UI.
+- [x] Review and publish product changes to `main`; product `4455054beef0434341f14fda72b38d833895ea60` is remote-verified. Root documentation/gitlink publication is recorded in the final Git receipt.
+- [ ] Obtain genuine successful device-location proof on an available OS/browser position source.
+- [ ] Complete separately deferred delivered-email, broad-admin, operator/legal, host and current deployed-target acceptance. Historical UAT B2 evidence remains valid at its recorded scope.
+
+[Review the retained local website](http://localhost:3158/en-in); API4158. Business receipts retain their actual application/harness identities (`0216ffd3b0e07895684cdfa302cc5b539df84f6b` / `272f4fe19d0d4d175edab270862a016d25a8637e`). The current review build is `7db0d9aacd6edd88e40c583ee6c4cdfd992c8998`: a fresh combined-main build preserving the separate section-navigation commits. Four compiled guest Privacy/Terms navigation checks passed at desktop/phone widths; this separate smoke does not restamp prior business receipts. Private records: `/private/tmp/tfp-human-27-20261203/affected-evidence-reconciliation.json`, `final-focused-capture-verification.json`, and `resume-v11-affected-status.json`. The [journey tracker](human-like-flow-pending.md#web-audit27-20261203) owns the execution summary.
+
+**Product publication:** `4455054beef0434341f14fda72b38d833895ea60` is on remote `main`. The retained local build keeps its actual private build identity; application/package/QA source bytes were compared, not relabelled. No production/UAT deployment follows a Git push.
+
+### Earlier checkpoints (historical scopes)
+
 > **Data ownership correction:** Human E2E now owns copied realistic content and58local photos, independent of seed scripts. Technical prerequisite copy is updated; existing stored rows require the next controlled local run. Reject inputs stay separate. Actual rerun and remaining browser verification are pending; see the curated execution record.
 
 > **Latest actual result:** the complete 16-role creator catalog passed in Chromium, including exact DB/retrieval and public avatar/portfolio image checks. The 45-listing catalog run remains in progress; other browsers and the final retained preview remain pending. See the linked curated execution record.
 
 > **2 December continuation:** [curated E2E record](tfpphotographers/docs/operations/CURATED_HUMAN_E2E_2026_12_02.md#expanded-seed-and-professional-catalog--current-continuation) now records the shared seed catalog (45 content items), all 16 creator-role personas, two confirmed fixes, and the prior completed Chromium result 113 passed / 2 failed. Expanded local browser validation is running; no final matrix/retained-preview pass is claimed. All original cases and evidence are preserved; admin/email stay deferred.
 
-# ✅ TFP Web — readiness and pending verification checklist
+
+> **Latest source coverage audit — 3 December 2026:** [complete end-user gap list](tfpphotographers/docs/operations/WEB_END_USER_E2E_COVERAGE_AUDIT_2026_12_03.md) identifies **15 absent specific journeys +12 partial branches/assertion groups**. These are coverage additions, not27 proven product defects. Existing chat, voting/judging, workspace protection and earlier UAT B2 coverage remain valid within their actual evidence scopes. This newer reconciliation narrows older broad privacy/coverage statements below; historical run results stay unchanged.
 
 > 2 December curated-data follow-up: [strict-human curation and actual results](tfpphotographers/docs/operations/CURATED_HUMAN_E2E_2026_12_02.md). All128 original blocks are preserved, with three added (131 total); 16 shared stories and eight attributed themed images are implemented. The partial baseline is retained; final local reset/cross-browser execution is pending. Admin/email and UAT seed/reset remain excluded.
 
@@ -65,11 +100,12 @@ with zero retries/skips and 36 verified captures. Only two affected declarations
   provider setup and credentials remain untouched.
 - [x] Deliver active pnpm patch payloads in the existing UAT archive and validate
   actual bytes plus omission rejection. A private source archive/manifest is ready.
-- [ ] **Clean archive reinstall/rebuild:** not started because local free disk
-  fell to roughly 255 MiB, below the 1 GiB admission budget. The workspace build
-  passed; it is separate proof. Preserve data/evidence while restoring capacity.
-- [ ] **Final container proof:** existing Docker info/socket probes timed out;
-  its workloads were not restarted. UAT's systemd path does not require Docker.
+- [x] **Clean archive reinstall/rebuild:** completed later at source `74038f5d7`;
+  the [archive/container record](tfpphotographers/docs/operations/LOCAL_BUILD_CLEANUP_AND_MAIN_2026_12_01.md)
+  retains the initial disk and missing-generator failures and the corrected frozen build.
+- [x] **Local container operational proof:** the same record links the successful
+  exact-source image, isolated12-migration DB, API/Web health and worker heartbeat.
+  Providers were disabled for that smoke; deployed-host/provider acceptance stays separate.
 
 Full workspace types/build, architecture and affected lint passed at their
 recorded scopes. The unchanged canonical human guard passes 90/90. The report
@@ -959,6 +995,8 @@ See [UAT execution and correction record](tfpphotographers/docs/operations/UAT_C
 
 ### Pending-only UAT completion — 3 December 2026
 
+- [x] Existing **B2-backed UAT human E2E coverage** is retained: live API/Web/worker use `backblaze`, private/public UAT buckets, and source-bound original-byte/checksum/moderation/public-image receipts. The recent local-storage batch does not invalidate it. Reuse the [canonical storage coverage note](tfpphotographers/docs/operations/UAT_CURATED_HUMAN_RUN_2026_12_02.md#storage-coverage-clarification--verified-3-december-2026); do not label every B2/private-preview journey missing or replay it without an affected change.
+
 - [x] Fixed checkpoint composition: enforced read-only SQL closes before B2 byte verification; shared bounded deadlines preserve all exact checks.
 - [x] Pending opportunity suffix 10–22 passed: 52 exact DB/storage receipts and 156 captures, zero retries.
 - [x] Retained earlier event/all-reject passes without replay. Fixed missing read dependencies in the engagement lane.
@@ -1235,3 +1273,153 @@ Review website: **http://localhost:3158/en-in** (API4158), compiled candidate668
 Still outside completed certification: broader pending/hidden/deleted-profile privacy combinations, remaining contest/profile-specific admin enforcement, broad admin runtime, seven real delivered-email/quiet-hours proofs, older full-suite actor migration and full current-source/deployed-host/device certification. Keep these open rather than infer completion from selected passes.
 
 Publication: product main `fdd45a90c` contains this batch. Root commit advances the gitlink and checklists; no deployment. The retained preview is the source-equivalent private compiled candidate6688247b9, with original receipts unchanged.
+
+## End-user coverage audit follow-up — 3 December 2026
+
+- [x] Inspect rendered public/member controls, strict-human spec bodies and shared helpers against product `fdd45a90c`; reconcile existing coverage rather than count route tags as proof.
+- [x] Document the confirmed **27 coverage additions**, source owners, exact missing assertions and priorities in [the audit snapshot](tfpphotographers/docs/operations/WEB_END_USER_E2E_COVERAGE_AUDIT_2026_12_03.md).
+- [x] Retain historical real-B2 UAT proof and distinguish it from the latest local-storage selected run. Seven delivered-email cases, broad admin execution and full current-source/host certification remain separate.
+- [ ] Implement the confirmed additions through existing actor/action/persistence/evidence owners when requested, then run only affected local browser journeys and record actual results.
+
+This follow-up changed documentation only. No application/test logic, database, stored image, retained evidence or running website was changed; no test suite, seed/reset or deployment ran. The canonical use-case ledger remains the executable status owner.
+
+### Authorized27-item implementation and affected execution — 3 December 2026
+
+- [x] Write the batch through existing actor/session/action/persistence owners; register22 added use-case contracts and preserve all original tests.
+- [x] Complete first static/contract validation and candidate build; preserve original failed command attempts.
+- [x] Verify all32 declared actors /33 profiles in both engines before business execution, **zero new OTPs**; keep existing quotas and normal permissions.
+- [x] Preserve the local DB with a read-only dump; keep review Web3158/API4158 running, with no reset or deployment.
+- [ ] Finish37 affected runtime tests ×three browser projects, collect all outcomes, fix confirmed causes and rerun only failed/impacted selections.
+- [ ] Complete final assertion/negative-branch review and attach actual source-bound results to [the audit implementation checkpoint](tfpphotographers/docs/operations/WEB_END_USER_E2E_COVERAGE_AUDIT_2026_12_03.md#implementation-checkpoint--source-written-runtime-validation-active).
+
+Status/evidence are private under `/private/tmp/tfp-human-27-20261203`. Registry counts and completed preflight are not a browser-flow completion claim. Original data/evidence, admin/email deferrals and production boundaries remain preserved.
+
+#### Failed-flow correction checkpoint
+
+- [x] Preserve the first Chromium result: **7 passed /30 failed /0 retries /0 skipped**. Firefox/mobile were not started against that failing source.
+- [x] Correct the private monitor's mail classification in a separate observation:25 business notifications were not OTPs; actual OTP count stayed40. Preserve the original status rather than restamp it.
+- [x] Fix actual shared detail-upload offline recovery so selected files survive and the user can retry after reconnecting. Two focused browser regressions passed, Chromium and Firefox.
+- [x] Fix completion consumers to accept an exact committed upload replay after its ACK is lost or the final slot fills. Four real HTTP/PostgreSQL regressions passed, retaining wrong-key/account, second-entry and quota denial. Normal transactional commands remain the final policy owners.
+- [x] Add a shared uploader-only rejected-gallery notice through the existing media query/repository and Web component. No private source keys or bytes enter public responses; guest and unrelated-member counts remain zero.
+- [x] Correct viewport, real boundary prerequisites, report surface, collapsed unblock disclosure, legal identity, retained rejected-row and before/after evidence assumptions. Bound the25-author browser resource footprint while retaining their real saved profiles.
+- [x] Build and activate the corrected **local preview only**, on Web3158/API4158, retaining the original DB/storage/build and original evidence. No reset, migration, UAT or production deployment.
+- [ ] Finish saved-session revalidation against the corrected preview before business checks. New OTP requests remain disabled.
+- [ ] Run only failed/impacted Chromium leaves and previously unrun affected Firefox/mobile leaves; retain each original failure and its separate recovery result.
+- [ ] Reconcile all27 audit groups against actual browser/DB/media receipts. Actual device geolocation remains unproven without a usable OS/browser position; do not inject coordinates or call preserved manual data a successful detection.
+
+Upload fault reruns use the explicitly named `consumer-repair-01` experiment. Original uncertain/committed uploads and records are retained and reconciled; they are never silently treated as absent. A new contest fault fixture is necessary to re-exercise completion after the original one-attempt submission committed. Other ordinary catalog journeys reuse their exact journaled records.
+
+#### Low-battery checkpoint — 3 December, 20:53 IST
+
+- [x] Revalidate all33 profiles per engine, zero new OTPs; Web3158/API4158 both returned200 after the controlled stop.
+- [x] Preserve corrected candidate `74204103c8a31847c66e294863af0ac9b3785f83` and its failed-only Chromium attempt: **5 passed /13 recorded failures /12 not run**, zero retries. The final fault case was interrupted by the low-battery stop; its diagnostic failure is retained, not a completed business-flow verdict.
+- [x] Gracefully stop only owned Playwright at3% battery before a forced sleep. Original/current reports, journal, saved profiles and a second **read-only13.8MB DB dump** are preserved. No FE/BE shutdown, DB reset or deployment.
+- [x] Correct additional confirmed source issues: retain terminal avatar/cover rejection feedback; observe gallery bytes before navigation; select Image report surface; respect activity-bell/message-group count ownership; wait for all25 entries to publish; resume existing201-message history and removed-role preferences correctly; resolve relative upload URLs before exact transfer-count comparison.
+- [x] Add a shared read-only proof that every historical public rendition object is retired before testing a copied URL from a fresh ordinary visitor. Previously cached public bytes are not treated as an origin-protection failure. The new negative retirement contract and rejected-replacement badge regression each passed once.
+- [ ] Validate the latest uncommitted follow-up source after power is connected, freeze/build it separately, reconcile partial upload actions, and rerun only failed/interrupted/pending or newly affected leaves. **Firefox/mobile business runs remain pending.**
+- [ ] Finish the27-group result reconciliation and commit/push only after appropriate validation. No completion or full-browser certification is claimed.
+
+At the final host observation the Mac was at2% on battery. Detailed handoff: `/private/tmp/tfp-human-27-20261203/current-checkpoint.md`; exact terminal observation and source snapshot are beside it. Original contexts are immutable. A10 genuine device-location proof remains separate and must never use injected coordinates.
+
+#### Power restored and resume candidate — 3 December, 21:10 IST
+
+- [x] Confirm AC power and charging from the operating system after the operator connected power.
+- [x] Finish follow-up QA type/lint/strict-human checks and Web typecheck:488files,0errors,0warnings (29hints). Canonical optional journal readback now has a passing negative regression; absent, uncertain and unverified actions remain distinct.
+- [x] Freeze/build private candidate `2a241f0b8f8ea5526b9909c69dd26d39380c79f1` and update only the owned local preview, retaining the same DB/storage and prior builds.
+- [x] Reconcile all six interrupted media intents with exact read-only DB/private-byte/ownership checks. Verify four fault actions from preserved browser traces (one presign, one transfer, one or two completion requests) and final successful UI navigation, then record their verified readbacks through the canonical journal owner. Retain the pre-reconciliation journal and original failures. **Zero business writes; these are recovery receipts, not four new test passes.**
+- [x] Strengthen rejected profile-media coverage with real approved controls and independent decoded-image checks before and after each rejected replacement.
+- [ ] Complete upfront saved-profile checks in both engines, then25failed/pending Chromium and previously unrun affected Firefox/mobile leaves. No repeated login, DB reset or deployment.
+- [ ] Finish actual browser evidence reconciliation and final review; retain genuine device-location/admin/email/host limitations separately.
+
+#### Failed-only continuation — 3 December, 21:40 IST
+
+Local application `2a241f0b8f8ea5526b9909c69dd26d39380c79f1` completed its25-leaf Chromium continuation: **16 passed /9 failed /0 retries /0 skipped**, zero new OTPs. The original five successful leaves and genuine-device-location blocker were not replayed. Passing transport cases cover offline/lost-acknowledgement recovery for avatar, cover, portfolio, event gallery, opportunity gallery and workspace attachments, including exact private bytes, one linked business record and normal processing. Portfolio revocation, the notification drawer, public phase/pagination membership and25 distinct contest authors with exact delivered image lineage passed. These are selected local results, not a full-source or deployed-host certificate.
+
+The nine failed leaves are corrected as a coordinated batch before another browser starts:
+
+- Gallery capacity: assert the exact numeric limit in the actual stale-form rejection message. Opportunity forms do not promise a static limit label; exact20/5 saved counts and zero extra writes remain required.
+- Multi-image report cancellation: the bounded canonical read-only contract permits zero or exactly the declared previous two rows; partial/extra rows still fail. Its new negative regression passed.
+- Rejected profile media: inspect actual delivered hidden-image responses as well as displayed images. Hidden controls are not scrolled. A new regression fails on a matching hidden image and unavailable bytes, and passes a different approved control. Its first diagnostic-message expectation failed and its correction passed; retain both outputs.
+- Quick Request: preserve an old Details-surface message report and exercise Text reporting against a distinct real incoming consent message. Restore the current block state through the shared visible UI driver rather than repeat a missing Block button. Preserve exact201-message boundary coverage on fresh runs and exact additional journaled messages on resume.
+- Four upload readbacks: the prior eval command returned zero without executing the intended journal completion. The earlier trace/DB reconciliation was valid, but its journal-update claim was premature. An explicit file executable now calls the canonical journal owner and independently reads back all four completions from disk. The original inaccurate status, failure traces and pre-update journal remain preserved alongside `upload-action-reconciliation-correction.json`. **No business mutation or duplicate upload occurred during reconciliation.**
+
+QA types, affected lint and the strict-human guard passed after these changes; source inventory remains38specs/127features/237cases. New frozen harness `ab3c3200a55bab636158c997a8164d609676b097` changes only tests/QA support, with application source verified unchanged. The same Web3158/API4158 runtime stays running. The next selection is exactly9failed Chromium leaves, then previously unrun37affected Firefox and37mobile Chromium leaves. Successful transport cases are excluded from the Chromium rerun using their full parameterized titles. Existing saved-profile admissions are reused; ordinary per-actor UI session checks still fail closed on expiry.
+
+- [x] Complete all confirmed source corrections before this continuation.
+- [x] Validate bounded negative checks and freeze the separate harness; preserve source/application identities.
+- [ ] Finish the9failed Chromium checks and affected Firefox/mobile runs; investigate actual failures before the next engine.
+- [ ] Reconcile all27groups, inspect final responsive evidence and review the final diff.
+- [ ] Commit/push after appropriate validation; retain genuine device-location, real-email, broad-admin and host limitations.
+
+Current private status: `/private/tmp/tfp-human-27-20261203/resume-v3-affected-status.json`. No reset, seed, migration, UAT run, deployment, credential change or policy bypass.
+
+### Six-check frontier — 3 December, 21:48 IST
+
+Harness `ab3c3200a55bab636158c997a8164d609676b097` completed its9-leaf Chromium selection: **3 passed /6 failed /0 retries /0 skipped**, zero new OTPs. Gallery20/5 limits and zero extra writes, exact multi-image report cancellation/selection/duplicate identity, and Quick Request matching exclusions/restoration passed. Six leaves remain: the rejected portfolio projection, Quick Request blocked/lifecycle continuation, and four saved upload readbacks.
+
+Confirmed corrections retain the actual policies:
+
+- Wait for the owned portfolio row's normal `REJECTED` workflow projection before reading its SSR badge; asset completion alone is an earlier asynchronous checkpoint. The canonical reader gains only this allowlisted field and a focused owner/ID/state negative regression.
+- A stale blocked Quick Request POST intentionally returns404 and removes its private form. Assert that exact HTTP/UI boundary and unchanged saved messages instead of expecting an inline error within a page the member can no longer access. Restore a block left by an interrupted run through the normal visible Unblock control before resuming history.
+- Saved upload actions are explicitly labelled **UI/DB readback, with prior transport evidence retained**. No new fault or business write is claimed. Fresh actions still require exactly one offline POST failure or one completion reset with genuine recovery. Fixture expectations are fixed at setup from the exact actor/action journal state; planned/unverified actions fail closed. The new phase contract covers absent, completed, uncertain, wrong-actor and different-browser identities.
+
+Both new focused contracts passed. A contract-test literal widened `reportedSurface` to string; the initial combined shell status masked its TypeScript failure. The original log remains. The literal was corrected, and a separate standalone TypeScript command then passed with an empty log. Affected lint and strict-human guard passed. Earlier blanket type-pass wording must be read with this correction; no failed log was restamped.
+
+- [x] Finish all six-frontier source corrections before rerunning.
+- [x] Verify the focused contracts, standalone types, lint and strict-human policy.
+- [ ] Freeze the separate test-only harness and run exactly the six remaining Chromium checks, then affected Firefox/mobile checks.
+- [ ] Reconcile final responsive/media/DB evidence, update remaining blockers, and review/commit after validation.
+
+Live application remains `2a241f0b8f8ea5526b9909c69dd26d39380c79f1`; no application rebuild activation, DB reset or deployment occurs for these test-only corrections.
+
+### Final Chromium lifecycle continuation — 3 December
+
+Harness `7a39adea09e2b9dd2d3bd7f1aa4f0e763c86b133` completed **5 passed /1 failed /0 retries /0 skipped**. Rejected avatar/cover/portfolio controls, private originals/public exclusion and four reconciled upload readbacks passed. The only remaining Chromium failure was initial reply retrieval after the real history grew beyond200 messages: the reply is now correctly on an older page. The shared Quick Request driver now follows actual Previous links and verifies the exact received text without API reads or response substitution. Fresh runs still verify the201-message boundary; resumed runs verify the exact additional journaled messages.
+
+Standalone QA types and affected lint passed after that correction. Frozen harness `581f13f716308e58637176cc51abd7fb6ad4d5c7` has only test/QA/documentation changes; the live app remains `2a241f0b8f8ea5526b9909c69dd26d39380c79f1`. The new selection is **one failed Chromium lifecycle check**, followed by the previously unrun affected Firefox/mobile selections. No successful Chromium case is replayed.
+
+- [x] Verify the full rejected-media/control flow and all four saved upload readbacks.
+- [x] Reuse a shared visible-history driver for exact earlier-message retrieval.
+- [ ] Finish the final Chromium lifecycle continuation and affected Firefox/mobile results.
+- [ ] Complete final evidence/diff review and publication after validation; external location/email/admin/host boundaries remain separate.
+
+Current private status: `/private/tmp/tfp-human-27-20261203/resume-v5-affected-status.json`. The canonical registry retains all215original cases and adds22contracts (237total); **zero original cases were removed**.
+
+### Sensitive-action recovery implementation — 3 December
+
+The remaining Chromium lifecycle reached venue sharing and exposed a real application usability gap. `requireRecentAuth` correctly enforces the shared ten-minute maximum, but the Web login page redirected already-authenticated members away, so they could not satisfy the required confirmation without logging out. The failed flow left its existing request **MATCHED with no shared venue**; no permission or recency rule was changed.
+
+The corrected app uses the same login/OTP controller, service, binding cookie, form component and saved actor context. An explicit authenticated `reauth=1` mode binds the request recipient server-side to the current account, renders its email read-only, refuses a verified different account, and retains the flag through invalid-code/cooldown retries. It provides a visible Verify and continue link only for the structured `RECENT_AUTH_REQUIRED` response. The venue is re-entered after verification; it is never placed in the redirect URL or browser storage. Existing OAuth defaults, recent-auth limits and backend authorization remain unchanged.
+
+Ordinary journeys still reuse the upfront saved sessions. A security-sensitive operation can require a further real OTP even when its session is valid. The human driver follows the visible link and uses the existing recipient/time/byte-bound local TEST capture and normal invalid-then-valid code checks without clearing cookies, logging out, injecting tokens or changing timestamps. Approved same-account sensitive confirmations are recorded separately from ordinary login requests; unexpected login OTPs remain a run failure. This local proof does not un-defer external Gmail/Resend delivery, the seven delivered-email registry cases or broad admin testing.
+
+The advanced original request is reused. Its already-completed selection is verified by exact owner/selected-member/state readback. If its former selection form is no longer available, one distinctly named private safety control is created through normal forms solely to prove the pending stale-selection denial after completion. It preserves the original chat/request and creates no duplicate public event, contest or opportunity.
+
+- [x] Implement the same-account sensitive verification path through existing auth owners.
+- [x] Retain the ten-minute backend guard and fixed actor/profile owners.
+- [x] Pass11focused Web methods, then the previously failed OTP-boundary suite's3methods after fixing the canonical locale reader's working-directory dependency. Original failure output remains.
+- [x] Pass standalone QA types/lint/strict-human guard and corrected Web493-file check (0errors,0warnings,29hints). The initial nullable-ID type mismatch and its corrected result remain separate.
+- [x] Build/freeze application and harness `85bce16f7081ec4909c5038fab07d769ccfa2e2e`; update only the owned local Web3158/API4158 preview, retaining the same DB/storage and all earlier builds/reports.
+- [ ] Finish saved-only preflight and the final Chromium lifecycle, followed by affected Firefox/mobile checks.
+- [ ] Reconcile actual results and remaining external blockers, review the final diff and publish only after validation.
+
+Current runtime ownership: `/private/tmp/tfp-human-27-20261203/resume-v6-processes.json`; authentication state: `resume-v6-authentication-status.json`; upcoming business status: `resume-v6-affected-status.json`. No DB reset, seed, schema migration, UAT run, production deployment, provider purchase, key change or moderation override.
+
+### Chromium lifecycle passed; Firefox active — 3 December
+
+Application and harness `0216ffd3b0e07895684cdfa302cc5b539df84f6b` completed the final pending Chromium lifecycle check: **1passed /0failed /0retries /0skipped**,2.2minutes. It verified the retained two-creator conversation and exact history, reporting/duplicate identity, block/unblock/zero denied messages, consented private venue and unauthorized exclusion, completion, reciprocal exact reviews/duplicate denial, all stale actions, and archived UI retrieval from My Requests. The main request and its already-shared venue were reused. A distinct private safety control exercised stale forms that cannot be recreated on an advanced request; no duplicate public listing or seeded business record was introduced.
+
+Actual fixes discovered by this continuation include a single layout-owned main landmark across the three Quick Request pages and readable authorized chat history after completion, with the compose form still controlled by the existing send permission. Existing API membership/block/lifecycle checks remain authoritative. All UI state branches have exact read-only DB postconditions; unavailable stale forms use the real dedicated safety journey rather than silently omit a check.
+
+The completed continuation recorded **one required same-account sensitive confirmation, zero ordinary login OTPs**, preserving the saved context and normal ten-minute rule. The previous separate sensitive confirmation and all original failures remain retained; these are local TEST delivery proofs, not external email certification. The intermediate collection-only failure ran zero UI tests; its ESM/CommonJS helper change was reverted, and both workspace and frozen collection were subsequently verified. The OTP admission unit isolates its unused translator dependency. New snapshot preparation also restores reverted edits from prior pin manifests and flattens only the new clone's Git alternate graph, leaving all older evidence unchanged.
+
+- [x] Close every remaining selected Chromium business-flow failure at its actual source/attempt scope; retain earlier passes and failures.
+- [x] Pass final lifecycle plus exact DB/media/privacy readback on the current app.
+- [x] Keep all215original registry cases and add22contracts (237total), no deleted case.
+- [ ] Finish37affected Firefox checks (**running**) and37mobile Chromium checks (**pending**).
+- [ ] Review new failures before advancing to the next browser; rerun failed/impacted selections only.
+- [ ] Reconcile final evidence, inspect responsive results, review the final diff and commit/push after validation.
+
+Chromium's genuine-device-location prerequisite remains unproven and was not replayed unchanged. The selected historical receipts do not form a whole-app/full-current-source certificate. Broad admin, real delivered-email, provider/host commissioning and operator-input boundaries remain separate.
+
+Current status: `/private/tmp/tfp-human-27-20261203/resume-v9-affected-status.json`; current review site: `http://localhost:3158/en-in`, API4158, owned upstream3163. All DB/storage/evidence remain preserved. No reset, UAT/prod deployment, credential rotation, purchase or permission bypass.

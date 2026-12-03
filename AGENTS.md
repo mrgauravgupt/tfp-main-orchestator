@@ -1,5 +1,15 @@
 # Workspace-Wide Agent Notes
 
+## Current strict-human Web follow-up — 3 December continuation
+
+Read the [current journey tracker](human-like-flow-pending.md#web-audit27-20261203)
+and [27-item audit/implementation record](tfpphotographers/docs/operations/WEB_END_USER_E2E_COVERAGE_AUDIT_2026_12_03.md)
+before inheriting older reset or completion instructions. Preserve the current
+DB/storage, saved real actor sessions and every original failure. Source coverage
+and scoped runtime evidence are separate; genuine device location, delivered
+email, broad admin and host acceptance must not be manufactured or inferred.
+Continue only failed/impacted local checks. No reset, seed or deployment.
+
 > **Mobile Testing Rule:** For local mobile testing, use only **one latest simulator/emulator** (`android-35` on Android, `iOS 26.5` on iOS); do not create or retain multiple older OS images or duplicate clones.
 
 ## Production handoff and supported UI fixes — 17 November 2026

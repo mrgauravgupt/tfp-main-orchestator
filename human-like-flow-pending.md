@@ -1,10 +1,44 @@
+# Human-like E2E flow tracker
+
+<a id="web-audit27-20261203"></a>
+## 📌 Current 27-item Web follow-up — 3–4 December continuation
+
+**Preserve the existing local/UAT DB, data and evidence. Do not reset or seed.** Older reset proposals below are historical and superseded for this continuation.
+
+All 27 additions have executable shared drivers and exact read-only persistence/media assertions. The [canonical audit](tfpphotographers/docs/operations/WEB_END_USER_E2E_COVERAGE_AUDIT_2026_12_03.md) maps every item and records the original attempts; the [readiness checklist](web-readiness-checklist.md) owns remaining release tasks. The ledger preserves all 215 original case IDs and now has 237 cases, with seven delivered-email cases still blocked.
+
+| Affected slots, latest executed result across retained attempts | Passed | Failed / unproven | Not run |
+| --- | ---: | ---: | ---: |
+| Chromium | 36 | 1 — genuine device location | 0 |
+| Firefox | 36 | 1 — genuine device location | 0 |
+| Mobile Chromium | 36 | 1 — genuine device location | 0 |
+
+**108 selected business-flow slots have passing evidence.** Original diagnostic results remain unchanged: Chromium37 =7/30, the corrected interrupted selection =5 passed/13 recorded failures/12 unrun, and the subsequent failed-only attempts retain their actual counts. Firefox37 =34/3 followed by2/2; mobile37 =35/2 followed by the corrected avatar/cover controls. These source-specific attempts are not spliced into a full current-source certificate.
+
+Final harness `272f4fe19d0d4d175edab270862a016d25a8637e` passed **six focused fresh controls**, two per browser, with zero new OTPs/retries/skips. Its 36 captures have distinct immutable paths and six exact source-bound DB/media receipts. The image file, normal moderation, owned intent and single current link are verified. These explicitly named profile replacements create no duplicate public listing.
+
+**Historical capture limit:** the original 16 upload variants shared a custom capture directory because only the leaf title was hashed. Per-leaf videos, native Playwright final-state attachments, reports and DB receipts remain, but the shared custom before/after paths are not independent responsive proof. Full describe/leaf identities and exclusive writes now prevent that overwrite; two actual filesystem/identity regressions and the six browser controls verify the correction. No missing image is recreated or old result restamped.
+
+Saved real actor profiles were authenticated upfront and reused. Normal same-account confirmation remains required for sensitive private-venue sharing; it is recorded separately from ordinary login OTPs. Twenty-five distinct contest authors retain one-entry-per-user policy. Max five opportunity moodboards and all normal moderation/permission/retention owners remain unchanged.
+
+- [x] Implement all 27 additions, preserve original cases and pass scoped static/contract checks.
+- [x] Complete affected browser execution and fix confirmed failures without bypasses or a full-suite replay.
+- [x] Reconcile exact values/counts/media, final capture identities and responsive UI evidence.
+- [x] Publish reviewed product `4455054beef0434341f14fda72b38d833895ea60` to remote `main`; final root commit is recorded in the Git receipt.
+- [ ] Obtain genuine successful device-location proof; keep delivered-email, broad-admin and host/operator acceptance separate.
+
+Private evidence: `/private/tmp/tfp-human-27-20261203/affected-evidence-reconciliation.json`, `final-focused-capture-verification.json`, `resume-v11-affected-status.json`. Business receipts retain application `0216ffd3b0e07895684cdfa302cc5b539df84f6b`; final review build `7db0d9aacd6edd88e40c583ee6c4cdfd992c8998` also preserves main’s two separately validated section-navigation commits. Its combined build and four compiled guest navigation checks passed. Earlier receipts keep their original identities. [Local review site](http://localhost:3158/en-in), API4158, remains running. No DB reset, seed, UAT/prod deployment, key/provider change, purchase or new scheduled job.
+
+**Product publication:** remote `main` verified at `4455054beef0434341f14fda72b38d833895ea60`. Both repositories preserve the separately committed section-navigation work. Publication uses the existing `[skip ci]` convention to avoid automatic full-suite replay; release gates and workflows are unchanged.
+
+### Earlier checkpoints (historical scopes)
+
 > **Data ownership correction:** Human E2E now owns copied realistic content and58local photos, independent of seed scripts. Technical prerequisite copy is updated; existing stored rows require the next controlled local run. Reject inputs stay separate. Actual rerun and remaining browser verification are pending; see the curated execution record.
 
 > **Latest actual result:** the complete 16-role creator catalog passed in Chromium, including exact DB/retrieval and public avatar/portfolio image checks. The 45-listing catalog run remains in progress; other browsers and the final retained preview remain pending. See the linked curated execution record.
 
 > **2 December continuation:** [curated E2E record](tfpphotographers/docs/operations/CURATED_HUMAN_E2E_2026_12_02.md#expanded-seed-and-professional-catalog--current-continuation) now records the shared seed catalog (45 content items), all 16 creator-role personas, two confirmed fixes, and the prior completed Chromium result 113 passed / 2 failed. Expanded local browser validation is running; no final matrix/retained-preview pass is claimed. All original cases and evidence are preserved; admin/email stay deferred.
 
-# Human-like E2E flow tracker
 
 > 2 December: [curated content, preserved cases and actual execution record](tfpphotographers/docs/operations/CURATED_HUMAN_E2E_2026_12_02.md). Implementation is integrated; fresh isolated local TEST reset and final non-admin/non-email browser matrix follow. The superseded partial Chromium run is 54 passed / 4 failed / 1 interrupted / 61 not run, not a completed certificate.
 
