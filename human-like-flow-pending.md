@@ -737,3 +737,66 @@ No reset,max5 maintained,review website remains running.
 
 Full source/licence and actual-result record:
 `tfpphotographers/docs/operations/CURATED_HUMAN_E2E_2026_12_02.md`.
+
+
+## Expanded local batch — 3 December 2026
+
+Source, affected scope and raw attempts are tracked in the [implementation record](tfpphotographers/docs/operations/WEB_HUMAN_E2E_GAP_IMPLEMENTATION_2026_12_03.md)
+and the [active readiness TODO](web-readiness-checklist.md#active-todo--expanded-human-web-e2e-batch-3-december-2026).
+This section records selected execution, not a second business-case registry.
+
+| Actual selection | Result and boundary |
+| --- | --- |
+| Real prerequisite creation | Corrected Chromium leaf1passed; 46 listings, 21 applications and21entries through UI. Original setup-interrupted130 attempt retained. |
+| Legal/support/error recovery |3passed across Chromium, Firefox, mobile Chromium, zero retries. |
+| Member create-hub/permission gates | Each of the two selected declarations has passing leaves in all3browsers. Original Firefox503 failure retained beside unchanged failed-only passing rerun. |
+| Location/locale first selection |3passed, Firefox manual replacement failed on unrelated Mukhai ranking;2mobile leaves not-run. New app fix needs new-source validation. |
+| Initial candidate tracing |Two first leaves failed before business actions because tracing was started twice; remaining leaves not-run. Shared tracing duplication removed; focused reruns in progress. |
+
+Private reports and frozen contexts are retained under
+`/private/tmp/tfp-web-human-batch-20261203-8lfxes97`. All seven original contexts
+verify against the preserved original harness archive. No full current-source
+cross-browser certificate is claimed. Admin/external-email delivery remains deferred;
+social sign-in excluded. Existing data/evidence/sites retained, no reset/deployment.
+
+
+### Expanded batch follow-up
+
+Harness27c55/appa7 completed16selected passing leaves(12readiness/report/counter/
+pagination/discovery,3location,1previouslypendingmobilelocale), all without retries.
+The three frozen contexts verify against `validated-harness-27c55`. The initial
+candidate tracing conflicts, post-winner edit failure, source-deadline failure and
+hidden-card click failure remain retained in their original reports/source archives.
+Firefox fee validation/320–768pxgeometry passed; mobile was interrupted and remains
+pending. Harness39e936's corrected main contest lifecycle passed **3/3** across Chromium,
+Firefox and mobile Chromium; its source/context is preserved and verified in
+`validated-harness-39e936`. No aggregate/full-source certificate.
+
+Remaining execution: contest self/duplicate voting, directory reaction cancellation,
+forced winner replacement/clear; owner/attendee event submissions and phase gates,
+rich fees/edit and organizer chat; multi-turn messages/history/block safety; exact
+workspace note/file/revoked delivery and public-gallery limits; saved RTL preference
+auth roundtrip. Use saved actors, serial batches and only affected declarations.
+Preserve normal validation, moderation, permissions, existing data and every attempt.
+
+### Latest focused checkpoint — 3 December, afternoon IST
+
+`messages-workspace-pending-chromium`: **4 passed, 1 failed, 3 not run**. History, multi-turn chat/preferences, block/unblock and main opportunity lifecycle passed with saved profiles. File-only workspace DB check exposed empty-string versus null note storage; handler normalization and synchronous checkpoint handling are corrected. Preserve the original failure and `harness-e227-partial`. Next checks exclude those four passes. Legacy local actor preflight is connected to the canonical planner/profile owner; its destructive full launcher was not invoked. See the maintained operations record for exact source/build/result boundaries.
+
+### Focused browser progress — 3 December
+
+- Final strengthened Chromium gallery + Arabic auth journey: **2 passed**, no retries/skips. Root inspected the actual 390px gallery screenshot: all five images rendered and tab labels/counter were readable.
+- Pending Firefox selection: **16 passed**, no failures/retries/skips (23.9 minutes). Includes reactions/judging, event/gallery eligibility, message history/exchange/blocking, workspace notes/files/revocation, five exact gallery images and locale.
+- Mobile selection is running serially; terminal totals are not yet known. Real all-reject/mixed privacy checks follow only after it succeeds. Completed unchanged cases are excluded.
+
+The frozen browser source remains 354d592d2. Final review follow-ups for managed-local authentication admission and keeping the selected scrolling tab visible are held outside that frozen source, to be checked separately after this run. No DB reset or deployment.
+
+## Final selected batch result — 3 December 2026
+
+The selected lifecycle/privacy work has **60 distinct passing browser leaves (20 declarations in Chromium, Firefox and mobile Chromium)** across explicitly source-bound attempts. This does not certify the entire current app or splice earlier evidence into one full run. All original failures and source snapshots remain preserved.
+
+Final quota-safe failed/pending recovery: **2 Chromium +2 Firefox +3 mobile passed**, zero retries/skips. Rejected original bytes remain private and retained; submitted records were reused. Locale uses existing per-browser activity authors, moderation scenarios use predeclared public authors, and actual quotas stay unchanged. Final actor gates:32 authors/33 profiles per engine.
+
+Shared tab read-only follow-up passed18 page/language/browser combinations. Strict guard, affected types/lint, focused contracts and API/Web builds passed; Astro check0 errors/0 warnings. Preview stays at http://localhost:3158/en-in. No reset/seed, evidence deletion, UAT execution or deployment occurred.
+
+The maintained [operations record](tfpphotographers/docs/operations/WEB_HUMAN_E2E_GAP_IMPLEMENTATION_2026_12_03.md) lists remaining broader privacy/admin/email/full-source/host/device certification boundaries. Earlier running-status paragraphs are historical checkpoints.
