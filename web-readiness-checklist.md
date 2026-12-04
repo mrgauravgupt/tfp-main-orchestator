@@ -1,5 +1,18 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## 🎨 Remaining UI states and reusable design components — 4 December 2026
+
+- [x] Inspect24 additional public/member page views and four real dialog states using saved actors; retain original observations and screenshots.
+- [x] Fix confirmed referral copy/contrast, shared submission-close, confirmation viewport-fit, legal-shell contrast and redundant client/presentation code through existing owners.
+- [x] Pass18 affected Web methods,3 controlled close contracts and40 scoped app view states across genuine Chromium/Firefox desktop/phone widths. Preserve the first24-pass/4-failure attempt and rerun only those four failed slots; no full-suite replay.
+- [x] Verify native copy/paste, exact QR download bytes, real lightbox images, keyboard/cancel, viewport fit, footer/TOC navigation and runtime diagnostics. Exact selected DB fields/counts are unchanged; normal notification seen markers remain. Zero new OTPs/business-content writes.
+- [x] Reconcile source/runtime and update canonical documentation. Current Web3158/upstream3177 uses frozen `5d825accf2`, while unchanged API4158/worker stay on `c220b16dd`, same DB/storage. Source publication is separate from deployment.
+- [ ] Operator review: five optional UX proposals (empty-chat entrypoint, compact confirmation, Quick Request identification, tab scroll cues and inline-control hit areas). These are proposals, not implemented features or launch certification blockers.
+
+The [canonical cleanup record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#remaining-web-states-and-design-component-reuse--4-december-2026) owns findings, affected consumers, TODO status, evidence and the UX review table. Earlier64-view evidence is retained and is not replayed as a full suite. Admin/email/native/host and moderation-recovery boundaries remain separate.
+
+**Published product source:** `37e466809` on `main`. This source publication does not deploy or restamp the two frozen browser-evidence identities. Existing passed checks were not rerun as a full CI suite.
+
 ## 🎨 Upload/view and UI token follow-up — 4 December 2026
 
 - [x] Trace eleven user-upload scopes through shared Web/native request projection, authenticated controllers, upload/moderation services and provider ports. Preserve distinct public-rendition and authorized private-view rules.

@@ -1,5 +1,19 @@
 # Human-like E2E flow tracker
 
+## 🎨 Remaining UI states and reusable controls — 4 December 2026
+
+The [readiness checklist](web-readiness-checklist.md) and
+[canonical cleanup record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#remaining-web-states-and-design-component-reuse--4-december-2026)
+record five confirmed finding groups,18 affected Web methods,3 controlled overlay
+contracts and40 selected app views with passing evidence across two frozen Web
+builds. Original four paste-selector failures and all earlier evidence remain;
+only failed/impacted checks were run. No duplicate business journey/registry or
+test-case deletion. Five optional UX proposals are prepared and await review.
+Current Web3158/upstream3177 is `5d825accf2`; API4158/worker remain `c220b16dd` on
+the original data/storage. Saved real actor sessions reused, zero new OTPs or
+business-content writes; normal activity seen markers remain enabled. No reset,
+seed, migration, provider write, full-suite replay or deployment.
+
 ## 🎨 Upload/view and UI-token follow-up — 4 December 2026
 
 The [readiness checklist](web-readiness-checklist.md),
