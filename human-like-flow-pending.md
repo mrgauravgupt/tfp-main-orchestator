@@ -1,11 +1,23 @@
 # Human-like E2E flow tracker
 
+## 🎨 Upload/view and UI-token follow-up — 4 December 2026
+
+The [readiness checklist](web-readiness-checklist.md),
+[storage owner record](tfpphotographers/docs/operations/STORAGE_PORTABILITY_AND_SSOT.md)
+and [UI cleanup record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md)
+track the confirmed fixes and actual focused evidence. All eleven user-upload
+scopes retain the common intent/moderation/storage ports. New UI evidence is64
+representative view states plus4 final upload/lightbox checks; it adds no duplicate
+business journey or certification claim. Original failed attempts remain. Current
+local runtime is `c220b16dd`; DB/storage and saved real sessions are retained.
+No new OTP, seed, reset, migration, provider mutation or deployment occurred.
+
 ## 🧹 Shared code cleanup — 4 December 2026
 
 The [cleanup record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md)
 and [readiness checklist](web-readiness-checklist.md) track the confirmed shared
 policy fixes and their focused validation. No human test case or original result
-was removed/relabelled. Current local Web3158/API4158/worker use `e226484c1` on
+was removed/relabelled. Current local Web3158/API4158/worker use `c220b16dd` on
 the preserved DB/storage; historical contexts retain their tested sources.
 Existing Chromium/Firefox actor sessions were reused with zero new OTPs; no
 business-data, legal-case or moderation mutation was used by the browser checks.

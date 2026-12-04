@@ -4,12 +4,19 @@
 
 Read [the shared-ownership cleanup record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md)
 before inheriting older local process identities or duplicating shared policies.
-Current review Web3158/API4158/worker use frozen source `e226484c1` on the same
+Current review Web3158/API4158/worker use frozen source `c220b16dd` on the same
 DB/storage. Exact process/evidence ownership is private under
-`/private/tmp/tfp-ssot-followup-20261204/local-processes.json`; prior reports remain
+`/private/tmp/tfp-upload-view-ssot-20261204/local-processes-04.json`; prior reports remain
 immutable. Profile/legal limits, locale maps, geography and Vary merging have
 shared owners. Follow-up C09–C12 also share portfolio limits, API/SSR auth-cookie
 policy and browser abort classification; early telemetry uses canonical redaction.
+Upload wire projection now lives in `shared/upload-request`; Web direct/fallback
+and native adapters preserve typed metadata and issued identities. Read the
+[storage/view owner record](tfpphotographers/docs/operations/STORAGE_PORTABILITY_AND_SSOT.md)
+for optional private-preview config, port boundaries and retained validation.
+The same cleanup record covers the UI-token follow-up: canonical JSON/generated
+ports, shared modal surface and44px hit/32px visual close geometry. Preserve
+semantic aliases, original failures and current saved real sessions.
 No schema, moderation, retention or provider-policy change,
 reset, seed or deployment occurred. Prior host/native/email/admin gates remain.
 

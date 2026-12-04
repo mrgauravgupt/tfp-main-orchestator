@@ -1,5 +1,18 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## 🎨 Upload/view and UI token follow-up — 4 December 2026
+
+- [x] Trace eleven user-upload scopes through shared Web/native request projection, authenticated controllers, upload/moderation services and provider ports. Preserve distinct public-rendition and authorized private-view rules.
+- [x] Fix typed fallback metadata, immutable upload identities, multipart framing, private-response/diagnostic policy, preview timing configuration and missing-object cache expiry. Keep limits, checksums, permissions, evidence and object keys intact.
+- [x] Pass120 selected contracts and48 Chromium/Firefox transport methods; retain the interrupted fixture attempt and the misdirected storage wrapper failure separately. No business-data seed/reset or provider mutation.
+- [x] Verify six live existing-session readback/lightbox/local-file-preview controls with no new OTPs or business writes. Preserve the first invalid label-selector attempt; this is scoped UI proof, not new provider-backed E2E certification.
+- [x] Audit token generation and405 Web/291 native source files; fix all seven reported inline/color/letter-spacing violations. No duplicate JSON keys; intentional semantic aliases remain.
+- [x] Apply shared modal surface and close-control geometry:44px click target,32px visual disc and16px glyph. Reuse existing tokens; remove duplicated photo-remove/selector styling.
+- [x] Pass3 Chromium/Firefox/WebKit close-control contracts,27 affected UI/token methods and64 selected public/member view states across Chromium/Firefox desktop/phone. Preserve failed attempts, including driver errors and two unreproduced initial console errors; no blanket all-UI/all-locale certificate.
+- [x] Complete final source/runtime review and canonical records. Current Web3158/upstream3175/API4158/worker use frozen `c220b16dd`, same DB/storage and saved sessions; zero new OTPs/business writes in the UI checks. No reset, seed, migration or deployment.
+
+Records: [storage/upload owners](tfpphotographers/docs/operations/STORAGE_PORTABILITY_AND_SSOT.md) and [UI cleanup/validation](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md). Native device, broad admin/email, moderation recovery and target-host gates remain separate.
+
 ## 🧹 Remaining SSOT follow-up — 4 December 2026
 
 - [x] Recheck326 Web module imports and924 non-test TS/TSX files. Keep the only orphan-runtime candidate (`ReusableGallery.types.ts`): its erased type imports/reexports are real consumers. No speculative unused-code deletion.
