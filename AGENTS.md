@@ -1,5 +1,16 @@
 # Workspace-Wide Agent Notes
 
+## Current code cleanup and local runtime — 4 December 2026
+
+Read [the shared-ownership cleanup record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md)
+before inheriting older local process identities or duplicating shared policies.
+Current review Web3158/API4158/worker use frozen source `48654215f` on the same
+DB/storage. Exact process/evidence ownership is private under
+`/private/tmp/tfp-code-cleanup-20261204/local-processes-02.json`; prior reports remain
+immutable. Profile/legal limits, locale maps, geography and Vary merging have
+shared owners. No schema, moderation, retention or provider-policy change,
+reset, seed or deployment occurred. Prior host/native/email/admin gates remain.
+
 ## Scrolling and protected-write performance — 4 December 2026
 
 Read [the canonical performance record](tfpphotographers/docs/operations/WEB_PERFORMANCE_AND_CAPACITY_2026_12_04.md)

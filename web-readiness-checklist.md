@@ -1,5 +1,19 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## 🧹 Code cleanup and SSOT — 4 December 2026
+
+- [x] Audit current shared ownership, configuration/provider seams and duplicate candidates. Inspect consumers rather than treating repeated names, protocol URLs, fixtures or Astro warnings as defects.
+- [x] C01: reuse canonical geographic distance/radius across matching, recommendations and SQL; fix verified antipodal `NaN` and check four actual PostgreSQL/JavaScript parity cases.
+- [x] C02–C03: share stored locale normalization/alias expansion and framework-neutral `Vary` merging; preserve cache variants, case-insensitive names, header arrays and wildcard semantics.
+- [x] C04–C05: use shared profile/legal field bounds in API validation/sanitization, Web and native inputs; share the strict legal-status lookup DTO. Preserve exact backend limits and capability/permission checks.
+- [x] C06–C07: remove optional location requests on pages without location controls, bound context waiting, reuse existing autocomplete policy and contest feedback copy. Server audit/IP/location and storage/moderation/evidence owners are unchanged.
+- [x] C08: share the unchanged 150-character direct-message maximum across API, Web, native validation/input/counter and HTTP adapter; preserve separate Quick Request/system limits. Seven controlled HTTP methods, one native boundary method and two real saved-session compose checks passed.
+- [x] Validate affected shared/API/Web/native methods, real browser location regressions, architecture/strict-human guard, Web/native types, full workspace ESLint, runtime exports and compiled builds. Actual counts and the two retained initial assertion failures are in the canonical record.
+- [x] Pass six compiled Chromium/Firefox guest/profile checks with saved real sessions and zero new OTPs. Native legal constraints work, ordinary pages issue zero optional location-context requests, and no business mutations were sent.
+- [x] Update local Web3158/API4158/worker to frozen source `48654215f` with the original DB/storage. Keep original evidence/contexts and fallback Web builds; run only the affected post-activation checks.
+
+[Canonical cleanup and validation record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md). Prior native share/location, delivered email, moderation recovery, broader admin, host/legal and create-spike latency acceptance remain separate. This focused cleanup does not certify the entire app as enterprise-ready or production-ready. No reset, seed, deployment or test-case deletion.
+
 ## ⚡ Performance and concurrent-write follow-up — 4 December 2026
 
 - [x] Reproduce scroll presentation delays and late consent layout shift on the compiled local app.

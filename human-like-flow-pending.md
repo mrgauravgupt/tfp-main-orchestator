@@ -1,5 +1,15 @@
 # Human-like E2E flow tracker
 
+## 🧹 Shared code cleanup — 4 December 2026
+
+The [cleanup record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md)
+and [readiness checklist](web-readiness-checklist.md) track the confirmed shared
+policy fixes and their focused validation. No human test case or original result
+was removed/relabelled. Current local Web3158/API4158/worker use `48654215f` on
+the preserved DB/storage; historical contexts retain their tested sources.
+Existing Chromium/Firefox actor sessions were reused with zero new OTPs; no
+business-data, legal-case or moderation mutation was used by the browser checks.
+
 ## ⚡ Separate performance follow-up — 4 December 2026
 
 The [readiness checklist](web-readiness-checklist.md#-performance-and-concurrent-write-follow-up--4-december-2026)
