@@ -1,5 +1,38 @@
 # Human-like E2E flow tracker
 
+## 🛠️ Lifecycle implementation and affected validation — 4 December 2026
+
+- [x] Implement portfolio metadata edits, workspace owner decisions and normal moderation of private image attachments/references through existing shared owners.
+- [x] Extend the in-scope lifecycle/privacy/count/deadline journeys without removing original test declarations or any of the 237 original cases. Current source: 44 specs /249 cases; source coverage is separate from runtime.
+- [x] Pass canonical build/lint/guard and focused API/Web/persistence checks. Preserve the original failures.
+- [x] Back up the existing local DB, apply only the additive enum migration, and start frozen candidate `ea8ee27a3a1cc5c0fa01ed3b7fa0910602704a19` at Web3158/API4158. Same data and storage; no reset/seed/deployment.
+- [x] Complete normal upfront authentication across the three real browser projects: 39 profiles each. Business continuations reuse saved sessions.
+- [x] Inspect failures/screenshots/exact DB/media receipts; fix confirmed causes and rerun only failed/impacted selections. Record the 62 passing slots and remaining native repeat-share failure here and in the [readiness checklist](web-readiness-checklist.md).
+
+Evidence owner: `/private/tmp/tfp-web-lifecycle-20261204`; [detailed implementation and audit](tfpphotographers/docs/operations/WEB_END_USER_E2E_REVIEW_2026_12_04.md). Moderation recovery H06/H07, genuine native location/share, delivered email, broad admin and host acceptance retain their separate limits. Historical results below are unchanged.
+
+### Current validation checkpoint
+
+| Selected local declarations | Scoped passing evidence | Failed / unverified |
+| --- | ---: | --- |
+| Chromium | 21 /21 | None in this selection; passing attempts retain their three actual application revisions. |
+| Genuine Firefox | 21 /21 | None in this selection; all on application `6a500dfde7`. |
+| Mobile Chromium | 20 /21 | CON031's accepted repeat-share step: the real native share UI cancelled; full case remains failed. |
+
+**62 of 63 selected browser slots have passing evidence across immutable attempts**, not a fresh full suite or one source-revision certificate. Firefox and the20 normal mobile journeys passed on actual application/build `6a500dfde7858a2284f863e241af893e91fc14e1`; Chromium retains eight passes from `ea8ee27a`, four from `ccf49c33` and nine from `6a500dfd`, with affected fixes rerun. Frozen human harness10 is `ace86b5a6e3cccf596d566fa81f316156654d99d`. All actors authenticated upfront and business continuations used **zero new OTPs and zero automatic retries**.
+
+The last user-requested mobile retry proved real clipboard copy/paste and one accepted Share. Its second native share returned **“Sharing was cancelled.”** Exact read-only DB proof confirms one LIKE, zero votes and one SHARE with the correct actors; the cancelled operation added nothing. The repeated accepted-share step and final full-case evidence remain unproven. The original three mobile attempts stay failed; no assertion, clipboard API, permission or test result was changed to manufacture a pass. Native computer control reached only the guest browser instance and could not complete the actor's share surface. No further automatic retries are running.
+
+Shared drivers and journal entries reuse the existing real sessions, creations, entries and actions. Fresh-guest retirement checks use the original observed URL after exact DB/storage withdrawal; earlier public viewers can retain their five-minute browser cache. Private no-store signing, original checksums, legal holds and the maximum five moodboard images remain intact. CI/full certification now use visible browsers (Xvfb on Linux); Linux CI execution is configured, not claimed as already run.
+
+Final source/contract/build/affected-check evidence, 62 passing slots, the remaining native failure and original attempt history are owned by the [canonical execution record](tfpphotographers/docs/operations/WEB_END_USER_E2E_REVIEW_2026_12_04.md#affected-retry-checkpoint--4-december) and private `/private/tmp/tfp-web-lifecycle-20261204`. Review [Web3158](http://localhost:3158/en-in); API4158 remains running on the preserved DB/storage. No reset, seed, deployment or full-suite replay. The final passing-evidence review verified 648 distinct captures and 425 read-only persistence receipts; the failed native case is excluded.
+
+**Current product publication:** `7ebcada6e4d73c731807df4a522b6eddcfdba08e` is verified on remote `main`. This source push preserves the documented 62 scoped passes/one failed native repeat-share case and does not deploy or change the retained preview build identity. Root documentation/gitlink publication is recorded in the private Git receipt.
+
+## 🔎 Lifecycle review and source status — 4 December 2026
+
+The [canonical review](tfpphotographers/docs/operations/WEB_END_USER_E2E_REVIEW_2026_12_04.md) retains the original H01–H17 and F01–F04 findings. In-scope implementation is now authored: portfolio editing, workspace review, private image moderation, and the human lifecycle/privacy/count/retention extensions. H06/H07 recovery is deferred; native OS share/device position and external acceptance retain their actual gates. The [readiness checklist](web-readiness-checklist.md#-lifecycle-extension-status--4-december-2026) distinguishes implemented source from current browser evidence. All 237 original IDs remain among 249 cases; no B2 duplication, reset, seed or deployment.
+
 <a id="web-audit27-20261203"></a>
 ## 📌 Current 27-item Web follow-up — 3–4 December continuation
 

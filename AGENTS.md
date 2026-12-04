@@ -1,5 +1,22 @@
 # Workspace-Wide Agent Notes
 
+## Current lifecycle implementation — 4 December continuation
+
+Read the [lifecycle implementation and scoped execution record](tfpphotographers/docs/operations/WEB_END_USER_E2E_REVIEW_2026_12_04.md)
+and the current top sections of the [journey tracker](human-like-flow-pending.md)
+and [readiness checklist](web-readiness-checklist.md) first. They own the actual
+failed/impacted browser results, source identities and pending gates. Portfolio
+metadata edits, workspace owner decisions and private image-file moderation reuse
+the existing command/repository, upload/outbox and shared DTO owners. Apply the
+additive private-image enum migration before these API/worker sources; never squash
+or reset existing migration/data history. PDFs retain their validated private-file
+policy; image AI is not document/malware scanning. Preserve saved real sessions,
+retained originals, holds and every original failure. AI rejection recovery H06/H07
+is explicitly deferred. A visible browser is required for the verified real
+clipboard path; failed headless clipboard attempts remain failures. Do not infer
+full-suite, provider-target, genuine device/native share, delivered-email, broad
+administrator or production-host certification from these selected checks.
+
 ## Current strict-human Web follow-up — 3 December continuation
 
 Read the [current journey tracker](human-like-flow-pending.md#web-audit27-20261203)

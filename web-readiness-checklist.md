@@ -1,5 +1,55 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## 🛠️ Authorized implementation — 4 December 2026
+
+- [x] Add owner portfolio metadata editing, normal transactional re-moderation and shared title/caption/role contracts.
+- [x] Add owner workspace review controls with shared statuses and exact parent/submission fencing.
+- [x] Gate private workspace/reference **images** through the existing moderation/outbox pipeline; keep PDFs on their existing validated private-file path. Add owner-only, uncached review-status polling and same-intent retry.
+- [x] Author the remaining in-scope lifecycle, deadline, reaction/count, portfolio, workspace, privacy and focused enforcement extensions. Preserve all 237 original cases; the ledger now has 249 cases across 44 specs, with the same seven delivered-email blockers.
+- [x] Pass canonical build, architecture/lint, strict-human guard, 39 focused API tests, eight persistence contracts, and affected Web checks including five review/retry regressions. Original failed attempts remain retained.
+- [x] Freeze local application/harness `ea8ee27a3a1cc5c0fa01ed3b7fa0910602704a19`; take a DB dump and apply only the additive private-image enum migration. Keep the same DB/storage and review URL.
+- [x] Finish upfront normal UI authentication for every required actor/browser: 39 profiles per project, including the independent authors; reuse saved sessions throughout business checks.
+- [x] Execute the affected selections across real Chromium/Firefox and mobile Chromium, fix confirmed source/driver causes, and retain actual per-browser results below. One native repeat-share case remains explicitly failed.
+- [x] Reconcile actual source-specific runtime evidence and final source; preserve the native share failure and separately deferred H06/H07 recovery, device location, delivered email, broad admin and host/target acceptance. F04 scorecards are outside the current product.
+
+The detailed review below is the **pre-implementation baseline**. Its unchecked audit rows are not a second work queue or a runtime pass. Current private evidence: `/private/tmp/tfp-web-lifecycle-20261204`. [Review the running website](http://localhost:3158/en-in). No reset, seed or deployment.
+
+### Current validation checkpoint
+
+| Selected local declarations | Scoped passing evidence | Failed / unverified |
+| --- | ---: | --- |
+| Chromium | 21 /21 | None in this selection; passing attempts retain their three actual application revisions. |
+| Genuine Firefox | 21 /21 | None in this selection; all on application `6a500dfde7`. |
+| Mobile Chromium | 20 /21 | CON031's accepted repeat-share step: the real native share UI cancelled; full case remains failed. |
+
+**62 of 63 selected browser slots have passing evidence across immutable attempts**, not a fresh full suite or one source-revision certificate. Firefox and the20 normal mobile journeys passed on actual application/build `6a500dfde7858a2284f863e241af893e91fc14e1`; Chromium retains eight passes from `ea8ee27a`, four from `ccf49c33` and nine from `6a500dfd`, with affected fixes rerun. Frozen human harness10 is `ace86b5a6e3cccf596d566fa81f316156654d99d`. All actors authenticated upfront and business continuations used **zero new OTPs and zero automatic retries**.
+
+The last user-requested mobile retry proved real clipboard copy/paste and one accepted Share. Its second native share returned **“Sharing was cancelled.”** Exact read-only DB proof confirms one LIKE, zero votes and one SHARE with the correct actors; the cancelled operation added nothing. The repeated accepted-share step and final full-case evidence remain unproven. The original three mobile attempts stay failed; no assertion, clipboard API, permission or test result was changed to manufacture a pass. Native computer control reached only the guest browser instance and could not complete the actor's share surface. No further automatic retries are running.
+
+Shared drivers and journal entries reuse the existing real sessions, creations, entries and actions. Fresh-guest retirement checks use the original observed URL after exact DB/storage withdrawal; earlier public viewers can retain their five-minute browser cache. Private no-store signing, original checksums, legal holds and the maximum five moodboard images remain intact. CI/full certification now use visible browsers (Xvfb on Linux); Linux CI execution is configured, not claimed as already run.
+
+Final source/contract/build/affected-check evidence, 62 passing slots, the remaining native failure and original attempt history are owned by the [canonical execution record](tfpphotographers/docs/operations/WEB_END_USER_E2E_REVIEW_2026_12_04.md#affected-retry-checkpoint--4-december) and private `/private/tmp/tfp-web-lifecycle-20261204`. Review [Web3158](http://localhost:3158/en-in); API4158 remains running on the preserved DB/storage. No reset, seed, deployment or full-suite replay. The final passing-evidence review verified 648 distinct captures and 425 read-only persistence receipts; the failed native case is excluded.
+
+**Current product publication:** `7ebcada6e4d73c731807df4a522b6eddcfdba08e` is verified on remote `main`. This source push preserves the documented 62 scoped passes/one failed native repeat-share case and does not deploy or change the retained preview build identity. Root documentation/gitlink publication is recorded in the private Git receipt.
+
+## 🔎 Lifecycle extension status — 4 December 2026
+
+The [deduplicated review and implementation record](tfpphotographers/docs/operations/WEB_END_USER_E2E_REVIEW_2026_12_04.md) owns the H/F definitions, source mapping and immutable attempts. **A checked row below means implemented source; runtime status is only the current table above.** The existing 27-item coverage and historical B2 UAT proof remain separate.
+
+- [x] H01–H03/H05: real contest opening and stale-entry/vote cutoffs, multi-actor reactions/counts, later-page winner and stale-candidate checks.
+- [x] H04 clipboard branch: normal Share → real visible-browser paste → exact repeated-share persistence and counters. Native OS share-sheet cancellation still requires an available native surface.
+- [ ] H06–H07: owner correction after real AI image/text rejection and normal republication. Explicitly deferred to the final moderation-recovery phase.
+- [x] H08–H10: mixed portfolio decisions, delete/refill and stale capacity, investigation-held deletion denial and exact original preservation.
+- [x] H11–H12: natural-start RSVP cutoff/unchanged attendance and valid optional-cover creation with exact null key/fallback.
+- [x] H13–H16: selected participant five-photo limit, cross-project workspace privacy, populated-parent retirement and shared exact DB checkpoints in existing denial/restoration journeys.
+- [x] H17: focused portfolio/contest/entry report enforcement, owner feedback, public retirement and retained evidence. Broad-admin runtime remains deferred.
+- [x] F01: workspace/reference image files use the normal image moderation/outbox gate. Owner-only no-store status and same-intent pending retry are implemented; PDF validation/private acceptance is unchanged and is not malware/document scanning.
+- [x] F02/F03: owner portfolio metadata editor and owner workspace review controls reuse existing Web action/controller/command/repository contracts.
+- F04: multi-judge scorecards are outside the current winner-selection product; no invented controls, scores or direct-API substitute.
+- [ ] Complete the selected browser results and preserve separately pending genuine device location/native share, delivered email, broader engine/device acceptance, broad admin and host/operator/deployed-target gates.
+
+No original tests were deleted, quotas relaxed or data/evidence reset. Source inventory is now 44 specs /249 registered cases (the same seven delivered-email blockers); original237 case IDs remain. Do not treat the earlier237-case review baseline as the current source count or interpret source inventory as runtime certification.
+
 ## 📌 Current result — 3–4 December continuation
 
 > **4 December browser-identity correction:** The persistent actor adapter ignored device descriptors' `defaultBrowserType`. Earlier Firefox-labelled actor contexts therefore used Chromium; their receipts remain preserved but do not certify Firefox. Earlier mobile actor contexts also omitted the descriptor user agent and pixel ratio. The shared adapter is corrected and real engine/session-isolation contracts pass. Genuine PRO017 was then attempted once in each corrected browser project: **0 passed / 3 failed at native detection, zero business-run OTPs**. Normal installed Chrome successfully populated the local guest search location after its real one-time permission prompt; that manual diagnostic does not prove profile save/map/DB readback. See the [device-location follow-up](tfpphotographers/docs/operations/WEB_END_USER_E2E_COVERAGE_AUDIT_2026_12_03.md#real-device-location-and-browser-identity--4-december-2026).
