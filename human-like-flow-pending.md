@@ -3,6 +3,8 @@
 <a id="web-audit27-20261203"></a>
 ## 📌 Current 27-item Web follow-up — 3–4 December continuation
 
+> **4 December correction:** Historical Firefox-labelled persistent actor pages actually used Chromium because the adapter ignored `defaultBrowserType`; prior mobile profiles omitted user agent/pixel ratio. Preserve those reports, but withdraw their Firefox/full phone-emulation claims. The adapter now resolves the real descriptor and passes genuine Chromium/Firefox persistence-isolation contracts. The only selected business check this continuation was PRO017: one attempt per corrected project, **0 passed / 3 native-location failures**, zero business-run OTPs. Installed signed Chrome's manual guest-search detection succeeds, separately from the still-unproven profile-save/map/DB journey. [Canonical diagnosis and next action](tfpphotographers/docs/operations/WEB_END_USER_E2E_COVERAGE_AUDIT_2026_12_03.md#real-device-location-and-browser-identity--4-december-2026).
+
 **Preserve the existing local/UAT DB, data and evidence. Do not reset or seed.** Older reset proposals below are historical and superseded for this continuation.
 
 All 27 additions have executable shared drivers and exact read-only persistence/media assertions. The [canonical audit](tfpphotographers/docs/operations/WEB_END_USER_E2E_COVERAGE_AUDIT_2026_12_03.md) maps every item and records the original attempts; the [readiness checklist](web-readiness-checklist.md) owns remaining release tasks. The ledger preserves all 215 original case IDs and now has 237 cases, with seven delivered-email cases still blocked.
@@ -13,9 +15,9 @@ All 27 additions have executable shared drivers and exact read-only persistence/
 | Firefox | 36 | 1 — genuine device location | 0 |
 | Mobile Chromium | 36 | 1 — genuine device location | 0 |
 
-**108 selected business-flow slots have passing evidence.** Original diagnostic results remain unchanged: Chromium37 =7/30, the corrected interrupted selection =5 passed/13 recorded failures/12 unrun, and the subsequent failed-only attempts retain their actual counts. Firefox37 =34/3 followed by2/2; mobile37 =35/2 followed by the corrected avatar/cover controls. These source-specific attempts are not spliced into a full current-source certificate.
+**108 historical project slots were reported passed, with the corrected engine/device limits above.** Original diagnostic results remain unchanged: Chromium37 =7/30, the corrected interrupted selection =5 passed/13 recorded failures/12 unrun, and subsequent attempts retain their actual counts. Firefox-labelled37 =34/3 followed by2/2; mobile37 =35/2 followed by corrected avatar/cover controls. These cannot certify real Firefox or complete phone-descriptor acceptance.
 
-Final harness `272f4fe19d0d4d175edab270862a016d25a8637e` passed **six focused fresh controls**, two per browser, with zero new OTPs/retries/skips. Its 36 captures have distinct immutable paths and six exact source-bound DB/media receipts. The image file, normal moderation, owned intent and single current link are verified. These explicitly named profile replacements create no duplicate public listing.
+Final harness `272f4fe19d0d4d175edab270862a016d25a8637e` passed **six focused fresh controls**, two per project label with the engine/device limits above, with zero new OTPs/retries/skips. Its 36 captures have distinct immutable paths and six exact source-bound DB/media receipts. The image file, normal moderation, owned intent and single current link are verified. These explicitly named profile replacements create no duplicate public listing.
 
 **Historical capture limit:** the original 16 upload variants shared a custom capture directory because only the leaf title was hashed. Per-leaf videos, native Playwright final-state attachments, reports and DB receipts remain, but the shared custom before/after paths are not independent responsive proof. Full describe/leaf identities and exclusive writes now prevent that overwrite; two actual filesystem/identity regressions and the six browser controls verify the correction. No missing image is recreated or old result restamped.
 
@@ -26,6 +28,13 @@ Saved real actor profiles were authenticated upfront and reused. Normal same-acc
 - [x] Reconcile exact values/counts/media, final capture identities and responsive UI evidence.
 - [x] Publish reviewed product `4455054beef0434341f14fda72b38d833895ea60` to remote `main`; final root commit is recorded in the Git receipt.
 - [ ] Obtain genuine successful device-location proof; keep delivered-email, broad-admin and host/operator acceptance separate.
+- [x] Fix browser engine/descriptor resolution and prove genuine Chromium/Firefox cookie isolation, restart persistence and exact runtime identity in controlled contracts.
+- [x] Attempt only PRO017 in corrected Chromium, Firefox and mobile Chromium with genuine location; preserve all three failures and the original zero-discovery configuration attempt.
+- [ ] Revalidate affected historical Firefox actor journeys and phone-descriptor assumptions after an explicit scoped execution decision; no full suite replay in this location-only task.
+
+**4 December product publication:** `2d9acb23a65b2f7b5c8610a6a5320217c5576407` is remote-verified on `main`, with the native-location gate still open.
+
+**Location continuation evidence:** `/private/tmp/tfp-device-location-20261204`, frozen harness `168f6a0d525f3cec60bccfa633d94229397c49d2`, unchanged application `7db0d9aacd6edd88e40c583ee6c4cdfd992c8998`. Only the existing location actor needed its first actual Firefox login (one real local TEST OTP upfront); all three business attempts used saved sessions and requested zero OTPs. Real installed Chrome's guest-search Detect control populated a location after normal one-time permission; no profile save/DB proof is inferred. No coordinate injection, privacy database edits, reset, seed or deployment.
 
 Private evidence: `/private/tmp/tfp-human-27-20261203/affected-evidence-reconciliation.json`, `final-focused-capture-verification.json`, `resume-v11-affected-status.json`. Business receipts retain application `0216ffd3b0e07895684cdfa302cc5b539df84f6b`; final review build `7db0d9aacd6edd88e40c583ee6c4cdfd992c8998` also preserves main’s two separately validated section-navigation commits. Its combined build and four compiled guest navigation checks passed. Earlier receipts keep their original identities. [Local review site](http://localhost:3158/en-in), API4158, remains running. No DB reset, seed, UAT/prod deployment, key/provider change, purchase or new scheduled job.
 

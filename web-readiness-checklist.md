@@ -2,6 +2,8 @@
 
 ## 📌 Current result — 3–4 December continuation
 
+> **4 December browser-identity correction:** The persistent actor adapter ignored device descriptors' `defaultBrowserType`. Earlier Firefox-labelled actor contexts therefore used Chromium; their receipts remain preserved but do not certify Firefox. Earlier mobile actor contexts also omitted the descriptor user agent and pixel ratio. The shared adapter is corrected and real engine/session-isolation contracts pass. Genuine PRO017 was then attempted once in each corrected browser project: **0 passed / 3 failed at native detection, zero business-run OTPs**. Normal installed Chrome successfully populated the local guest search location after its real one-time permission prompt; that manual diagnostic does not prove profile save/map/DB readback. See the [device-location follow-up](tfpphotographers/docs/operations/WEB_END_USER_E2E_COVERAGE_AUDIT_2026_12_03.md#real-device-location-and-browser-identity--4-december-2026).
+
 **All 27 audited additions are implemented.** The [audit and implementation record](tfpphotographers/docs/operations/WEB_END_USER_E2E_COVERAGE_AUDIT_2026_12_03.md) maps each addition to shared actor, action, media and read-only persistence owners. All **215 original case IDs** remain; the ledger now has **237 cases**, including the same seven blocked delivered-email cases.
 
 Latest executed result per affected slot, across retained source-specific attempts:
@@ -12,9 +14,9 @@ Latest executed result per affected slot, across retained source-specific attemp
 | Firefox | 36 | 1 — genuine device location | 0 |
 | Mobile Chromium | 36 | 1 — genuine device location | 0 |
 
-That is **108 passing selected business-flow slots**. The three device-location attempts correctly rejected preserved autocomplete coordinates; no GPS/provider value was injected. This is selected Web evidence across attempts, not a full same-source, Safari, native-mobile or deployed-host certificate.
+Those are **108 historically passing project slots**. The browser-identity correction above limits their engine/device claims; they are not 108 certified cross-browser slots. The original location attempts rejected preserved autocomplete coordinates; no GPS/provider value was injected. Original reports are unchanged.
 
-The final correction passed **6/6 focused upload controls**, two per browser, with zero retries/skips/new OTPs, **36 unique captures** and six exact DB/media receipts. The prepared form settles before its deliberate offline fault. Capture identities include describe groups and files cannot overwrite prior captures/manifests. Earlier upload variants shared custom screenshot paths: original per-leaf videos, reports, final-state attachments and DB receipts remain, but those shared paths are not independent per-variant responsive proof. Lost captures are not reconstructed or restamped.
+The final correction passed **6/6 focused upload controls**, two per project label with the engine/device limits above, with zero retries/skips/new OTPs, **36 unique captures** and six exact DB/media receipts. The prepared form settles before its deliberate offline fault. Capture identities include describe groups and files cannot overwrite prior captures/manifests. Earlier upload variants shared custom screenshot paths: original per-leaf videos, reports, final-state attachments and DB receipts remain, but those shared paths are not independent per-variant responsive proof. Lost captures are not reconstructed or restamped.
 
 Saved profiles were admitted upfront and reused. Final business continuations requested zero ordinary login OTPs; private-venue sharing retained normal same-account security confirmation. Max five opportunity moodboards, moderation, ownership, private-source checksums and retention rules remain unchanged. Normal UI test actions use the existing DB; no reset, seed, deployment, provider/key change, purchase or new schedule occurred.
 
@@ -24,11 +26,24 @@ Saved profiles were admitted upfront and reused. Final business continuations re
 - [x] Verify the final unique captures, source attribution and focused contracts/types/lint/strict-human guard; inspect responsive UI.
 - [x] Review and publish product changes to `main`; product `4455054beef0434341f14fda72b38d833895ea60` is remote-verified. Root documentation/gitlink publication is recorded in the final Git receipt.
 - [ ] Obtain genuine successful device-location proof on an available OS/browser position source.
+- [ ] Revalidate affected Firefox actor journeys and complete phone-descriptor acceptance with the corrected shared adapter; only PRO017 was selected in the 4 December continuation. Do not replay the full suite without a separate execution decision.
 - [ ] Complete separately deferred delivered-email, broad-admin, operator/legal, host and current deployed-target acceptance. Historical UAT B2 evidence remains valid at its recorded scope.
 
 [Review the retained local website](http://localhost:3158/en-in); API4158. Business receipts retain their actual application/harness identities (`0216ffd3b0e07895684cdfa302cc5b539df84f6b` / `272f4fe19d0d4d175edab270862a016d25a8637e`). The current review build is `7db0d9aacd6edd88e40c583ee6c4cdfd992c8998`: a fresh combined-main build preserving the separate section-navigation commits. Four compiled guest Privacy/Terms navigation checks passed at desktop/phone widths; this separate smoke does not restamp prior business receipts. Private records: `/private/tmp/tfp-human-27-20261203/affected-evidence-reconciliation.json`, `final-focused-capture-verification.json`, and `resume-v11-affected-status.json`. The [journey tracker](human-like-flow-pending.md#web-audit27-20261203) owns the execution summary.
 
 **Product publication:** `4455054beef0434341f14fda72b38d833895ea60` is on remote `main`. The retained local build keeps its actual private build identity; application/package/QA source bytes were compared, not relabelled. No production/UAT deployment follows a Git push.
+
+### 📍 Device-location TODO — 4 December 2026
+
+- [x] Inspect real macOS permissions and the deployed local page's `geolocation=(self)` policy.
+- [x] Correct SSOT actor engine selection and forward the actual descriptor's user agent and pixel ratio; retain separate engine profiles and real issued sessions.
+- [x] Restore Firefox's native provider preferences for the isolated profile-boundary worker; no position, provider URL, navigator override or security bypass.
+- [x] Wait for detection to settle before checking its visible error; attach actual engine/version/secure-context identity.
+- [x] Run one affected PRO017 leaf each in visible Chromium, genuine Firefox and mobile-emulated Chromium. All three stop before save because no native position was returned. Chromium reuses its old session; Firefox's first genuine location-actor sign-in used one real local TEST OTP upfront, then zero during business checks.
+- [x] Verify native detection manually in existing signed Google Chrome on local guest search; allow once, submit no search/profile write, close only that diagnostic tab.
+- [ ] Close genuine device profile-save/map/exact-DB/reload proof after the test browser can supply a real position. Do not copy coordinates from installed Chrome or mark fallback/manual coordinates as device proof.
+
+The 4 December harness/documentation fix is published on product `main` at `2d9acb23a65b2f7b5c8610a6a5320217c5576407`; this does not deploy or close the native-location gate. Private original logs, contexts, traces, videos, actual actor-page screenshots, preserved Chromium profile and Firefox admission: `/private/tmp/tfp-device-location-20261204`. Original empty guest-page final attachments are not actor-page visual evidence. Local Web3158/API4158 remain running; no database reset, seed or deployment.
 
 ### Earlier checkpoints (historical scopes)
 
