@@ -1,5 +1,16 @@
 # Human-like E2E flow tracker
 
+## ⚡ Separate performance follow-up — 4 December 2026
+
+The [readiness checklist](web-readiness-checklist.md#-performance-and-concurrent-write-follow-up--4-december-2026)
+and [performance record](tfpphotographers/docs/operations/WEB_PERFORMANCE_AND_CAPACITY_2026_12_04.md)
+track the shared-shell fixes, actual scroll captures and protected k6 diagnostics.
+These do not add human-E2E passes or replace the browser results below. Load
+checks used six saved ordinary actors on a separate copied DB/storage with real
+auth/ownership/quotas and normal rate limits. The 2s create-spike budget failed;
+1,000 independent successful creations and worker/provider drain remain unproven.
+No reset, seed, new OTP or deployment occurred.
+
 ## 🛠️ Lifecycle implementation and affected validation — 4 December 2026
 
 - [x] Implement portfolio metadata edits, workspace owner decisions and normal moderation of private image attachments/references through existing shared owners.

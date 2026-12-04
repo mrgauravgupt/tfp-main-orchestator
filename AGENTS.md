@@ -1,5 +1,15 @@
 # Workspace-Wide Agent Notes
 
+## Scrolling and protected-write performance — 4 December 2026
+
+Read [the canonical performance record](tfpphotographers/docs/operations/WEB_PERFORMANCE_AND_CAPACITY_2026_12_04.md)
+and the current readiness checklist before inheriting performance/capacity claims.
+Keep normal admission/quotas, stored sessions and private evidence intact. Local
+scrolling improvement and a single-IP six-actor spike are scoped evidence, not
+1,000-user production capacity. The original create-spike latency failure remains
+open for target-host acceptance; do not raise its budget to manufacture a pass.
+No existing DB reset, seed or deployment is part of this work.
+
 ## Current lifecycle implementation — 4 December continuation
 
 Read the [lifecycle implementation and scoped execution record](tfpphotographers/docs/operations/WEB_END_USER_E2E_REVIEW_2026_12_04.md)

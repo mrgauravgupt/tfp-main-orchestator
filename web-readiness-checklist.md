@@ -1,5 +1,21 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## ⚡ Performance and concurrent-write follow-up — 4 December 2026
+
+- [x] Reproduce scroll presentation delays and late consent layout shift on the compiled local app.
+- [x] Fix shared header geometry, first-paint consent and the document-height filtered noise layer. Preserve design tokens, real content, scroll locking, analytics consent and data.
+- [x] Extend the existing report with native scrolling, bottom screenshots, footer reachability and standard CLS session windows. Keep lab frame timing separate from field/INP certification.
+- [x] Complete **48 valid page measurements**: three alternating before/fixed samples across home/opportunities/events/contests and desktop/phone widths. Every footer was reached. Median desktop listing frame p95: **58–59ms →9.2–9.3ms**; CLS: **0.1305 →0.0003–0.0004**.
+- [x] Pass **six compiled shell checks** in genuine Chromium/Firefox at desktop/tablet/phone widths. Inspect actual captures; normal consent/reload, stable headers, phone menus and real footer navigation work with zero console/page errors.
+- [x] Complete staged k6 reads, normal protected creates and retries on the copied DB/storage. Normal authentication, image checksums/ownership, quotas and rate limits stay enabled. Five unsafe fixture/admission cases were rejected before network setup.
+- [x] Verify exact saved values and **six unique opportunities, six entity-moderation plus six image-moderation queued entries**, one creation per ordinary actor and unchanged private bytes. Retry spike adds no entities/jobs/revisions; original records remain intact.
+- [x] Record the **failed 2s create-spike budget**: accepted p95 **2.885s**, with zero server/transport/unclassified errors. In the 1,000-request create spike:6 accepted responses,191 quota denials,803 rate limits; one accepted response replays the smoke. Retry spike:199 accepted replays,801 rate limits, p95 **556ms**, zero DB changes. Denials/replays are not new creations.
+- [x] Rebuild the local review Web with its original service bindings; keep [Web3158](http://localhost:3158/en-in), original DB/storage, API4158 and worker running. Two post-activation desktop/phone checks pass; read-only original-DB comparison confirms no benchmark records entered it. Frozen Web `89e39c4e3`, unchanged API `6a500dfde7`; historical E2E contexts are not restamped.
+- [ ] On the procured host, prove an agreed sustained arrival-rate/latency/error budget with independently eligible real actors, normal uploads and real worker/provider drain. A single-IP six-actor 1,000-VU spike does **not** prove1,000 successful concurrent creations. Resolve/accept the observed create latency against that actual workload.
+- [ ] After deployment is separately authorized, evaluate real-user p75 LCP/INP/CLS. Current results are local compiled TEST lab evidence.
+
+All original review data, storage, actor profiles and failures remain preserved. Load mutations were confined to the new copied `tfp_perf_test_20261204` and copied storage; no reset, seed, new OTP, policy relaxation or deployment. Full workspace lint, Web types/build and affected contracts passed. Private receipts: `/private/tmp/tfp-performance-20261204`; [canonical performance record](tfpphotographers/docs/operations/WEB_PERFORMANCE_AND_CAPACITY_2026_12_04.md).
+
 ## 🛠️ Authorized implementation — 4 December 2026
 
 - [x] Add owner portfolio metadata editing, normal transactional re-moderation and shared title/caption/role contracts.
