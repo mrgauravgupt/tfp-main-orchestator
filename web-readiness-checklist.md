@@ -1,5 +1,17 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## 🧹 Remaining SSOT follow-up — 4 December 2026
+
+- [x] Recheck326 Web module imports and924 non-test TS/TSX files. Keep the only orphan-runtime candidate (`ReusableGallery.types.ts`): its erased type imports/reexports are real consumers. No speculative unused-code deletion.
+- [x] C09: replace repeated portfolio presign/completion/sanitation bounds with the existing shared title maximum. Preserve ownership, checksums, admission, moderation and private-file policy.
+- [x] C10: give API and SSR one configuration-owned auth-cookie constructor. Preserve normal/remembered lifetimes, security flags, compatibility exports and legacy-cookie clearing.
+- [x] C11–C12: share browser abort classification and sanitize early telemetry errors with the existing redaction owner, retaining genuine diagnostics and original error evidence.
+- [x] Pass37 selected configuration/API/Web methods,47 architecture methods/enforcement, strict-human guard, ESLint, affected types and config/API/Web builds. Keep249 human cases/44 specs; no full-suite replay.
+- [x] Pass the telemetry browser contract in Chromium, Firefox and WebKit across immutable attempts. Preserve WebKit's initial missing-binary/cold-start failures; rerun only that failed engine.
+- [x] Complete8 scoped compiled UI checks across retained attempts, including six pending checks at canonical3158. Saved Chromium/Firefox actor sessions work with zero new OTPs, console/page errors or business mutations. WebKit guest checks pass; no new WebKit actor-session framework was added.
+- [x] Keep current Web3158/API4158/worker on frozen `e226484c1`, same DB/storage, upstream3173. Preserve prior contexts, alternate-port CORS failure and refused stale-process activation; no CORS weakening, reset, seed, migration or deployment.
+- [x] Update the [canonical cleanup record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md) with owners, actual results, private receipts and limits. This is focused remediation, not a claim of no remaining possible defects or full current-source/host certification.
+
 ## 🧹 Code cleanup and SSOT — 4 December 2026
 
 - [x] Audit current shared ownership, configuration/provider seams and duplicate candidates. Inspect consumers rather than treating repeated names, protocol URLs, fixtures or Astro warnings as defects.

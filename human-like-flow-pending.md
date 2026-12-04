@@ -5,10 +5,14 @@
 The [cleanup record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md)
 and [readiness checklist](web-readiness-checklist.md) track the confirmed shared
 policy fixes and their focused validation. No human test case or original result
-was removed/relabelled. Current local Web3158/API4158/worker use `48654215f` on
+was removed/relabelled. Current local Web3158/API4158/worker use `e226484c1` on
 the preserved DB/storage; historical contexts retain their tested sources.
 Existing Chromium/Firefox actor sessions were reused with zero new OTPs; no
 business-data, legal-case or moderation mutation was used by the browser checks.
+The second pass adds C09–C12 shared portfolio/cookie/telemetry owners and focused
+contract/browser checks. Thirty-seven selected methods and three engine-specific
+telemetry contracts have passing evidence; original failures remain separate.
+No new whole-journey or host certificate follows from these scoped checks.
 
 ## ⚡ Separate performance follow-up — 4 December 2026
 
