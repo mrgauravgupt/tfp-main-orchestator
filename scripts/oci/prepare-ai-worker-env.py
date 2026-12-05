@@ -3,10 +3,21 @@
 
 from __future__ import annotations
 
+import argparse
+import importlib.util
+import json
 import secrets
+import subprocess
 import sys
 from pathlib import Path
-from urllib.parse import quote, urlsplit, urlunsplit
+from urllib.parse import quote, unquote, urlsplit, urlunsplit
+
+ROOT = Path(__file__).resolve().parents[2]
+_contract_spec = importlib.util.spec_from_file_location(
+    "database_target", ROOT / "tfp-ai-interface/src/tfp_ai_interface/database_target.py"
+)
+_contract = importlib.util.module_from_spec(_contract_spec)
+_contract_spec.loader.exec_module(_contract)
 
 SHARED_AI_KEY_NAMES = (
     "TFP_AI_INTERNAL_API_KEY",
@@ -89,29 +100,62 @@ def resolve_private_storage(values: dict[str, str]) -> dict[str, str]:
     }
 
 
-def main() -> None:
-    root = Path(__file__).resolve().parents[2]
-    app_values = read_env(
-        root / "tfpphotographers/.env.uat",
-        root / "tfpphotographers/.env.uat.local",
-    )
-    target = root / "tfp-ai-interface/.env.uat.local"
-    current = read_env(target)
-    parsed = urlsplit(app_values.get("DATABASE_URL", ""))
-    database = parsed.path.lstrip("/")
-    if not database:
-        raise SystemExit("The app UAT DATABASE_URL is missing")
+def load_app_values(root: Path) -> dict[str, str]:
+    result = subprocess.run([
+        "bash", "-c", 'source "$1/scripts/deploy/load-service-env.sh"; '
+        'load_service_deploy_env "$1" uat || exit 1; '
+        "python3 -c 'import json, os; print(json.dumps(dict(os.environ)))'",
+        "worker-env", str(root),
+    ], capture_output=True, text=True, check=False)
+    if result.returncode:
+        raise ValueError("Could not resolve the canonical UAT application environment")
+    return json.loads(result.stdout)
+
+
+def worker_database_bindings(app_values: dict[str, str], current: dict[str, str]) -> dict[str, str]:
+    app_url = app_values.get("DATABASE_URL", "")
+    _contract.database_target(app_url)
+    parsed = urlsplit(app_url)
     existing_worker_url = urlsplit(current.get("TFP_AI_DATABASE_URL", ""))
-    password = existing_worker_url.password or secrets.token_urlsafe(36)
-    worker_netloc = f"tfp_ai_worker:{quote(password, safe='')}@127.0.0.1:5432"
-    worker_url = urlunsplit(("postgresql", worker_netloc, f"/{database}", "schema=public", ""))
+    password = unquote(existing_worker_url.password or "") or secrets.token_urlsafe(36)
+    host = f"[{parsed.hostname}]" if ":" in parsed.hostname else parsed.hostname
+    worker_netloc = f"tfp_ai_worker:{quote(password, safe='')}@{host}:{parsed.port or 5432}"
+    worker_url = urlunsplit(("postgresql", worker_netloc, parsed.path, parsed.query, ""))
+    return {
+        "TFP_AI_DATABASE_URL": worker_url,
+        "TFP_EXPECTED_DATABASE_URL": _contract.database_target_url(app_url),
+        "TFP_ENV_TARGET": "uat",
+    }
+
+
+def check_worker_database(app_values: dict[str, str], current: dict[str, str]) -> None:
+    if current.get("TFP_ENV_TARGET") != "uat":
+        raise ValueError("The AI worker environment must explicitly target UAT")
+    _contract.assert_same_database(current.get("TFP_AI_DATABASE_URL", ""), app_values.get("DATABASE_URL", ""))
+    _contract.assert_same_database(current.get("TFP_EXPECTED_DATABASE_URL", ""), app_values.get("DATABASE_URL", ""))
+    if urlsplit(current["TFP_AI_DATABASE_URL"]).username != "tfp_ai_worker":
+        raise ValueError("The AI worker must retain its dedicated database role")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="Read-only canonical application/worker DB comparison")
+    parser.add_argument("--env-file", type=Path)
+    args = parser.parse_args()
+    app_values = load_app_values(ROOT)
+    target = args.env_file or ROOT / "tfp-ai-interface/.env.uat.local"
+    current = read_env(target) if target.exists() else {}
+    if args.check:
+        check_worker_database(app_values, current)
+        print("AI worker database matches the canonical UAT application environment")
+        return
 
     update_env(target, {
         "TFP_AI_ENVIRONMENT": "production",
         "TFP_AI_REQUIRE_INTERNAL_API_KEY": "true",
         "TFP_AI_INTERNAL_API_KEY": resolve_shared_ai_key(app_values),
         "TFP_AI_WORKER_ENABLED": "true",
-        "TFP_AI_DATABASE_URL": worker_url,
+        **worker_database_bindings(app_values, current),
         **resolve_private_storage(app_values),
         "TFP_AI_WORKER_POLL_SECONDS": "2",
         "TFP_AI_WORKER_BATCH_SIZE": "4",

@@ -1,5 +1,19 @@
 # Human-like E2E flow tracker
 
+## 🔌 All-provider/configuration follow-up — 5 December 2026
+
+The [readiness checklist](web-readiness-checklist.md#-all-existing-provider-boundaries--5-december-2026)
+and [canonical provider guide](tfpphotographers/docs/operations/PROVIDER_PORTS_AND_MODERATION_2026_12_02.md#all-provider-configuration-follow-up--5-december-2026)
+own this scoped task. Existing ports/factories/configuration are consolidated,
+including worker/app DB alignment and safe resource cleanup. No human case,
+registry, actor session, data or evidence is replaced. Affected lower-level
+contracts and public browser readback do not create new business E2E passes.
+20 public readback slots now pass across Chromium/Firefox at desktop/phone
+widths; the canonical record retains all original failed driver attempts.
+Selected exact DB rows/counts match before/after. Review3158 now uses frozen
+Web3189/API4162 `b49228bf95`; original4158/media/worker is preserved.
+No reset, seed, provider activation, paid model/email call or deployment.
+
 ## ✅ Current cards and email/media SSOT — 5 December 2026
 
 The [readiness checklist](web-readiness-checklist.md) and

@@ -43,6 +43,50 @@ done
 
 sudo -u postgres pg_isready --host 127.0.0.1 --port 5432 --quiet
 
+# Compare the actual PostgreSQL server/database through each service's own
+# credentials. Host aliases and restricted roles may differ; the data target may not.
+sudo /srv/tfp-ai-interface/current/.venv/bin/python - <<'PY'
+import json
+import subprocess
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+from dotenv import dotenv_values
+import psycopg
+
+release = "/srv/tfp-main-uat/current"
+resolved = subprocess.run(
+    ["bash", f"{release}/scripts/run-node20.sh", f"{release}/scripts/env/resolve-env.mjs",
+     "--target", "uat", "--no-runtime-overrides"],
+    cwd=release, capture_output=True, text=True, check=False,
+)
+try:
+    if resolved.returncode:
+        raise ValueError()
+    app = json.loads(resolved.stdout)["applied"]["DATABASE_URL"]
+    # Matches run-main-uat-service.sh's explicit on-host loopback mapping.
+    parsed = urlsplit(app)
+    auth = parsed.netloc.rsplit("@", 1)[0] + "@" if "@" in parsed.netloc else ""
+    app = urlunsplit((parsed.scheme, auth + "127.0.0.1:5432", parsed.path, parsed.query, ""))
+    ai = dotenv_values("/etc/tfp/ai-interface.env")
+    collage = dotenv_values("/etc/tfp/collage-service.env")
+    urls = [app, ai.get("TFP_AI_DATABASE_URL") or "",
+            collage.get("TFP_DATABASE_URL") or collage.get("DATABASE_URL") or ""]
+    identities = []
+    for raw in urls:
+        parsed = urlsplit(raw)
+        query = urlencode([(key, value) for key, value in parse_qsl(parsed.query) if key != "schema"])
+        connection = urlunsplit((parsed.scheme, parsed.netloc, parsed.path, query, ""))
+        with psycopg.connect(connection, connect_timeout=5, options="-c default_transaction_read_only=on") as client:
+            identities.append(client.execute(
+                "SELECT current_database(), oid, pg_postmaster_start_time() "
+                "FROM pg_database WHERE datname = current_database()"
+            ).fetchone())
+    if any(identity != identities[0] for identity in identities[1:]):
+        raise ValueError()
+except Exception:
+    raise SystemExit("Service database identity verification failed; inspect secure bindings without logging credentials") from None
+print("app_ai_collage_database_identity=matched (read-only connections)")
+PY
+
 listeners="$(ss -ltnH)"
 # Check every binding, including simultaneous loopback and specific-address listeners.
 awk '

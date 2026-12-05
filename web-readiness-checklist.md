@@ -1,5 +1,28 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## 📐 Responsive typography and layout — 5 December 2026
+
+- [ ] Inspect shared typography, spacing and breakpoint owners and remaining page consumers.
+- [ ] Verify desktop/tablet/phone text, line height, controls, wrapping and overflow with actual browser evidence.
+- [ ] Fix confirmed issues using existing tokens/components and document affected-only results. Preserve the approved card layout, DB/evidence and running site; no reset or deployment.
+
+## 🔌 All existing provider boundaries — 5 December 2026
+
+- [x] Inventory all current product/gateway/image-service provider seams.
+- [x] Confirm config/factory/SSOT gaps; preserve existing providers and policies.
+- [x] Implement the confirmed fixes and remove redundant wiring together.
+- [x] Align service environment resolution and add fail-closed DB target admission (including worker CLIs); preserve worker roles/data.
+- [x] Validate affected owner selections and 20 public browser slots across Chromium/Firefox desktop/phone widths; preserve original failed attempts.
+- [x] Reconcile the [canonical provider record](tfpphotographers/docs/operations/PROVIDER_PORTS_AND_MODERATION_2026_12_02.md#all-provider-configuration-follow-up--5-december-2026), results and source publication.
+
+No new adapters, provider/model switch, credentials, reset/seed or deployment.
+Only non-secret UAT target/reference metadata was added; existing credentials
+and DB contents remain unchanged. Exact read-only selected rows/counts match.
+Review site: **[localhost:3158/en-in](http://localhost:3158/en-in)** → frozen
+Web3189/API4162 `b49228bf95`. Original4158/media/worker and older previews remain.
+The canonical record holds actual owner counts, commands, original failures and
+separate host/model/provider/admin/email/device evidence limits.
+
 ## 🧩 Current cards and media/email SSOT — 5 December 2026
 
 - [x] Keep existing cards, 1–5 image layout and collage generator; adopt no alternative card design.

@@ -1,5 +1,22 @@
 # Workspace-Wide Agent Notes
 
+## Existing-provider SSOT and environment isolation — 5 December 2026
+
+Read the [provider/DB contract and actual scoped results](tfpphotographers/docs/operations/PROVIDER_PORTS_AND_MODERATION_2026_12_02.md#all-provider-configuration-follow-up--5-december-2026)
+before changing provider composition or worker launch configuration. Existing
+adapters remain; no provider/runtime/model switch or new adapter was introduced.
+Shared admission and owning factories handle selection; application services
+consume ports/normalized results. UAT/production exclude developer API env
+files. Workers/CLIs validate their restricted DB connection against the
+credential-free canonical app target; explicit endpoint mapping preserves the
+UAT loopback topology. The AI UAT secret file received only non-secret target
+metadata, retaining every existing binding. No DB reset/seed/migration or deploy.
+Read-only DB comparison and 20 selected public C/F desktop/phone slots passed.
+Original failures remain; full host/provider/business E2E proof is not inferred.
+The current local review3158 uses frozen Web3189/API4162 `b49228bf95`, retaining
+original4158 media/worker/data/evidence and saved real actor profiles.
+
+
 ## Current code cleanup and local runtime — 4 December 2026
 
 Read [the shared-ownership cleanup record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md)

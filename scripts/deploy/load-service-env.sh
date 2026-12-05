@@ -80,16 +80,52 @@ load_service_deploy_env() {
   fi
   local tfp_env_file="${TFP_ENV_FILE:-$default_tfp_env_file}"
 
-  source_env_file_if_present "$tfp_env_file"
+  if [[ -n "${TFP_ENV_FILE:-}" ]]; then
+    [[ -f "$tfp_env_file" ]] || { echo 'The configured service environment file is missing.' >&2; return 1; }
+    unset TFP_ENV_TARGET
+    source_env_file_if_present "$tfp_env_file"
+    if [[ "$deploy_env" == "uat" || "$deploy_env" == "production" ]]; then
+      [[ "${TFP_ENV_TARGET:-}" == "$deploy_env" ]] || { echo 'An explicit service environment file must declare its matching TFP_ENV_TARGET.' >&2; return 1; }
+    fi
+  else
+    # The same profile resolver used by the app owns DB/storage/target defaults.
+    # Never inherit a developer shell's local DB into a UAT/production deployment.
+    local assignments
+    assignments="$(bash "$root_dir/tfpphotographers/scripts/run-node20.sh" \
+      "$root_dir/tfpphotographers/scripts/env/resolve-env.mjs" \
+      --target "$deploy_env" --shell --no-runtime-overrides)" || return 1
+    eval "$assignments"
+  fi
+  local canonical_database="${DATABASE_URL:-}"
   source_env_file_if_present "$root_dir/.env.deploy.local"
   source_env_file_if_present "$root_dir/.env.deploy.${deploy_env}.local"
 
   if [[ -n "${DEPLOY_DATABASE_HOST_OVERRIDE:-}" ]]; then
     local database_port_override="${DEPLOY_DATABASE_PORT_OVERRIDE:-5432}"
+    canonical_database="$(rewrite_service_postgres_host "$canonical_database" "$DEPLOY_DATABASE_HOST_OVERRIDE" "$database_port_override")"
     DATABASE_URL="$(rewrite_service_postgres_host "${DATABASE_URL:-}" "$DEPLOY_DATABASE_HOST_OVERRIDE" "$database_port_override")"
     DATABASE_DIRECT_URL="$(rewrite_service_postgres_host "${DATABASE_DIRECT_URL:-${DATABASE_URL:-}}" "$DEPLOY_DATABASE_HOST_OVERRIDE" "$database_port_override")"
+    if [[ -n "${TFP_DATABASE_URL:-}" ]]; then
+      TFP_DATABASE_URL="$(rewrite_service_postgres_host "$TFP_DATABASE_URL" "$DEPLOY_DATABASE_HOST_OVERRIDE" "$database_port_override")"
+      export TFP_DATABASE_URL
+    fi
     export DATABASE_URL DATABASE_DIRECT_URL
   fi
+
+  local expected_database
+  expected_database="$(TFP_SERVICE_CANONICAL_DATABASE_URL="$canonical_database" bash "$root_dir/tfpphotographers/scripts/run-node20.sh" --input-type=module - "$root_dir" <<'JS'
+import { pathToFileURL } from 'node:url';
+const { assertSameDatabase, databaseTargetUrl } = await import(pathToFileURL(`${process.argv[2]}/tfpphotographers/scripts/env/database-target.mjs`));
+try {
+  assertSameDatabase(process.env.DATABASE_URL, process.env.TFP_SERVICE_CANONICAL_DATABASE_URL);
+  if (process.env.TFP_DATABASE_URL) assertSameDatabase(process.env.TFP_DATABASE_URL, process.env.DATABASE_URL);
+  process.stdout.write(databaseTargetUrl(process.env.DATABASE_URL));
+} catch {
+  console.error('Service database binding does not match the application environment.');
+  process.exit(1);
+}
+JS
+  )" || return 1
 
   if [[ "$deploy_env" == "uat" ]]; then
     export DEPLOY_HOST="${DEPLOY_HOST:-${OCI_UAT_HOST:-161.118.161.98}}"
@@ -100,7 +136,9 @@ load_service_deploy_env() {
   fi
   export DEPLOY_PORT="${DEPLOY_PORT:-22}"
 
-  export TFP_DATABASE_URL="${TFP_DATABASE_URL:-${DATABASE_URL:-}}"
+  export TFP_ENV_TARGET="$deploy_env"
+  export TFP_DATABASE_URL="$DATABASE_URL"
+  export TFP_EXPECTED_DATABASE_URL="$expected_database"
   export B2_REGION="${B2_REGION:-us-east-005}"
   export B2_PRIVATE_ACCESS_KEY_ID="${B2_PRIVATE_ACCESS_KEY_ID:-}"
   export B2_PRIVATE_SECRET_ACCESS_KEY="${B2_PRIVATE_SECRET_ACCESS_KEY:-}"
