@@ -1,5 +1,15 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## ♻️ Remaining modal and share-control reuse — 5 December 2026
+
+- [x] Inspect remaining non-admin markup/style owners and compare actual retained-member voting controls.
+- [x] Consolidate duplicated vote-confirmation and social-share markup behind small shared components; reuse Button and existing tokens.
+- [x] Remove superseded page-local control styles without changing permissions, public URLs or private delivery. Remove the confirmed dead contest empty-state styling and unused Sass imports; retain components with real source consumers.
+- [x] Test only affected component/browser flows, including cancellation, focus, links, RTL, phone/tablet/desktop/landscape and enlarged layouts. All 39 live slots have passing evidence after one precision-only failed-slot rerun; original attempts remain.
+- [x] Record actual results, preserved evidence/data and the running review site in the [canonical cleanup record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#remaining-contest-controls-and-dead-styles--5-december-2026).
+
+Current review **[localhost:3158/en-in](http://localhost:3158/en-in)** → Web 3204 `db11461eea` / unchanged API 4162 `b49228bf95`. Nine changed application sources match the compiled preview. Exact selected saved values, reaction relations and counts remain unchanged. Static import reachability confirms all 110 Astro components have page-import paths; no unused component file qualified for deletion. Scoped component evidence spans separate retained attempts, not a new full-suite/device/host certificate. No reset, seed or deployment.
+
 ## 🪟 Non-admin pages and modals — text follow-up, 5 December 2026
 
 - [x] Trace shared modal/page text and spacing owners; inspect actual open states and long-copy wrapping.

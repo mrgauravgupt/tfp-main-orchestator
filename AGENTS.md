@@ -94,6 +94,10 @@ clipboard path; failed headless clipboard attempts remain failures. Do not infer
 full-suite, provider-target, genuine device/native share, delivered-email, broad
 administrator or production-host certification from these selected checks.
 
+## Shared contest controls and responsive cleanup — 5 December 2026
+
+Read [remaining control reuse and actual results](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#remaining-contest-controls-and-dead-styles--5-december-2026) before adding voting/share markup or deleting apparently unused UI files. ContestVoteConfirmation and SubmissionShareLinks delegate to the existing Button/Icon/tokens. Current review 3158 → Web 3204 `db11461eea`, API 4162 unchanged; all 39 selected live slots have passing source-specific evidence. Preserve DB/storage/evidence/saved profiles and original failures; no reset, seed or deployment. All 110 Astro components have page-import reachability; that static check does not certify every state or justify deleting source-used authentication/redirect values.
+
 ## Compact mobile UI and shared prompt follow-up — 5 December 2026
 
 Read the [current UI/shared-component record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#compact-mobile-type-aligned-actions-and-shared-prompts--5-december-2026) before repeating these checks. Reuse AuthPrompt, ReactionIcon, shared type/form/overlay owners and the canonical public submission-share URL helpers. Current review3158 forwards to Web3203 `655a038414`, API4162 unchanged. Source-specific UI/share results are separate from full certification; protected report/create guest routes keep normal login gates. Preserve existing data/evidence/sessions and the explicit OS/device/admin/email/inbox/host limits. Broader Playwright TS types now resolve the real DB/storage interfaces; do not reintroduce untyped ambient stubs. No reset, seed or deployment. Only failed/impacted checks.
