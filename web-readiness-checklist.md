@@ -1,5 +1,15 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## 🔎 Remaining-page text and spacing follow-up — 5 December 2026
+
+- [x] Trace remaining non-admin page/component text and width/height owners; inspect 43 live candidate states. Print-poster sizes and intentional reading widths are separate from defects.
+- [x] Fix profile clipping, stretched submission sidebars, auth-brand overflow and excessive narrow-card insets; reuse canonical profile/page-header roles and one adaptive padding mixin.
+- [x] Verify 91 affected C/F page states, including saved-session owner views, real error pages, RTL and enlarged text. The five inspector failures passed failed-only correction; preserve all originals.
+- [x] Verify exact selected saved values/counts, unchanged source/data/evidence and the [actual results](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#remaining-page-typography-and-space--5-december-2026).
+- [x] Finish source review, scoped main publication and current-site handoff. No reset, seed or deployment.
+
+Published product main `8fe7d27732` contains this scoped follow-up. Current review **[localhost:3158/en-in](http://localhost:3158/en-in)** → Web3198 `a652778c68`, unchanged API4162 `b49228bf95`. The preceding responsive closure below retains its own source/attempt identities. Current site/API/original media health return200; the one positively identified superseded Web3197 process was stopped, with all files/data/evidence retained.
+
 ## 📐 Responsive typography and layout — 5 December 2026
 
 - [x] Inspect shared typography, spacing and breakpoint owners and remaining page consumers.
@@ -9,7 +19,7 @@
 - [x] Confirm exact selected DB values/counts, source/build pins, no private-binding matches in 118 compiled assets, and the [maintained results](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#responsive-typography-and-text-layout--5-december-2026).
 - [x] Complete scoped source review, main publication and running-site handoff; no reset or deployment.
 
-Review **[localhost:3158/en-in](http://localhost:3158/en-in)** → Web3197 `8b74e89781`, API4162 `b49228bf95`. Body/field text remains readable; privacy copy is compact. The original data, image paths, worker and actor sessions remain. These are focused UI checks, not new business E2E or whole-app certification. Product main `f899c61e63` contains the reviewed UI/doc changes; the workspace main gitlink follows it. Current site/API/original media health return 200. Six superseded responsive Web processes were stopped after ownership verification; all data/evidence and frozen sources remain.
+At the preceding closure, review3158 used Web3197 `8b74e89781`, API4162 `b49228bf95`. Body/field text remains readable; privacy copy is compact. The original data, image paths, worker and actor sessions remain. These are focused UI checks, not new business E2E or whole-app certification. Product main `f899c61e63` contains the reviewed UI/doc changes; the workspace main gitlink follows it. Current site/API/original media health return 200. Six superseded responsive Web processes were stopped after ownership verification; all data/evidence and frozen sources remain.
 
 ## 🔌 All existing provider boundaries — 5 December 2026
 

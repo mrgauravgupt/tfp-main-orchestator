@@ -1,5 +1,20 @@
 # Workspace-Wide Agent Notes
 
+## Remaining-page text/layout closure — 5 December 2026
+
+Read the [remaining-page text record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#remaining-page-typography-and-space--5-december-2026)
+and current checklist before inheriting earlier preview identities. Profile
+roles/breakpoints, adaptive card insets, compact task headings and intrinsic
+submission-sidebar height reuse existing owners. All91selected current-source
+C/F page states pass; the five failed inspector selections have their own passing
+closure.14contracts and four controlled browser methods are separate from human
+business certification. Current review3158 → Web3198 frozen `a652778c68`, API4162
+`b49228bf95`; original4158/media/worker and exact selected saved data remain.
+Evidence: `/private/tmp/tfp-remaining-text-20261205-q4fvsbm4`. No new OTP, reset,
+seed, business-form submission or deployment; preserve every original attempt.
+Shared auth CSS also feeds MFA, but broad admin/email/device/host proof remains
+separate. Do not replay completed human suites or relabel print-poster sizing.
+
 ## Responsive text and spacing closure — 5 December 2026
 
 Read the [canonical responsive text record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#responsive-typography-and-text-layout--5-december-2026)
@@ -9,7 +24,7 @@ and full-width detail text reuse existing owners. Normal card/media composition,
 private files/data/evidence and saved actors remain. All 82 selected compact-text
 slots have source-specific passing receipts; later 24 detail/eight fallback
 selections reran only after their respective fixes. No full final-source business,
-WebKit/device, email/admin or host certificate follows. Current review3158 uses
+WebKit/device, email/admin or host certificate follows. At that prior closure, review3158 used
 Web3197 frozen `8b74e89781`, API4162 `b49228bf95`; original4158/media/worker stay.
 Evidence/process ownership: `/private/tmp/tfp-responsive-type-20261205-0zoyysen`.
 Stop only positively identified superseded responsive Web processes. No reset,
