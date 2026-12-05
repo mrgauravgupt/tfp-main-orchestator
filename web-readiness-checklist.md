@@ -1,5 +1,16 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## 🗓️ Remaining event presentation and readiness check — 5 December 2026
+
+- [x] Refresh the read-only production-profile doctor: 12 existing DB/service/legal inputs remain; no provider or credential change.
+- [x] Verify event/gallery/organizer styles against actual consumers and retained states; preserve shared lightbox and count states.
+- [x] Fix selected RSVP logical-end alignment in RTL. Reduce the event stylesheet from 593 to 218 lines and remove six unused aliases/retired generators. Fee padding already worked: remove redundant local declarations instead of adding an override.
+- [x] Verify seven component methods and 25 selected live states with source-specific C/F/WebKit evidence. Final generator cleanup passes six affected live selections after one failed-only inspector closure and four paired layout/image comparisons. Exact saved RSVP/counts, fees, image lineage and selected fixtures remain unchanged.
+- [x] Pass 25 affected contracts, final Web typecheck, scoped lint, token synchronization, architecture/strict-human guards and compiled build. Preserve original failures; do not relabel these as a full business suite.
+- [x] Record [actual results and launch gates](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#remaining-event-presentation-and-readiness--5-december-2026).
+
+Current review **[localhost:3158/en-in](http://localhost:3158/en-in)** → Web 3210 `abe461f10d` / unchanged API 4162 `b49228bf95`. Data/private files/evidence and real sessions remain; zero new OTPs, reset, seed or deployment. Production still has 12 DB/service/legal inputs. Host/target acceptance, device/email/admin, deferred moderation recovery and the existing capacity budget remain open at documented scopes; this is not a full launch certificate.
+
 ## 📱 Portfolio and application forms — responsive follow-up, 5 December 2026
 
 - [x] Inspect the remaining portfolio upload/editor, application form and shared role controls using existing owners and saved sessions.

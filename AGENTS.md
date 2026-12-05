@@ -1,5 +1,17 @@
 # Workspace-Wide Agent Notes
 
+## Remaining event UI and readiness — 5 December 2026
+
+Read the [event cleanup record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#remaining-event-presentation-and-readiness--5-december-2026)
+and checklist before inheriting older previews. Logical RSVP spacing/shared fee
+styling remain; event CSS shrinks from 593 to 218 lines with six unused aliases removed.
+Current review 3158 → Web 3210 frozen `abe461f10d`, API 4162 unchanged. Source-specific
+browser/DB/image receipts and original failures stay in
+`/private/tmp/tfp-event-ui-cleanup-20261205-i0hwnkdx`. No OTP/business mutation,
+reset, seed or deployment. Production still has 12 canonical DB/service/legal inputs;
+host/device/email/admin/moderation-recovery and capacity acceptance stay separate.
+Stop only positively owned superseded task Web processes.
+
 ## Remaining-page text/layout closure — 5 December 2026
 
 Read the [remaining-page text record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#remaining-page-typography-and-space--5-december-2026)
