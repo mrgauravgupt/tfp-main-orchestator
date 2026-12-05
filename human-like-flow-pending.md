@@ -1,5 +1,9 @@
 # Human-like E2E flow tracker
 
+## 🎨 Compact mobile UI and reusable prompts — 5 December 2026
+
+The [checklist](web-readiness-checklist.md) and [canonical record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#compact-mobile-type-aligned-actions-and-shared-prompts--5-december-2026) own this follow-up. Shared mobile roles, modal text/RTL, aligned report actions, AuthPrompt and colored ReactionIcon consumers are implemented. Source-specific 351 page slots close after 132 failed/impacted checks; final 40 prompt/gate selections pass. Real saved-session duplicate Share passes in C/F with exact canonical read-only reaction/count checks and fresh UI readback. Firefox clipboard bytes match; Chromium clipboard byte readback remains unavailable. No strict-human case/registry is removed or recertified from these scoped results. Broader Playwright TS typing is repaired and passes; the existing OS/native/admin/email/inbox/device/host gates remain explicit. Current review 3158 → Web 3203 `655a038414` / API 4162. Exact selected data, originals and sessions remain; no reset, seed or deployment.
+
 ## 🔎 Remaining-page text follow-up — 5 December 2026
 
 The [checklist](web-readiness-checklist.md) and [canonical text record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#remaining-page-typography-and-space--5-december-2026) own this UI-only follow-up. All91selected current-source C/F states pass, including existing owner sessions, Arabic and real enlarged-text settings. Normal profile sizes retain their roles; narrow profiles, auth cards and submission sidebars now use available space. Original inspector/product failures remain. No business human case is newly certified, removed or bypassed; no DB reset/seed, OTP or deployment. Current review3158 → Web3198 `a652778c68` / API4162; original4158/media/worker and exact selected data remain.

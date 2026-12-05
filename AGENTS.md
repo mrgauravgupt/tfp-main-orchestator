@@ -94,6 +94,10 @@ clipboard path; failed headless clipboard attempts remain failures. Do not infer
 full-suite, provider-target, genuine device/native share, delivered-email, broad
 administrator or production-host certification from these selected checks.
 
+## Compact mobile UI and shared prompt follow-up — 5 December 2026
+
+Read the [current UI/shared-component record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#compact-mobile-type-aligned-actions-and-shared-prompts--5-december-2026) before repeating these checks. Reuse AuthPrompt, ReactionIcon, shared type/form/overlay owners and the canonical public submission-share URL helpers. Current review3158 forwards to Web3203 `655a038414`, API4162 unchanged. Source-specific UI/share results are separate from full certification; protected report/create guest routes keep normal login gates. Preserve existing data/evidence/sessions and the explicit OS/device/admin/email/inbox/host limits. Broader Playwright TS types now resolve the real DB/storage interfaces; do not reintroduce untyped ambient stubs. No reset, seed or deployment. Only failed/impacted checks.
+
 ## Current strict-human Web follow-up — 3 December continuation
 
 Read the [current journey tracker](human-like-flow-pending.md#web-audit27-20261203)

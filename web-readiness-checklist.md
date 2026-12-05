@@ -1,5 +1,18 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## 🪟 Non-admin pages and modals — text follow-up, 5 December 2026
+
+- [x] Trace shared modal/page text and spacing owners; inspect actual open states and long-copy wrapping.
+- [x] Implement a compact mobile type scale below the existing 768px breakpoint through semantic roles, retaining root text preferences, readable full-form fields and 44px touch targets.
+- [x] Fix confirmed modal heading clearance, auth insets, squeezed creation options and clipped lightbox copy through existing tokens/mixins. Preserve permissions, image composition and close/cancel behavior.
+- [x] Put shared detail report flags beside the CTA group and remove the reserved blank row.
+- [x] Unify repeated guest sign-in prompts under one shared component, with wrapping copy, an end-aligned button and RTL support; retain all existing reaction gates.
+- [x] Validate 351 selected C/F page states; close the three genuine failures through 132 failed/impacted checks. Preserve original source identities. Verify shared prompts and normal guest gates across C/F/WebKit, RTL and enlarged text; final 40 affected states pass.
+- [x] Verify colored Like/Vote/Share reuse and live duplicate Share behavior with saved C/F sessions, canonical read-only DB checks and fresh readback. Public links strip query/fragment state; Firefox clipboard bytes match. Chromium clipboard byte-readback limits remain explicit.
+- [x] Reconcile exact selected data/evidence and [actual results/limits](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#compact-mobile-type-aligned-actions-and-shared-prompts--5-december-2026). Keep the site running; no reset or deployment.
+
+Current review **[localhost:3158/en-in](http://localhost:3158/en-in)** → Web 3203 `655a038414` / API 4162 `b49228bf95`. All 38 changed application sources match the compiled preview; selected DB values/counts remain exact. This is scoped UI/sharing evidence. The broader Playwright TS check now passes after restoring actual DB/storage interfaces and removing an obsolete untyped stub; original failures remain. Native share-sheet delivery, inbox/admin/email/device/host certification remain separate.
+
 ## 🔎 Remaining-page text and spacing follow-up — 5 December 2026
 
 - [x] Trace remaining non-admin page/component text and width/height owners; inspect 43 live candidate states. Print-poster sizes and intentional reading widths are separate from defects.
