@@ -1,5 +1,16 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## ♻️ Activity/workspace architecture and SSOT — 6 December 2026
+
+- [x] Trace HTTP/use-case/repository and existing provider/configuration owners; preserve real adapters, schemas, private/public storage and evidence policy. Architecture scan and 47 boundary methods pass; no new provider or framework.
+- [x] Reuse filter-chip, Button, ReportLink, canonical localized return paths and generic form styling; add accessible field names from existing translations. Remove English-only report-client copy in favor of existing catalog attributes.
+- [x] Remove 193 net stylesheet lines, 11 unused local aliases, the no-op activity prefix and duplicated fixture compilation/history dependencies. All 740 retained CSS selector scopes remain exact; no business test, asset, private file or evidence is deleted.
+- [x] Validate 46 selected lower-level methods, types/lint/build/guards, 29 compiled page checks and four focused localized report-dialog checks. Saved C/F sessions require zero new OTPs; independent C/F/WebKit guests and controlled WebKit report checks retain their actual scope.
+- [x] Check exact 205 messages, the retained application/workspace attachment and two related reports. Report cancellation creates nothing; only normal activity seen acknowledgements advance. Preserve every original failed attempt and correct the older-preview attribution separately.
+- [x] Finish final diff/health review, scoped main publication and owned superseded-process cleanup; retain exact identities in the private publication receipt.
+
+Current review **[localhost:3158/en-in](http://localhost:3158/en-in)** → Web3213 `1fecc1a3ce` / unchanged API4162 `b49228bf95`. [Actual implementation, evidence and limits](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#workspaceactivity-architecture-and-cleanup--6-december-2026). No reset, seed, provider change or deployment. Active chat composer has no retained active fixture here; historical business/provider proofs and the 12 production inputs plus host/device/email/admin/moderation-recovery/capacity gates remain explicit.
+
 ## 🏠 Home/search ownership and regional defaults — 5 December 2026
 
 - [x] Inspect remaining home/search styles and adjacent form defaults against actual consumers and baseline UI.

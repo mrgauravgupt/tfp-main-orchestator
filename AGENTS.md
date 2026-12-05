@@ -1,5 +1,19 @@
 # Workspace-Wide Agent Notes
 
+## Activity/workspace SSOT and architecture — 6 December 2026
+
+Read [the activity/workspace cleanup record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#workspaceactivity-architecture-and-cleanup--6-december-2026)
+before restoring local chip/form/button skins, no-op activity prefixes or copied
+report English. Reuse filter-chip, Button, ReportLink, generic controls and existing
+catalogs. Localized return paths use middleware localizedPathname, not the rewritten
+Astro pathname. Existing provider/configuration/port and persistence owners remain;
+47 architecture methods pass, with no new adapter or provider change. Current
+review3158 → Web3213 frozen `1fecc1a3ce`, API4162 unchanged. Scoped 29-page/four-dialog
+results retain exact data, saved sessions and original failures, including the
+separate older-preview attribution correction. No reset/seed/deployment/new OTP;
+12 production inputs and external/deferred gates remain open at recorded scopes.
+Private scope/process/source/evidence: `/private/tmp/tfp-workspace-activity-ui-20261205-xta62yol`.
+
 ## Home/search SSOT and regional defaults — 5 December 2026
 
 Read [the home/search cleanup record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#homesearch-ownership-and-regional-request-defaults--5-december-2026)
