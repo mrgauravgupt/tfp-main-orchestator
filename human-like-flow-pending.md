@@ -1,5 +1,20 @@
 # Human-like E2E flow tracker
 
+## ✅ Localized UI follow-up — 5 December 2026
+
+- [x] Fix confirmed shared RTL heading/close overlap, duplicate Firefox calendar icon, legal case input masking and nine unused report-style families using existing owners/tokens.
+- [x] Complete only affected local checks:11 focused Web methods,2 existing date-picker methods,6 C/F/WebKit layout contracts and40 unique compiled C/F desktop/phone English/Arabic slots across preserved result attempts. No business E2E case removed or relabelled.
+- [x] Compare exact selected existing values/relations/counts with read-only DB transactions; reuse real saved actor profiles with zero new OTPs/business writes.
+- [x] Review source/runtime and update the [canonical cleanup record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#remaining-localized-dialogs-and-form-chrome--5-december-2026). Web3158/upstream3182 uses `4198cd86f9`; backend4158/worker remain `c220b16dd`, same DB/storage.
+
+Original failure logs/result rows and initial before-images remain. Five diagnostic
+screenshots were overwritten by the first rerun; the canonical record identifies
+the limit and exclusive-writer correction. No reset, seed, migration or deployment.
+This scoped UI check does not alter the existing admin/email/device/host or
+moderation-recovery deferrals and does not certify a new full human suite.
+Published product source is `429f223114` on `main`; this does not deploy or
+restamp the local build.
+
 ## ✅ Five approved UX improvements — 4 December 2026
 
 All five proposals are implemented through current shared components/tokens.

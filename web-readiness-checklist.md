@@ -1,5 +1,25 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## 🎨 Remaining localized UI states — 5 December 2026
+
+- [x] Review remaining pages/states; preserve source-bound observations and failures.
+- [x] Fix confirmed shared RTL dialog overlap, duplicate native date icons, legal case credential presentation and unused report styles without adding parallel UI/token owners.
+- [x] Run only affected local contracts and compiled Chromium/Firefox views, with independent WebKit layout coverage.
+- [x] Reconcile results, exact preserved data/session/runtime identities and final diff.
+
+[Canonical plan and actual results](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#remaining-localized-dialogs-and-form-chrome--5-december-2026). No reset, seed or deployment; admin/email/host and moderation-recovery boundaries remain separate.
+
+Actual results:11 focused Web methods,2 existing date-picker browser methods,
+6 Chromium/Firefox/WebKit LTR/RTL layout contracts, and40 unique selected compiled
+Chromium/Firefox slots across retained attempts. Final Web3158/upstream3182 is
+`4198cd86f9`; backend4158/worker remain `c220b16dd`. Exact selected DB fields/counts
+and sessions are retained; zero new OTPs/business writes. Original failures remain.
+Five diagnostic screenshot filenames were accidentally reused; the canonical
+record explicitly documents that evidence limitation and the exclusive-writer
+correction. This is scoped UI proof, not full-suite or host certification.
+Published product source: `429f223114` on `main`; the frozen runtime/evidence
+identity above is unchanged.
+
 ## ✅ Approved UX improvements — 4 December 2026
 
 - [x] Implement all five approved improvements with existing shared owners: actionable empty chat, compact confirmation, Quick Request brief, native tab-edge cues and44px help/location controls.
