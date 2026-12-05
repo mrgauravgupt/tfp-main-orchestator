@@ -94,6 +94,10 @@ clipboard path; failed headless clipboard attempts remain failures. Do not infer
 full-suite, provider-target, genuine device/native share, delivered-email, broad
 administrator or production-host certification from these selected checks.
 
+## Portfolio forms and deeper dead-style cleanup — 5 December 2026
+
+Read the [current responsive/form cleanup record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#portfolio-forms-and-deeper-dead-style-cleanup--5-december-2026) before restoring retired manual galleries or duplicating form/picker styles. Reuse FormActions, Button, adaptive spacing and shared type/focus utilities. Shared header initialization preserves native fragment/focus state; actual menu transitions own scroll restoration. Current review 3158 → Web 3208 `5fea02389c`, API 4162 unchanged. All 56 selected live slots have passing source-specific evidence, with seven gallery/image comparisons and final preview/editor/header increments; no blanket whole-app/host certification follows. Preserve data/private files/evidence/sessions and every original failure. No reset, seed or deployment; only failed/impacted checks.
+
 ## Shared contest controls and responsive cleanup — 5 December 2026
 
 Read [remaining control reuse and actual results](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#remaining-contest-controls-and-dead-styles--5-december-2026) before adding voting/share markup or deleting apparently unused UI files. ContestVoteConfirmation and SubmissionShareLinks delegate to the existing Button/Icon/tokens. Current review 3158 → Web 3204 `db11461eea`, API 4162 unchanged; all 39 selected live slots have passing source-specific evidence. Preserve DB/storage/evidence/saved profiles and original failures; no reset, seed or deployment. All 110 Astro components have page-import reachability; that static check does not certify every state or justify deleting source-used authentication/redirect values.

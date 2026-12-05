@@ -1,5 +1,16 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## 📱 Portfolio and application forms — responsive follow-up, 5 December 2026
+
+- [x] Inspect the remaining portfolio upload/editor, application form and shared role controls using existing owners and saved sessions.
+- [x] Fix confirmed narrow/enlarged portfolio layout and picker sizing; reuse existing form actions, Button tokens and visually hidden utility. Explicit keyboard tab stop retains native file picking in WebKit.
+- [x] Remove application-submit and role-Add paint overrides; preserve validation, agreements, role limits and the upload/moderation pipeline. Remove 734 lines of confirmed dead styling, including one unimported CSS file; retain active shared galleries/winner styling and every existing test.
+- [x] Remove ten unused local Sass aliases with exact compiled-CSS parity. Remove the empty preview's 6rem reservation and fix shared header initialization/scroll/focus and WebKit Escape handling; retain nested-dialog priority.
+- [x] Validate only affected controls/pages across browsers: all 30 component-layout slots pass; all 56 live slots have passing evidence after six failed-only closures. Seven paired gallery/layout/image-byte comparisons pass after final generator cleanup. Exact retained portfolio values, ownership and selected fixture counts match.
+- [x] Record [actual results and limits](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#portfolio-forms-and-deeper-dead-style-cleanup--5-december-2026), original failures and the running review site. Preserve all data/evidence; no reset, seed or deployment.
+
+Current review **[localhost:3158/en-in](http://localhost:3158/en-in)** → Web 3208 `5fea02389c` / unchanged API 4162 `b49228bf95`. Seven application files are byte-exact to the compiled source; the orphan stylesheet is absent. The final preview/header increments pass three selected component slots, three header methods and two actual saved-session editor/menu journeys. Existing data, private delivery, evidence and saved C/F sessions remain intact with no business writes/new OTPs. Host/legal/device/email/admin, moderation recovery and full/current deployed-target acceptance remain separately pending; focused UI proof is not a blanket deploy-ready certificate.
+
 ## ♻️ Remaining modal and share-control reuse — 5 December 2026
 
 - [x] Inspect remaining non-admin markup/style owners and compare actual retained-member voting controls.
