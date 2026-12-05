@@ -1,5 +1,18 @@
 # Workspace-Wide Agent Notes
 
+## Home/search SSOT and regional defaults — 5 December 2026
+
+Read [the home/search cleanup record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#homesearch-ownership-and-regional-request-defaults--5-december-2026)
+and checklist before restoring local suggestion-button paint, duplicate home
+mobile image arrays or INR literals in the Web Quick Request create form. Existing
+Button/image helpers and middleware currency context own those concerns. Scoped
+38-state UI, eight paired and 387-selector receipts retain original failures;
+they do not certify whole business/host readiness. Current review 3158 → Web 3211
+frozen `80d5aae00a`, API 4162 unchanged. Exact data and sessions remain, zero new
+OTP/business submissions, no reset/seed/deployment. Evidence and process identity:
+`/private/tmp/tfp-search-home-cleanup-20261205-j26apob4`. The canonical twelve
+production inputs and inherited external/deferred gates remain separate.
+
 ## Remaining event UI and readiness — 5 December 2026
 
 Read the [event cleanup record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#remaining-event-presentation-and-readiness--5-december-2026)

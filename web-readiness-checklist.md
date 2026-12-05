@@ -1,5 +1,17 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## 🏠 Home/search ownership and regional defaults — 5 December 2026
+
+- [x] Inspect remaining home/search styles and adjacent form defaults against actual consumers and baseline UI.
+- [x] Replace 36.78px suggestion anchors with shared Button links and 44px targets; retain canonical labels, URLs, keyboard navigation and normal Back behavior.
+- [x] Reuse home image arrays across desktop/mobile; remove duplicate hero fallback and 314 lines of verified retired styling. Preserve all assets, active dynamic classes and actual result/activity components.
+- [x] Use the canonical request currency for Web Quick Request prefill and missing-currency submission fallback; verify USD/INR defaults and explicit EUR review. Preserve saved data, historical detail fallback, DTO validation and native Phase 2 scope.
+- [x] Complete only affected checks: 38 selected C/F/WebKit UI states pass through a 25/13 initial attempt and 13 failed-only closures; eight paired layout/image comparisons pass. All 387 retained CSS selector scopes and original home image lists remain exact.
+- [x] Pass 45 affected contracts, nine final search methods, Web types/lint/build, token/boundary/strict-human guards; verify exact selected DB data and member counters. Retain every original failure and source identity.
+- [x] Finish final source/diff/health review and publish the scoped product/workspace changes; exact identities and remote/clean verification are retained in the private publication receipt.
+
+Current review **[localhost:3158/en-in](http://localhost:3158/en-in)** → Web 3211 `80d5aae00a` / unchanged API 4162 `b49228bf95`. [Actual scope and results](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#homesearch-ownership-and-regional-request-defaults--5-december-2026). Zero new OTPs or business submissions; no reset, seed or deployment. Production still has the same 12 DB/service/legal inputs and documented host/device/email/admin/moderation-recovery/capacity gates; no blanket launch certificate follows.
+
 ## 🗓️ Remaining event presentation and readiness check — 5 December 2026
 
 - [x] Refresh the read-only production-profile doctor: 12 existing DB/service/legal inputs remain; no provider or credential change.
