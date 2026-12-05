@@ -1,5 +1,9 @@
 # Human-like E2E flow tracker
 
+## 📐 Responsive text and space follow-up — 5 December 2026
+
+The [readiness checklist](web-readiness-checklist.md) and [canonical cleanup record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#responsive-typography-and-text-layout--5-december-2026) own the shared typography/form/nav/pagination and compact policy/detail-width fixes. Original failures and saved real actor sessions remain; no business test is removed, bypassed or relabelled by the focused component/public readbacks. All 82 selected compact-text states have source-specific passing receipts; the last 24 detail/eight fallback selections passed after their respective fixes. Selected exact DB values/counts and final app/source pins match. Current review3158 → Web3197 `8b74e89781` / API4162. This is scoped UI evidence, not a replay of completed business E2E. Published product main `f899c61e63` and the workspace gitlink retain the scoped results. No reset, seed or deployment.
+
 ## 🔌 All-provider/configuration follow-up — 5 December 2026
 
 The [readiness checklist](web-readiness-checklist.md#-all-existing-provider-boundaries--5-december-2026)

@@ -1,5 +1,20 @@
 # Workspace-Wide Agent Notes
 
+## Responsive text and spacing closure — 5 December 2026
+
+Read the [canonical responsive text record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#responsive-typography-and-text-layout--5-december-2026)
+and maintained readiness checklist before inheriting older preview identities.
+Compact policy/consent copy, shared form/type roles, large-text grid/nav/pagination
+and full-width detail text reuse existing owners. Normal card/media composition,
+private files/data/evidence and saved actors remain. All 82 selected compact-text
+slots have source-specific passing receipts; later 24 detail/eight fallback
+selections reran only after their respective fixes. No full final-source business,
+WebKit/device, email/admin or host certificate follows. Current review3158 uses
+Web3197 frozen `8b74e89781`, API4162 `b49228bf95`; original4158/media/worker stay.
+Evidence/process ownership: `/private/tmp/tfp-responsive-type-20261205-0zoyysen`.
+Stop only positively identified superseded responsive Web processes. No reset,
+seed, migration, provider activation or deployment; do not delete original failures.
+
 ## Existing-provider SSOT and environment isolation — 5 December 2026
 
 Read the [provider/DB contract and actual scoped results](tfpphotographers/docs/operations/PROVIDER_PORTS_AND_MODERATION_2026_12_02.md#all-provider-configuration-follow-up--5-december-2026)

@@ -2,9 +2,14 @@
 
 ## 📐 Responsive typography and layout — 5 December 2026
 
-- [ ] Inspect shared typography, spacing and breakpoint owners and remaining page consumers.
-- [ ] Verify desktop/tablet/phone text, line height, controls, wrapping and overflow with actual browser evidence.
-- [ ] Fix confirmed issues using existing tokens/components and document affected-only results. Preserve the approved card layout, DB/evidence and running site; no reset or deployment.
+- [x] Inspect shared typography, spacing and breakpoint owners and remaining page consumers.
+- [x] Verify affected desktop/tablet/phone text, line height, controls, wrapping and overflow with actual C/F browser evidence, including real Firefox 20/32px preferences.
+- [x] Fix confirmed shared font/control/nav/pagination issues, compact privacy/legal copy and remove unused title width/padding and metadata columns. Preserve the approved card/media composition, DB/evidence and running site.
+- [x] Finish 82 selected compact-text readbacks with source-specific passing receipts; rerun only the 24 detail and eight fallback slots affected by final fixes. Original failures remain.
+- [x] Confirm exact selected DB values/counts, source/build pins, no private-binding matches in 118 compiled assets, and the [maintained results](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#responsive-typography-and-text-layout--5-december-2026).
+- [x] Complete scoped source review, main publication and running-site handoff; no reset or deployment.
+
+Review **[localhost:3158/en-in](http://localhost:3158/en-in)** → Web3197 `8b74e89781`, API4162 `b49228bf95`. Body/field text remains readable; privacy copy is compact. The original data, image paths, worker and actor sessions remain. These are focused UI checks, not new business E2E or whole-app certification. Product main `f899c61e63` contains the reviewed UI/doc changes; the workspace main gitlink follows it. Current site/API/original media health return 200. Six superseded responsive Web processes were stopped after ownership verification; all data/evidence and frozen sources remain.
 
 ## 🔌 All existing provider boundaries — 5 December 2026
 
@@ -18,7 +23,7 @@
 No new adapters, provider/model switch, credentials, reset/seed or deployment.
 Only non-secret UAT target/reference metadata was added; existing credentials
 and DB contents remain unchanged. Exact read-only selected rows/counts match.
-Review site: **[localhost:3158/en-in](http://localhost:3158/en-in)** → frozen
+At provider closure, review3158 used frozen
 Web3189/API4162 `b49228bf95`. Original4158/media/worker and older previews remain.
 The canonical record holds actual owner counts, commands, original failures and
 separate host/model/provider/admin/email/device evidence limits.
@@ -34,7 +39,7 @@ separate host/model/provider/admin/email/device evidence limits.
 - [x] Read-only selected DB values/relations/counts match exactly: 38 actors, 25 opportunities, 15 events, 15 contests, 8 Quick Requests. Zero new OTPs/business writes; data/storage, private files, original evidence and saved profiles retained.
 - [x] Finish final no-store cache-policy readback, source review and running-site handoff. Product source is committed; publication is recorded below.
 
-Current review site: **[localhost:3158/en-in](http://localhost:3158/en-in)** →
+At the earlier card closure, review3158 used
 Web 3188 frozen `a19c869019`; API 4160 is `e64e1b1f9`. Original4158/media/worker and
 prior3182 remain preserved. Final 6 C/F share-image checks plus actual 404/400 cache
 controls pass. Source pins, selected DB values/counts and 115 compiled public assets
