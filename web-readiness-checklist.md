@@ -1,5 +1,33 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## 🧩 Current cards and media/email SSOT — 5 December 2026
+
+- [x] Keep existing cards, 1–5 image layout and collage generator; adopt no alternative card design.
+- [x] Fix all five findings: shared ready-public candidate selection; OG/sitemap fallback; list/search query projection; event/contest media frame; redundant/dead fit/hover styles.
+- [x] Fix observed global OG asset routing, SSRF-safe configured public-media loading, profile renderer declarations and WebP-to-PNG output. Verify actual photo pixels and screenshots; file signatures alone were insufficient.
+- [x] Audit email use cases/port/adapters. Share implemented provider IDs, exhaustive factory and EMAIL_CONFIG bindings; retain existing Resend/console only. No SES implementation or provider/key change.
+- [x] Pass 63 unique scoped methods including the cache withdrawal follow-up: media/query/route, real cross-browser CSS/UI, email/config/runtime/SDK HTTP and renderer/network/pixel contracts. Retain unselected methods and all original failures.
+- [x] Verify 16 compiled C/F desktop/phone listing/search slots with exact titles/attributes/counts and image SHA256, plus 6 generated opportunity/contest/profile share-image slots. READY collages appear in the sitemap; no signed capabilities.
+- [x] Read-only selected DB values/relations/counts match exactly: 38 actors, 25 opportunities, 15 events, 15 contests, 8 Quick Requests. Zero new OTPs/business writes; data/storage, private files, original evidence and saved profiles retained.
+- [x] Finish final no-store cache-policy readback, source review and running-site handoff. Product source is committed; publication is recorded below.
+
+Current review site: **[localhost:3158/en-in](http://localhost:3158/en-in)** →
+Web 3188 frozen `a19c869019`; API 4160 is `e64e1b1f9`. Original4158/media/worker and
+prior3182 remain preserved. Final 6 C/F share-image checks plus actual 404/400 cache
+controls pass. Source pins, selected DB values/counts and 115 compiled public assets
+are reviewed; zero secret matches. This is 22 unique scoped compiled selections
+across retained sources, not a whole-suite/current-source release certificate.
+
+The [canonical cleanup record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#current-cards-retained-five-media-ssot-fixes--5-december-2026)
+owns exact owners, source-specific results, original failures, runtime identities
+and the future provider-extension contract. Real delivered email, broad admin,
+moderation recovery, genuine device-location and host acceptance remain separate.
+No reset, seed, migration, provider operation, full-suite replay or deployment.
+
+Published product source: `9ae811f3576e3ad9388778458925bdceb3684757` on
+`main`, with `[skip ci]` to avoid an unrequested full-suite run. Source publication
+is separate from deployment; the frozen local build identities above remain exact.
+
 ## 🎨 Remaining localized UI states — 5 December 2026
 
 - [x] Review remaining pages/states; preserve source-bound observations and failures.

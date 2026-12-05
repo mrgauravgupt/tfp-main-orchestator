@@ -1,5 +1,27 @@
 # Human-like E2E flow tracker
 
+## ✅ Current cards and email/media SSOT — 5 December 2026
+
+The [readiness checklist](web-readiness-checklist.md) and
+[canonical cleanup record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#current-cards-retained-five-media-ssot-fixes--5-december-2026)
+track this focused follow-up. All five listing-media findings are implemented
+with current card/collage visuals retained. Email IDs/admission, runtime config
+and adapter registration share canonical owners; Resend remains unchanged and
+SES is not implemented. Local contracts include real SDK loopback HTTP, actual
+OG PNG/WebP pixels and public browser readback. No business E2E case is deleted,
+duplicated or counted as newly passed by these lower-level checks. The strict
+guard remains 44 specs/249 cases; runtime/source scope and original failures are
+explicit. Final 63 selected methods and 22 unique scoped compiled selections pass across
+retained source-specific attempts. The running review site 3158 forwards to
+Web 3188 (`a19c869019`); API 4160 is `e64e1b1f9`, with original4158/media/worker
+preserved. The checklist owns final no-store/source/data/evidence receipts.
+Data/storage/private files/evidence and saved real actor sessions are retained;
+zero new OTPs or business writes, no reset, seed, migration or deployment.
+Admin/email delivery, moderation-recovery, device and host gates remain separate.
+
+Product source: `9ae811f35` on `main`; frozen runtime receipts remain unchanged.
+No human E2E suite or production/UAT deployment was triggered by this follow-up.
+
 ## ✅ Localized UI follow-up — 5 December 2026
 
 - [x] Fix confirmed shared RTL heading/close overlap, duplicate Firefox calendar icon, legal case input masking and nine unused report-style families using existing owners/tokens.
