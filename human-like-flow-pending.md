@@ -1,5 +1,18 @@
 # Human-like E2E flow tracker
 
+## ✅ Five approved UX improvements — 4 December 2026
+
+All five proposals are implemented through current shared components/tokens.
+The [readiness checklist](web-readiness-checklist.md) and
+[approved UX record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#approved-five-item-ux-implementation--4-december-2026)
+own32 focused Web passes,6 controlled browser contracts and38 selected compiled
+app views with passing source-specific evidence. Original failures remain; only
+failed/impacted checks continued. No human case was deleted or duplicate business
+ledger introduced. Current Web3158/upstream3181 is frozen `c84ffd54ff`; unchanged
+API4158/worker retain `c220b16dd`, original DB/storage and saved real sessions.
+Zero new OTPs/business-content writes; no reset, seed, migration or deployment.
+Actual device location, email/admin/host gates remain separate.
+
 ## 🎨 Remaining UI states and reusable controls — 4 December 2026
 
 The [readiness checklist](web-readiness-checklist.md) and

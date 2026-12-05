@@ -1,5 +1,19 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## ✅ Approved UX improvements — 4 December 2026
+
+- [x] Implement all five approved improvements with existing shared owners: actionable empty chat, compact confirmation, Quick Request brief, native tab-edge cues and44px help/location controls.
+- [x] Remove repeated home/search32px button definitions; retain compact glyphs, localized copy, permissions, normal location behavior and full request descriptions.
+- [x] Pass32 focused Web methods and6 actual Chromium/Firefox/WebKit LTR/RTL layout contracts, including compact/long confirmations,44px targets, overlay/inline clearance and native tab behavior.
+- [x] Complete38 unique selected compiled-site views across genuine Chromium/Firefox desktop/phone widths, across retained source-specific attempts. Preserve failures; rerun only failed/impacted selections. Zero new OTPs/business-content writes; no full-suite replay.
+- [x] Reconcile source/runtime and exact existing DB fields/counts. Current Web3158/upstream3181 is frozen `c84ffd54ff`; API4158/worker remain `c220b16dd`, same DB/storage. Original data, real sessions and evidence retained; no reset, seed, migration or deployment.
+
+The [approved implementation record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#approved-five-item-ux-implementation--4-december-2026) owns scope and actual evidence. Previous40-view results remain historical and are not reused as proof of the new behavior.
+Final source/runtime review completed5 December2026. The tested runtime files and
+new layout test match the frozen build; original failures and data remain retained.
+Published product source: `d50c7e2f2` on `main`; source publication does not deploy
+or restamp the original browser-evidence/build identities.
+
 ## 🎨 Remaining UI states and reusable design components — 4 December 2026
 
 - [x] Inspect24 additional public/member page views and four real dialog states using saved actors; retain original observations and screenshots.
@@ -7,7 +21,7 @@
 - [x] Pass18 affected Web methods,3 controlled close contracts and40 scoped app view states across genuine Chromium/Firefox desktop/phone widths. Preserve the first24-pass/4-failure attempt and rerun only those four failed slots; no full-suite replay.
 - [x] Verify native copy/paste, exact QR download bytes, real lightbox images, keyboard/cancel, viewport fit, footer/TOC navigation and runtime diagnostics. Exact selected DB fields/counts are unchanged; normal notification seen markers remain. Zero new OTPs/business-content writes.
 - [x] Reconcile source/runtime and update canonical documentation. Current Web3158/upstream3177 uses frozen `5d825accf2`, while unchanged API4158/worker stay on `c220b16dd`, same DB/storage. Source publication is separate from deployment.
-- [ ] Operator review: five optional UX proposals (empty-chat entrypoint, compact confirmation, Quick Request identification, tab scroll cues and inline-control hit areas). These are proposals, not implemented features or launch certification blockers.
+- [x] Operator approved the five UX proposals in the subsequent request. Current implementation and evidence are tracked in the new section above; this historical row is not runtime proof.
 
 The [canonical cleanup record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#remaining-web-states-and-design-component-reuse--4-december-2026) owns findings, affected consumers, TODO status, evidence and the UX review table. Earlier64-view evidence is retained and is not replayed as a full suite. Admin/email/native/host and moderation-recovery boundaries remain separate.
 
