@@ -5,7 +5,8 @@
 - [x] Fix17 shared contest-action readback without another business submission;6 contracts/types/lint pass.
 - [x] Fix18 shared report duplicate return-path check;3 controlled browser methods/lint pass.
 - [x] Fix19 canonical discovery prerequisite repair through real owner forms; exact13/page assertions retained.
-- [ ] Remaining uncertain uploads and Quick Request eligibility/resume.
+- [x] Fix20 location-bound Quick Request actor setup/resume and exhausted expansion UI; old request retained and normal controls used.
+- [ ] Remaining upload preparation/explicit experiment reconciliation.
 - [ ] Failed/pending browser continuation with saved sessions and a separate commit per fix. No reset, bypass or deployment; preserve every original failure and review3158.
 
 
