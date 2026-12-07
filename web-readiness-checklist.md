@@ -11,6 +11,7 @@
 - [x] Fix22: retain the journaled workspace-download project/delivery; reconcile exact committed bytes/ownership and reuse the participant application. Remove the duplicate owner-decision driver. Original legacy soft-deleted projects/evidence remain; types/lint/guard pass, browser closure pending.
 - [x] Fix23: fingerprint complete action identities before portable evidence-path truncation. Three identity/overwrite regressions and lint pass; original catalog `EEXIST` failure remains, corrected-source human closure pending.
 - [x] Fix24: exact application assertions share the rendered catalog's localized role-prefix expectation. Focused regression/types/lint/guard pass; saved workspace project/delivery/application remain for corrected-source readback. The current Chromium child continues; next browsers wait for the corrected source.
+- [x] Fix25: replace the copied Quick Request message-report driver with the existing shared modal helper, including cancel/exact persistence/focus/duplicates; types/lint/guard pass. Corrected-source runtime pending.
 - [ ] Rerun only failed/pending/impacted flows across Chromium, Firefox and mobile Chromium, using saved real profiles. Prior completed passes remain excluded; source fixes are not human runtime passes.
 - [ ] Record actual closures and commit each fix separately with validation and remaining limits.
 

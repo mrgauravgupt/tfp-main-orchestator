@@ -11,6 +11,7 @@
 - [x] Fix22 workspace delivery/application resume through existing scenario/form/read-only owners; duplicate local decision driver removed. Runtime closure pending.
 - [x] Fix23 full-identity action evidence paths;3 regressions pass, no overwrite guard relaxation. Corrected-source catalog readback pending.
 - [x] Fix24 localized exact application-message assertion reused by workspace/catalog; regression/types/lint/guard pass, runtime closure pending.
+- [x] Fix25 Quick Request message reporting through the shared modal; exact report reconciliation retained, types/lint/guard pass, runtime pending.
 - [ ] Failed/pending browser continuation with saved sessions and a separate commit per fix. No reset, bypass or deployment; preserve every original failure and review3158.
 
 
