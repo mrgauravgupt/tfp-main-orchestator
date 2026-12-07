@@ -6,7 +6,8 @@
 - [x] Fix18 shared report duplicate return-path check;3 controlled browser methods/lint pass.
 - [x] Fix19 canonical discovery prerequisite repair through real owner forms; exact13/page assertions retained.
 - [x] Fix20 location-bound Quick Request actor setup/resume and exhausted expansion UI; old request retained and normal controls used.
-- [ ] Remaining upload preparation/explicit experiment reconciliation.
+- [x] Fix21 upload preparation before reservation;46 original zero-intent failures verified read-only, original journals retained. Explicit `repair21` experiment pending browser execution.
+- [ ] Workspace delivery/application resume without duplicate records.
 - [ ] Failed/pending browser continuation with saved sessions and a separate commit per fix. No reset, bypass or deployment; preserve every original failure and review3158.
 
 
