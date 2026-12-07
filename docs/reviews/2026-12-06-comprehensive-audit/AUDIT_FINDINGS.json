@@ -1,0 +1,167 @@
+{
+  "auditDate": "2026-12-06",
+  "workspaceRoot": "/Users/hexa/Desktop/tfp-main-orchestator",
+  "mode": "read-only",
+  "summary": {
+    "totalFindings": 13,
+    "bySeverity": { "P0": 0, "P1": 5, "P2": 6, "P3": 2, "P4": 0 }
+  },
+  "findings": [
+    {
+      "id": "FIND-001",
+      "category": "Architecture / Boundaries",
+      "title": "Command-store prisma aliases and service-layer raw SQL bypass enforce-boundaries.mjs",
+      "severity": "P1",
+      "confidence": "Confirmed",
+      "status": "Confirmed",
+      "file": "tfpphotographers/scripts/architecture/enforce-boundaries.mjs",
+      "startLine": 140,
+      "endLine": 302,
+      "effort": "L"
+    },
+    {
+      "id": "FIND-002",
+      "category": "Database / Performance",
+      "title": "N+1 publicEntityMedia queries across 6 API list endpoints",
+      "severity": "P1",
+      "confidence": "Confirmed",
+      "status": "Confirmed",
+      "file": "tfpphotographers/apps/api/src/modules/media/application/media-delivery-query.ts",
+      "startLine": 118,
+      "endLine": 135,
+      "effort": "M"
+    },
+    {
+      "id": "FIND-003",
+      "category": "Build / Package SSOT",
+      "title": "packages/shared/dist stale; missing isContestResourcePreviewable runtime export",
+      "severity": "P1",
+      "confidence": "Confirmed",
+      "status": "Confirmed",
+      "file": "tfpphotographers/packages/shared/src/contest-resource.ts",
+      "startLine": 22,
+      "endLine": 22,
+      "effort": "S"
+    },
+    {
+      "id": "FIND-004",
+      "category": "Testing / Cross-Surface SSOT",
+      "title": "Mobile E2E guard fails on 7 unclassified Web features",
+      "severity": "P1",
+      "confidence": "Confirmed",
+      "status": "Confirmed",
+      "file": "tfpphotographers/apps/mobile/src/presentation/testing/__tests__/e2e-guard.contract.test.ts",
+      "startLine": 120,
+      "endLine": 120,
+      "effort": "S"
+    },
+    {
+      "id": "FIND-005",
+      "category": "Testing / AI Service",
+      "title": "6 failing tests in tfp-ai-interface/tests/test_image_request_budget.py",
+      "severity": "P1",
+      "confidence": "Confirmed",
+      "status": "Confirmed",
+      "file": "tfp-ai-interface/tests/test_image_request_budget.py",
+      "startLine": 57,
+      "endLine": 170,
+      "effort": "S"
+    },
+    {
+      "id": "FIND-006",
+      "category": "Testing / Web UI",
+      "title": "2 failing Vitest specs in apps/web after component refactoring",
+      "severity": "P2",
+      "confidence": "Confirmed",
+      "status": "Confirmed",
+      "file": "tfpphotographers/apps/web/tests/utils/media-descriptor-rendering.test.ts",
+      "startLine": 8,
+      "endLine": 11,
+      "effort": "S"
+    },
+    {
+      "id": "FIND-007",
+      "category": "Testing / Config",
+      "title": "tfp-collage-service server.test.js fails on databaseTarget check ordering + stale dist/",
+      "severity": "P2",
+      "confidence": "Confirmed",
+      "status": "Confirmed",
+      "file": "tfp-collage-service/src/databaseTarget.ts",
+      "startLine": 33,
+      "endLine": 35,
+      "effort": "S"
+    },
+    {
+      "id": "FIND-008",
+      "category": "Testing / Configuration",
+      "title": "packages/storage unit tests fail 3/63 when invoked outside with-test-env.sh",
+      "severity": "P2",
+      "confidence": "Confirmed",
+      "status": "Confirmed",
+      "file": "tfpphotographers/packages/storage/tests/image-metadata.test.ts",
+      "startLine": 11,
+      "endLine": 11,
+      "effort": "S"
+    },
+    {
+      "id": "FIND-009",
+      "category": "Architecture / Routes",
+      "title": "Fat route files with inline business logic, projections, and duplicate error helpers",
+      "severity": "P2",
+      "confidence": "Confirmed",
+      "status": "Confirmed",
+      "file": "tfpphotographers/apps/api/src/modules/quick-request/quick-request.routes.ts",
+      "startLine": 40,
+      "endLine": 120,
+      "effort": "M"
+    },
+    {
+      "id": "FIND-010",
+      "category": "Maintainability / Complexity",
+      "title": "Oversized files and 4,689 lines of untyped plain JS in Web admin scripts",
+      "severity": "P2",
+      "confidence": "Confirmed",
+      "status": "Confirmed",
+      "file": "tfpphotographers/apps/web/src/scripts/admin/index.js",
+      "startLine": 1,
+      "endLine": 1495,
+      "effort": "L"
+    },
+    {
+      "id": "FIND-011",
+      "category": "UI Reusability",
+      "title": "9+ Web modal/dialog/lightbox components duplicate close-button markup; 50+ raw <button> tags",
+      "severity": "P2",
+      "confidence": "Confirmed",
+      "status": "Confirmed",
+      "file": "tfpphotographers/apps/web/src/components/ConfirmDialog.astro",
+      "startLine": 12,
+      "endLine": 12,
+      "effort": "M"
+    },
+    {
+      "id": "FIND-012",
+      "category": "Dead Code / Observability",
+      "title": "Unused Astro imports, console.error bypassing Pino, retained historical repo",
+      "severity": "P3",
+      "confidence": "Confirmed",
+      "status": "Confirmed",
+      "file": "tfpphotographers/apps/web/src/pages/quick-requests/[requestId].astro",
+      "startLine": 11,
+      "endLine": 11,
+      "effort": "S"
+    },
+    {
+      "id": "FIND-013",
+      "category": "Type Safety",
+      "title": "Scattered as any type assertions across repositories, UI components, and handlers",
+      "severity": "P3",
+      "confidence": "Confirmed",
+      "status": "Confirmed",
+      "file": "tfpphotographers/packages/database/src/repositories/base.repository.ts",
+      "startLine": 1,
+      "endLine": 100,
+      "effort": "S"
+    }
+  ]
+}

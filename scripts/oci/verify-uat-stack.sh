@@ -19,6 +19,7 @@ units=(
   tfp-main-uat-web.service
   tfp-ai-interface.service
   tfp-ai-interface-worker.service
+  tfp-moderation-service.service
   tfp-collage-service.service
   cloudflared.service
 )
@@ -36,6 +37,7 @@ for endpoint in \
   http://127.0.0.1:4000/ready \
   http://127.0.0.1:8080/health \
   http://127.0.0.1:7011/health/live \
+  http://127.0.0.1:7001/health/live \
   http://127.0.0.1:7004/health/live \
   http://127.0.0.1:7003/health/live; do
   curl --fail --silent --show-error --max-time 15 "$endpoint" >/dev/null
@@ -87,10 +89,39 @@ except Exception:
 print("app_ai_collage_database_identity=matched (read-only connections)")
 PY
 
+# Verify the running gateway, not just a prepared environment file. The image
+# provider must serve the same policy-v2 pipeline selected by local human E2E.
+sudo /srv/tfp-ai-interface/current/.venv/bin/python - <<'PY_IMAGE_MODERATION'
+import json
+import subprocess
+from pathlib import Path
+from urllib.request import Request, urlopen
+from tfp_ai_interface.provider_ids import IMAGE_DEFAULT_MAX_SIDE
+
+pid = subprocess.check_output(
+    ["systemctl", "show", "tfp-ai-interface.service", "-p", "MainPID", "--value"], text=True,
+).strip()
+try:
+    entries = Path(f"/proc/{int(pid)}/environ").read_bytes().split(b"\0")
+    bindings = dict(entry.split(b"=", 1) for entry in entries if b"=" in entry)
+    request = Request("http://127.0.0.1:7011/health/ready", headers={
+        "x-internal-api-key": bindings[b"TFP_AI_INTERNAL_API_KEY"].decode(),
+    })
+    with urlopen(request, timeout=20) as response:
+        readiness = json.load(response)
+    if readiness.get("provider") != "moderation_v2" or readiness.get("status") != "ready":
+        raise ValueError()
+    if bindings.get(b"TFP_AI_IMAGE_MAX_SIDE") != str(IMAGE_DEFAULT_MAX_SIDE["moderation_v2"]).encode():
+        raise ValueError()
+except Exception:
+    raise SystemExit("UAT image moderation parity failed: require ready moderation_v2 with 1024-pixel preprocessing") from None
+print("image_moderation_pipeline=moderation_v2 (authenticated running gateway)")
+PY_IMAGE_MODERATION
+
 listeners="$(ss -ltnH)"
 # Check every binding, including simultaneous loopback and specific-address listeners.
 awk '
-BEGIN { split("4000 5432 7003 7004 7011 8080", required); for (i in required) ports[required[i]]=1 }
+BEGIN { split("4000 5432 7001 7003 7004 7011 8080", required); for (i in required) ports[required[i]]=1 }
 {
   address=$4; port=address; sub(/^.*:/, "", port)
   host=address; sub(/:[^:]*$/, "", host)
@@ -114,7 +145,7 @@ if [[ -e /srv/tfp-folder-moderation ]]; then
 fi
 
 printf 'active_units=%s\n' "${#units[@]}"
-printf 'reachable_loopback_endpoints=6\n'
+printf 'reachable_loopback_endpoints=7\n'
 printf 'database=ready\n'
 printf 'private_listeners=loopback-only\n'
 EOF

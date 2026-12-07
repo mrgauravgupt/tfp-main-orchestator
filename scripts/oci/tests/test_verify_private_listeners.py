@@ -9,7 +9,7 @@ class PrivateListenerTest(unittest.TestCase):
         source = (Path(__file__).parents[1] / "verify-uat-stack.sh").read_text()
         program = re.search(r"awk '\n(.*?)\n}' <<<", source, re.S).group(1) + "\n}"
         rows = [f"LISTEN 0 128 127.0.0.1:{port} 0.0.0.0:*" for port in
-                (4000, 5432, 7003, 7004, 7011, 8080) if port != missing]
+                (4000, 5432, 7001, 7003, 7004, 7011, 8080) if port != missing]
         return subprocess.run(["awk", program], input="\n".join(rows) + "\n" + extra,
                               text=True, capture_output=True)
 
@@ -28,3 +28,11 @@ class PrivateListenerTest(unittest.TestCase):
         result = self.check("LISTEN 0 128 [::1]:4000 [::]:*", missing=4000)
         self.assertEqual(result.returncode, 1)
         self.assertIn("Required loopback listener is missing: 127.0.0.1:4000", result.stderr)
+
+    def test_moderation_inference_must_be_private_and_present(self):
+        exposed = self.check("LISTEN 0 128 0.0.0.0:7001 *:*")
+        self.assertEqual(exposed.returncode, 1)
+        self.assertIn("exposed beyond loopback: 7001", exposed.stderr)
+        missing = self.check(missing=7001)
+        self.assertEqual(missing.returncode, 1)
+        self.assertIn("Required loopback listener is missing: 127.0.0.1:7001", missing.stderr)

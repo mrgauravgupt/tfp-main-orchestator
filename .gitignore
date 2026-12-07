@@ -26,3 +26,7 @@ JUNK/
 # Operator-only provider administration; never application runtime configuration.
 .env.b2-admin.local
 .env.backup-maintenance.production.local
+
+# Python interpreter output; application data and evidence stay untouched.
+__pycache__/
+*.py[cod]

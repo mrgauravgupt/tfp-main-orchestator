@@ -1,5 +1,69 @@
 # Workspace-Wide Agent Notes
 
+## Current review/commit priority — 7 December 2026
+
+Reviewed all-files checkpoint is committed locally on main: product `26847e19b`, AI `b8ee142`, collage `ca95a60`; this root commit records the corresponding gitlinks/audit/checklist. Working trees are intended clean. Pending15 is stopped, not running; actual E2E closure remains12passed/22failed/139unrun. Canonical same-spec runners retain headed and headless options. No reset, deployment or private evidence/profile deletion.
+
+The operator now explicitly requests reviewing and committing **all current project changes**, followed by remaining failed/impacted E2E closure. Read [the current review/RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md) and root checklist. Pending15 was stopped after Chromium ordinary12passed/22failed/0retries;16 failures share the old planned-action readback guard. Firefox preauthentication interrupted with zero business completions;139 total slots remain unrun. Keep original outer status immutable; current pointer records review/commit priority and derived terminal observation. Do not infer current test activity from older paragraphs. Preserve saved sessions, data/private originals/evidence and review3158; no reset, seed, policy change or deployment. Fixture reuse remains allowed. The obsolete headed-full-application-suite.mjs is already absent; canonical runners support both visibility modes, with actual OS-dependent clipboard/location checks headed.
+
+
+## Current failed-only local E2E repair — 7 December 2026
+
+The latest operator instruction removes strict photo allocation and allows fixture reuse. Do not restore `FreshPhotoAllocator`, global claims, theme-reservation or exhaustion gates. Existing choices remain read-only compatibility evidence. Keep every test, real UI login/moderation/permissions and exact read-only DB/media protection. Read the current root checklist and [canonical RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md) before inheriting older no-reuse notes. Pending11 was safely interrupted27passed/7failed/1interrupted/161unrun of196; its outer RUNNING status is stale and preserved. Frozen `bebfb64dcccd0330f220c424f1363ee807b24757` starts173 failed/unfinished/impacted checks (C36/F69/mobile68), reusing latest saved profiles and same existing DB/storage/origin5086. Follow `/private/tmp/tfp-e2e-repair-current.json` and actual leaf progress; source/helper checks and startup do not certify a passing journey. Consolidated fixes include exact contest-media parent/entry resolution, SSR gallery/pagination readiness, safe zero-write uncertain-action recovery and content-based contest resume with exact UI/read-only existing-entry adoption. Preserve old journals, every failure/private original and review3158. No reset, seed, deployment, policy changes or forced approval. The prior hourly follow-up is now absent; it was not recreated. Do not infer scheduled monitoring from historical notes or create a duplicate. Admin/moderation-recovery, classifier03/07 and actual device/email/host/capacity gates remain separate.
+
+## Current saved-session E2E observation — 6 December 2026
+
+Read the current checklist and curated runtime record. Continuation14 on
+`d7d6a85d71` passes all three affected Chromium cases, zero retries: all-format
+private resources, natural event lifecycle/intent resume, and gallery capacities.
+The same six core profiles pass; no auth POSTs occur in attempts13/14. Ordinary
+owner-form skincare repair passed separately, preserving the rejected original
+and unchanged journal. Original failures/operator setup mistakes remain immutable.
+
+Affected Firefox15/mobileChromium16 follow-ups use frozen `e4f26f0b3e`, two cases
+each. Firefox15 passes2/2; its six initial real UI logins complete before execution.
+The canonical binding enforces saved sessions after that gate. Mobile16 reuses six
+saved profiles; resource passes and gallery is active at this observation. Use the private
+`affected-browser-followup-status.json` under the current run directory for actual
+completion; do not infer a pass while it is running. AC charging is now confirmed after the user connected power. Five failed corpus/
+prerequisite cases are queued after both browser closures; use corpus-followup-
+status.json for the finite dependent job. Do not recreate a monitoring schedule.
+Preserve data/private evidence/profiles and review3158. No reset, seed, deployment
+or recurring monitor. Remaining corpus/journeys, policyfalse-negative and external
+production/device/email/admin/capacity gates remain explicit.
+
+## Background failure/fixture follow-up — 6 December 2026
+
+Read the top of the readiness checklist, current curated runtime record and
+`docs/reviews/2026-12-06-comprehensive-audit/AUDIT_RECONCILIATION.md` before inheriting
+the attached audit's blanket severity or deleting alleged dead code. Existing
+moderation and actual redirect consumers are retained. Shared 10 MiB image caps,
+safe opaque-resource metadata, distinct registered submission photos and bounded
+media batches preserve ownership/evidence policy. Actual read-only parity passes
+for 88 entities. Frozen source `a142506f06` builds; detached continuation11 selects
+nine failed/affected Chromium checks with saved profiles and no reset. The user
+will message after completion; do not create a monitoring schedule or replay the
+full suite. Source, durable progress, status and preserved original attempts are
+linked by `/private/tmp/tfp-beach-e2e-current.json`. Remaining corpus/browser work
+and the actual rejection-03 policy false negative are still pending. Keep
+review3158, the current DB/storage, all actor profiles and original evidence.
+No deployment or further reset/seed is authorized.
+
+## Deep cleanup and preserved local E2E continuation — 6 December 2026
+
+Read the current [readiness checklist](web-readiness-checklist.md) and
+[curated runtime record](tfpphotographers/docs/operations/CURATED_HUMAN_E2E_2026_12_02.md#connectionresource-cleanup-and-actual-interrupted-run--6-december-2026).
+The Chromium TEST DB has already been reset once and now contains real UI data;
+do not reset it again or restore a seed generator. Preserve all real actor
+profiles, original failed attempts and private evidence. Local OTP uses the
+guarded TEST console provider. Retired business-seed tools are separate from
+retained operator/integration/visual-capture fixtures with active consumers.
+Pool limits, admission/readiness and resource image formats share existing
+configuration/upload/adapter owners. The explicit moderation fixture false
+negative remains a policy gate, not a passing integration result. Scoped builds,
+contracts and selected runtime attempts do not certify the full browser matrix
+or production host. No deployment is authorized by this follow-up.
+
 ## Activity/workspace SSOT and architecture — 6 December 2026
 
 Read [the activity/workspace cleanup record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md#workspaceactivity-architecture-and-cleanup--6-december-2026)
