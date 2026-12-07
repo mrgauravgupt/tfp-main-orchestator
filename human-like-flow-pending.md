@@ -9,6 +9,7 @@
 - [x] Fix20 location-bound Quick Request actor setup/resume and exhausted expansion UI; old request retained and normal controls used.
 - [x] Fix21 upload preparation before reservation;46 original zero-intent failures verified read-only, original journals retained. Explicit `repair21` experiment pending browser execution.
 - [x] Fix22 workspace delivery/application resume through existing scenario/form/read-only owners; duplicate local decision driver removed. Runtime closure pending.
+- [x] Fix23 full-identity action evidence paths;3 regressions pass, no overwrite guard relaxation. Corrected-source catalog readback pending.
 - [ ] Failed/pending browser continuation with saved sessions and a separate commit per fix. No reset, bypass or deployment; preserve every original failure and review3158.
 
 
