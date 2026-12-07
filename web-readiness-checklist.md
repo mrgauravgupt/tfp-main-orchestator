@@ -10,6 +10,7 @@
 - [x] Fix21: prepare the real upload form before reserving its action. Read-only proof confirms zero intents for46 original fixture-preparation failures; retain their journals and use the explicit existing `repair21` experiment. Types/lint/guard and six resume contracts pass; browser closure remains pending.
 - [x] Fix22: retain the journaled workspace-download project/delivery; reconcile exact committed bytes/ownership and reuse the participant application. Remove the duplicate owner-decision driver. Original legacy soft-deleted projects/evidence remain; types/lint/guard pass, browser closure pending.
 - [x] Fix23: fingerprint complete action identities before portable evidence-path truncation. Three identity/overwrite regressions and lint pass; original catalog `EEXIST` failure remains, corrected-source human closure pending.
+- [x] Fix24: exact application assertions share the rendered catalog's localized role-prefix expectation. Focused regression/types/lint/guard pass; saved workspace project/delivery/application remain for corrected-source readback. The current Chromium child continues; next browsers wait for the corrected source.
 - [ ] Rerun only failed/pending/impacted flows across Chromium, Firefox and mobile Chromium, using saved real profiles. Prior completed passes remain excluded; source fixes are not human runtime passes.
 - [ ] Record actual closures and commit each fix separately with validation and remaining limits.
 
