@@ -2,6 +2,7 @@
 
 ## Current incremental E2E fixes — 7 December 2026
 
+- [x] Freeze committed application/harness `a38ae434a48b0ae78bfaa5bb77de35e089fc6fc2` and start the finite preserved-data continuation:172 selected (Chromium29 /Firefox72 /mobile71). Only failed/pending and actual shared-helper/UI consumers are selected; the12 previous Chromium passes stay excluded unless affected. Startup is not a passing result.
 - [x] Fix17: reconcile an already committed contest entry only through unchanged action identity and exact owner-visible/read-only DB/media proof. Six contracts, types and affected lint pass; no duplicate submission or journal clearing.
 - [x] Fix18: standalone report first/duplicate navigation uses the exact entity return path;3 controlled HTTP/browser methods and lint pass. Human closure remains pending.
 - [x] Fix19: re-establish the same13 discovery actors near the canonical fixture city through ordinary profile forms; retain exact count/page assertions. Types/lint/guard pass, human rerun pending.
@@ -11,7 +12,7 @@
 - [ ] Rerun only failed/pending/impacted flows across Chromium, Firefox and mobile Chromium, using saved real profiles. Prior completed passes remain excluded; source fixes are not human runtime passes.
 - [ ] Record actual closures and commit each fix separately with validation and remaining limits.
 
-[Canonical fix/RCA record](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md). Pending15 original evidence remains12passed/22failed/139unrun; review3158 and all data/evidence remain. No reset/seed/deploy.
+[Canonical fix/RCA record](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md). Pending15 original evidence remains12passed/22failed/139unrun; the new actual leaf results are under `pending-matrix-status-23.json`, linked by `/private/tmp/tfp-e2e-repair-current.json`. Review3158 and all data/evidence remain. No reset/seed/deploy. Some duplicate photos are explicitly acceptable; do not restore strict uniqueness/exhaustion bookkeeping.
 
 
 ## Current review/commit checkpoint — 7 December 2026

@@ -2,6 +2,7 @@
 
 ## Incremental failure closure — 7 December 2026
 
+- [x] Start source `a38ae434a` continuation172 (C29/F72/mobile71), saved profiles and existing TEST DB/storage; actual runtime pending. Use the current private status pointer and leaf receipts, not historical outer RUNNING states.
 - [x] Fix17 shared contest-action readback without another business submission;6 contracts/types/lint pass.
 - [x] Fix18 shared report duplicate return-path check;3 controlled browser methods/lint pass.
 - [x] Fix19 canonical discovery prerequisite repair through real owner forms; exact13/page assertions retained.
