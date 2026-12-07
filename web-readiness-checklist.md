@@ -1,5 +1,14 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Current Antigravity commit review — 7 December 2026,18:49 IST snapshot
+
+- [x] Review all post-handoff main commits across the five repositories: product `a32af7784` and `d826bfbfa` only. Both are accepted; their workspace download/reporting cases pass in Chromium and Firefox on `d826bfbfa`. No rollback or replay of those closures is requested.
+- [x] Reconcile actual continuation31/32/33 evidence:31 C3passed/2failed;32 configuration admission blocked before business execution;33 active. Root's older150/prepared-only observations below are historical.
+- [x] Update the [handoff](ANTIGRAVITY_E2E_HANDOFF_2026_12_07.md) with status-first commands, latest33 input ownership, gated post-terminal resume, ignored-env admission, monitoring/exit-code rules and extended AC.
+- [x] Record [the full commit review, ready-to-send Antigravity prompt and every outstanding/deferred flow](ANTIGRAVITY_E2E_COMMIT_REVIEW_2026_12_07.md). The derived snapshot has147selected,75passed/5failed/67not-completed,72outstanding; mobile is running. Refresh the live pointer before reporting current totals.
+- [ ] Antigravity: finish current frozen children, implement all confirmed related creator/portfolio resume, event RSVP phase reconciliation, image mismatch RCA, balanced retained-request evidence/terminal-phase readback and uncertain mobile contest-entry reconciliation, then rerun only failed/not-completed/materially impacted slots using newest saved inputs.
+- [ ] Preserve strict assertions/normal moderation; obtain actual corrected-source closures, update source-bound results and parent gitlink at the reviewed terminal checkpoint. No DB reset, seed, bypass, deployment or duplicate monitor. This review made documentation changes only and did not alter the active run.
+
 ## Current incremental E2E fixes — 7 December 2026
 
 - [x] Prepare the comprehensive [Antigravity execution handoff](ANTIGRAVITY_E2E_HANDOFF_2026_12_07.md): RCA/fix commits, architecture/SSOT, private process/data ownership, exact safe commands, monitoring, failure recovery, do/don't rules and acceptance criteria. Frozen code `e44ba7abc`; finite driver31 prepared, exact150-title discovery passes (C7/F72/mobile71), zero new browser execution. Antigravity must obtain actual runtime closure; no controller is active.

@@ -2,6 +2,18 @@
 
 > Copy the instructions in this file into Antigravity, or ask it to read this entire file before acting. This is an execution handoff, not a passing release certificate. Record concise decisions, supporting evidence and RCA; distinguish facts from hypotheses. No instruction can guarantee zero future errors: the acceptance criteria below define the proof required.
 
+## 0. Current review supersedes the original prepared-only instructions
+
+**Review checkpoint: 7 December2026,18:49 IST.** Antigravity already took this handoff, fixed two additional issues and reran them. All post-handoff main commits through product `d826bfbfa` are reviewed in [the complete commit review, correction prompt and outstanding-flow appendix](ANTIGRAVITY_E2E_COMMIT_REVIEW_2026_12_07.md).
+
+- `a32af7784` and `d826bfbfa` are accepted at their intended scope; workspace download and reporting matrix pass in both Chromium and Firefox. Preserve them.
+- Continuation31 actually ran (Chromium3passed/2failed);32 was blocked before business execution by ignored developer environment shadowing;33 runs on `d826bfbfa`.
+- At this checkpoint,33 has147selected: Chromium2passed/2not-completed; Firefox65passed/4failed/3not-completed; mobile8passed/1failed/62not-completed. **75passed /5failed /67not-completed**,72outstanding. Mobile is active; these are not terminal counts.
+- Current controller55260, current script `run-antigravity-pending-33.py`, current selection `pending-selection-antigravity-32.json`, current status `pending-matrix-status-antigravity-33.json`, all under the private repair root. Refresh the live pointer before acting; these names/PID are a review snapshot.
+- **Do not launch31,32 or33 again, edit/interrupt the running frozen source, revert the accepted commits or replay completed cases.** Monitor the current run. After its owned children finish, use its newest per-browser profiles/journal/storage and a newly admitted failed/impacted selection.
+- Section3 and the old five-failure table are retained history. Sections7–9 below now give status-first monitoring and a gated future-resume command; the obsolete runnable31 start command has been removed.
+- The review appendix lists **every outstanding selected flow**, all13explicitly deferred browser/test slots and the canonical seven blocked delivered-email/security/quiet-hours definitions. It is a derived timestamped snapshot, not a second maintained coverage registry.
+
 ## 1. Objective and latest operator decisions
 
 Finish only the remaining failed/pending/actually impacted **local Web** human E2E checks, fix confirmed causes in their shared owners, validate and commit each fix separately. Keep the website available for review. Do not reset a database, seed business data, deploy, purchase anything or activate a provider/route/schedule. Preserve every original failure, journal, profile, private original and retained evidence. Admin, delivered-email and moderation-recovery execution remain deferred; social sign-in is excluded.
@@ -14,14 +26,14 @@ Use the existing six core actors and already required historical/exceptional own
 
 1. Root `AGENTS.md`, product `tfpphotographers/AGENTS.md`, and any more specific applicable agent notes.
 2. `web-readiness-checklist.md` and `human-like-flow-pending.md`, newest entries first. Older RUNNING and no-photo-reuse notes are historical.
-3. Product `docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md`, especially fixes17–27.
+3. Product `docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md`, especially fixes17–29 and the commit review above.
 4. Product `docs/operations/CURATED_HUMAN_E2E_2026_12_02.md` for earlier environment/authentication/resource boundaries.
 5. `/private/tmp/tfp-e2e-repair-current.json`, which points to the live private status, and `/private/tmp/tfp-human-repair-20261207/antigravity-prepared-31.json`.
 6. Product provider/storage/investigation runbooks if a real product defect touches those contracts: `PROVIDER_PORTS_AND_MODERATION_2026_12_02.md`, `STORAGE_PORTABILITY_AND_SSOT.md`, `INVESTIGATION_EVIDENCE.md`, and `PROVIDER_AND_SERVICE_INVENTORY.md` under `docs/operations/`.
 
 Repository boundaries: root orchestrator, `tfpphotographers`, `tfp-ai-interface`, `tfp-collage-service` and `tfp-moderation-service` are separate Git repositories. Do not treat a root gitlink change as a source commit in its child. Preserve unrelated changes and inspect every repository you intend to touch.
 
-## 3. Exact current state
+## 3. Original handoff state — historical, superseded by section0
 
 ### Completed runtime evidence
 
@@ -49,9 +61,9 @@ Evidence:
 - Separate truthful terminal observation: `/private/tmp/tfp-human-repair-20261207/pending23-derived-terminal-28.json`.
 - The original outer `pending-matrix-status-23.json` remains stale/historical, intentionally unmodified. Do not infer activity from it.
 
-The next-browser dispatcher was held while Chromium finished, then terminated **after the child and cleanup completed**. Old controller99892 and its owned caffeinate99897 are gone. No current E2E controller is active at handoff. Review **http://localhost:3158/en-in** remains HTTP200. Keep it running; it is a separate older preview, not the new frozen source certificate.
+At the original handoff, the next-browser dispatcher had been held while Chromium finished, then terminated **after the child and cleanup completed**. Old controller99892 and its owned caffeinate99897 were gone. That earlier inactive state is superseded by the active33 observation in section0. Review **http://localhost:3158/en-in** remains the separate older preview to preserve, not a new-source certificate.
 
-### Prepared corrected source; not yet executed
+### Original prepared source31 — subsequently executed; do not restart
 
 - Application/harness: **`e44ba7abc4060083fb2eddbaf41604077d991936`**.
 - Frozen source: `/private/tmp/tfp-human-repair-20261207/candidate-antigravity-31`.
@@ -59,11 +71,13 @@ The next-browser dispatcher was held while Chromium finished, then terminated **
 - Driver SHA256: `e93d2320009c07df236d32682f12534b531e1f3804627cbc1b04a10e6d0f3983`.
 - Canonical selected titles: `/private/tmp/tfp-human-repair-20261207/pending-selection-handoff-28.json`.
 - Selection: **150 = Chromium7 + Firefox72 + mobile Chromium71**. Chromium7 comprises the five corrected failures plus two unrun headed checks. Deferred13 remain outside this selection.
-- Source/driver admission: `antigravity-prepared-31.json`; listing admission: `antigravity-selection-admission-31.json` if present. Listing is not runtime proof.
+- Historical source/driver admission: `antigravity-prepared-31.json`; listing admission: `antigravity-selection-admission-31.json`. This receipt was consumed by31 and must not be reused. Listing was not runtime proof.
 
-Latest code fixes23–27 have focused source proof; their corrected-source human browser closure is still pending. Do not mark those five failed slots passed until actual new leaf results pass. Do not add historical22 passes to150 pending and call it a single current-source full suite.
+At the original handoff, fixes23–27 had focused source proof with human closure pending. Later31/33 actual leaves close those original five Chromium slots, as section0 and the commit review record. Do not add historical22 passes to an old150 selection and call it one full current-source suite.
 
-## 4. The five current failures, RCA and precise fixes
+## 4. The original five failures, RCA and fixes — selected closures now recorded
+
+The original five Chromium slots have selected passing closures across31 and33. This table explains their earlier fixes; do not redo them. The current failures and exact next steps are in the linked commit review. Different-source selected closures are not one full current-source certificate.
 
 | Failing journey | Confirmed cause | Shared fix and commit | Required runtime closure |
 | --- | --- | --- | --- |
@@ -132,11 +146,11 @@ Private repair root: `/private/tmp/tfp-human-repair-20261207`. Keep this entire 
 
 | Browser | Existing TEST DB | Latest input profiles/journal | Latest input private storage |
 | --- | --- | --- | --- |
-| Chromium | `tfp_review_test_bbwl19e1_chrome` | `pending23-chromium/private` | `candidate-pending23-chromium/apps/api/tmp/storage` |
-| Firefox | `tfp_review_test_bbwl19e1_firefoxexpanded` | `worker10-firefox/private` | `candidate-worker10-firefox/apps/api/tmp/storage` |
-| Mobile Chromium | `tfp_review_test_bbwl19e1_mobile` | `worker09-mobile-chromium/private` | `candidate-worker09-mobile-chromium/apps/api/tmp/storage` |
+| Chromium | `tfp_review_test_bbwl19e1_chrome` | `antigravity33-chromium/private` | `candidate-antigravity33-chromium/apps/api/tmp/storage` |
+| Firefox | `tfp_review_test_bbwl19e1_firefoxexpanded` | `antigravity33-firefox/private` | `candidate-antigravity33-firefox/apps/api/tmp/storage` |
+| Mobile Chromium | `tfp_review_test_bbwl19e1_mobile` | `antigravity33-mobile-chromium/private` | `candidate-antigravity33-mobile-chromium/apps/api/tmp/storage` |
 
-All relative paths in this table are under the repair root. The prepared driver copies preserved profiles, journals and storage; it does not reset those databases. It uses existing secure local bindings rather than inventing credentials.
+All relative paths in this table are under the repair root. The active coordinator copied preserved profiles, journals and storage; it does not reset those databases. These are now the newest inputs: wait for their owned contexts to close before copying them for the next run. It uses existing secure local bindings rather than inventing credentials.
 
 | Browser | API | Web | AI | AI proxy | Collage | Browser/upload proxy origin |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -148,9 +162,9 @@ Keep that origin stable for the saved profiles. Run one ordinary browser stack a
 
 Local OTP uses the guarded TEST console email capture with actual UI entry and server validation. Do not use Gmail/Resend delivery for this continuation or bypass verification. Existing core profiles are reused. The legacy invitation-expansion test intentionally created three fresh eligible actors via normal signup in continuation23 (six auth POSTs); this is not repeated login of the core users. If later optimizing that already passing journey, preserve its late-eligibility semantics through real profile preferences and predeclared saved actors, and treat that as a separate impacted change. Do not replay it just to get a prettier OTP count.
 
-## 7. Before starting: safe read-only admission commands
+## 7. Inspect current ownership before any run or resume
 
-Run from the workspace root. These commands expose paths/status, not secret values:
+Use the live pointer, not an old PID/manifest. These commands read status and do not start tests:
 
 ```bash
 cd /Users/hexa/Desktop/tfp-main-orchestator
@@ -158,8 +172,6 @@ export TFP_REPAIR=/private/tmp/tfp-human-repair-20261207
 git status --short
 git -C tfpphotographers status --short
 git -C tfpphotographers log -12 --format='%h %s'
-cat "$TFP_REPAIR/antigravity-prepared-31.json"
-cat "$TFP_REPAIR/pending23-derived-terminal-28.json"
 python3 "$TFP_REPAIR/progress.py"
 curl -s -o /dev/null -w 'Review3158 HTTP %{http_code}\n' http://localhost:3158/en-in
 pmset -g batt
@@ -167,114 +179,151 @@ df -h /private/tmp
 lsof -nP -iTCP:5086 -sTCP:LISTEN
 ```
 
-No listener on5086 before start is expected; `lsof` exit1 for no listener is not an app failure. AC power was connected/charging at the last check. Do not restart unrelated processes if the port belongs to another task. Identify positive process ownership before stopping anything.
+A5086listener is expected while the active continuation owns it. Do not kill it to make an old launch command work. If it belongs to a different task, stop admission rather than changing unrelated services.
 
-Verify frozen source/driver/policy:
+Print actual current source/controller/stages and frozen checkout identities without exposing environment secrets:
 
 ```bash
-git -C "$TFP_REPAIR/candidate-antigravity-31" rev-parse HEAD
-git -C "$TFP_REPAIR/candidate-antigravity-31" status --porcelain
-shasum -a 256 "$TFP_REPAIR/run-antigravity-pending-31.py"
+python3 - <<'PY'
+from pathlib import Path
+import json, subprocess
+pointer=json.loads(Path('/private/tmp/tfp-e2e-repair-current.json').read_text())
+current=json.loads(Path(pointer['statusFile']).read_text())
+status=json.loads(Path(current['pendingMatrixStatus']).read_text())
+print('Live state:', current['state'], 'controller:', current.get('controllerPid'))
+print('Status:', current['pendingMatrixStatus'], 'source:', status['applicationCommit'])
+for job in status['jobs']:
+    print(job['browser'], job['state'], 'selected', job['selected'])
+    if job.get('candidate'):
+        actual=subprocess.check_output(['git','rev-parse','HEAD'], cwd=job['candidate'], text=True).strip()
+        print('  frozen source:', job['candidate'], actual)
+        assert actual == status['applicationCommit']
+    for attempt in job.get('attempts', []):
+        print(' ', attempt['stage'], attempt['state'], 'exit', attempt.get('exitCode'))
+        print('  log:', attempt['log'])
+        print('  report:', attempt['report'])
+PY
 shasum -a 256 tfp-moderation-service/src/tfp_moderation_service/policies/policy_ai_inference_raw_envelope.yml
 ```
 
-Require the exact source/hash above and a clean frozen checkout. If source changed, review the diff, commit a confirmed fix, freeze a new source through the existing method and regenerate truthful source attribution. Never relabel an old result with the new commit. Never edit the running frozen checkout.
+Require the unchanged policy hash in section5. Main may contain later committed fixes while a private candidate still runs; do not relabel that candidate as main's new source.
 
-Inspect the complete150-title canonical selection without creating another registry:
+List **the current coordinator's entire selected flow set** without maintaining another ledger:
 
 ```bash
 python3 - <<'PY'
 from pathlib import Path
 import json
-r=Path('/private/tmp/tfp-human-repair-20261207')
-data=json.loads((r/'pending-selection-handoff-28.json').read_text())
-for browser, config in data.items():
-    print('\n'+browser)
+pointer=json.loads(Path('/private/tmp/tfp-e2e-repair-current.json').read_text())
+current=json.loads(Path(pointer['statusFile']).read_text())
+data=json.loads(Path(current['pendingMatrixStatus']).read_text())
+for job in data['jobs']:
+    print('\n'+job['browser'])
     for stage in ('ordinary', 'native'):
-        print(stage, len(config[stage]))
-        for title in config[stage]: print('  '+title)
+        print(stage, len(job[stage]))
+        for title in job[stage]: print('  '+title)
 PY
 ```
 
-## 8. How to run the preserved continuation
+Before a future dispatch, inventory ignored environment inputs at the actual resolver's search locations, recording filenames/approved hashes privately. A clean `git status` alone did not prevent32's `.env` shadowing. Reuse approved target configuration and the existing canonical resolver; never print secrets, copy developer env files into a frozen execution clone, change signing secrets or re-login all users to conceal a wrong runtime.
 
-**Do not run** `scripts/qa/run-human-local-e2e.sh` or `run-human-local-all-browsers.sh`: they explicitly reset TEST databases. Do not call `qa:test:reset`, Prisma reset, seed generators, a full certification wrapper or the deleted `headed-full-application-suite.mjs`. The real canonical Web specs support headed/headless through existing configuration; a new runner is unnecessary.
+## 8. Exact execution/resume rules — do not restart an already used coordinator
 
-The prepared finite driver uses the existing source/env admission, actor planning/preauthentication, `E2E_PREPARED=true`, normal service startup, exact Playwright `--grep`/`--list`, immutable context and report generator. It selects150 only. Normal checks are headless; clipboard and genuine location checks are headed. `E2E_UPLOAD_RECOVERY_ATTEMPT=repair21` stays unchanged. No database preparation/reset runner is invoked.
+**Current action: monitor continuation33; it is already running.** A resume is either continuing that live controller or preparing a new failed/pending selection after its children finish. It never means rerunning31/32/33 against the same existing output directories.
 
-Before dispatch, inspect the live pointer and confirm there is no current controller and no existing `pending-matrix-status-antigravity-31.json`. If that file already exists, this command has already been attempted: inspect actual children/results first. Do not create a new numbered attempt merely to escape a guard.
+**Do not run** `scripts/qa/run-human-local-e2e.sh` or `run-human-local-all-browsers.sh`: they reset TEST databases. Do not call `qa:test:reset`, Prisma reset, seed generators, a full certification wrapper or the deleted `headed-full-application-suite.mjs`.
 
-Foreground execution, recommended while Antigravity owns the task:
+After the active run becomes terminal:
+
+1. Read actual leaf `progress.jsonl`/`results.json`, not only the outer state or Python exit code. Record per-browser/stage/source totals, original errors and cleanup. If interrupted, preserve the original status and add a separate truthful derived terminal observation.
+2. Use the newest33 per-browser inputs listed in section6. Do not fall back to worker09/10 or pending23, and do not copy open browser profile files while their context is active.
+3. Finish all confirmed related implementation first. Commit each fix independently; validate types/lint/strict-human guard and focused meaningful regressions.
+4. Freeze a clean reviewed source with approved environment inputs, retaining the existing dependency layout. Do not copy ignored `.env` files from the live developer workspace or edit an executing candidate.
+5. Derive the next title selection from actual failed/not-completed/materially impacted leaf cases. Exclude passes unless their behavior is genuinely affected. Keep the13deferred slots and seven blocked ledger definitions explicit.
+6. Adapt the **existing finite coordinator**, not a new framework: new unused output/status paths, exact new frozen source, derived selection and latest inputs. Correct its predecessor pointer to the actual previous terminal observation;33 currently has a self-reference that must be explained with a derived correction, not erased from original evidence.
+7. Keep canonical planning/preauthentication, stable browser origin5086, prepared target env, exact source context, `--list` count admission, `--max-failures=0`, normal provider/permission checks, serial headed OS stages and cleanup. Keep `E2E_UPLOAD_RECOVERY_ATTEMPT=repair21` for those existing experiments; never advance it to evade an uncertain action.
+8. Produce a private **prepared receipt** containing `state: prepared-not-started`, `driver`, `driverSha256`, `source`, `applicationCommit`, `harnessCommit`, `selection`, `selected` and a new absent `statusFile`. This is immutable execution admission metadata, not a new business coverage ledger. Record listing/configuration admission separately. Do not reuse31's already-consumed receipt.
+
+There is deliberately no pre-guessed next number or source hash: it cannot be honestly finalized before the current children and remaining fixes finish. Antigravity must supply the actual new prepared-receipt path. The following **exact gated command** then verifies that prepared source/driver/selection before invoking the existing finite coordinator once. It refuses an active controller, used output, stale source or altered driver:
 
 ```bash
-python3 -u /private/tmp/tfp-human-repair-20261207/run-antigravity-pending-31.py
+: "${TFP_NEXT_PREPARED_MANIFEST:?Set the actual newly admitted prepared-receipt path after terminal review}"
+python3 - "$TFP_NEXT_PREPARED_MANIFEST" <<'PY'
+from pathlib import Path
+import hashlib, json, subprocess, sys
+pointer=json.loads(Path('/private/tmp/tfp-e2e-repair-current.json').read_text())
+root=Path(pointer['runDirectory']).resolve()
+current=json.loads(Path(pointer['statusFile']).read_text())
+assert current.get('controllerPid') is None, 'An owned controller still exists; monitor it'
+assert current['state'] != 'running', 'Resolve actual stale/terminal state first'
+manifest_path=Path(sys.argv[1]).resolve()
+assert manifest_path.is_relative_to(root)
+m=json.loads(manifest_path.read_text())
+assert m['state']=='prepared-not-started'
+driver=Path(m['driver']).resolve(); source=Path(m['source']).resolve()
+status_file=Path(m['statusFile']).resolve(); selection_file=Path(m['selection']).resolve()
+assert all(p.is_relative_to(root) for p in (driver,source,status_file,selection_file))
+assert not status_file.exists(), 'This continuation was already attempted; inspect its evidence'
+assert hashlib.sha256(driver.read_bytes()).hexdigest()==m['driverSha256']
+actual=subprocess.check_output(['git','rev-parse','HEAD'],cwd=source,text=True).strip()
+assert actual==m['applicationCommit']==m['harnessCommit']
+assert not subprocess.check_output(['git','status','--porcelain'],cwd=source).strip()
+selection=json.loads(selection_file.read_text())
+assert sum(len(v['ordinary'])+len(v['native']) for v in selection.values())==m['selected']
+subprocess.run(['python3','-u',str(driver)],check=True)
+terminal=json.loads(status_file.read_text())
+assert terminal['state']=='completed' and terminal.get('passed') is True, 'Inspect actual failed/blocked child results; do not blindly retry'
+PY
 ```
 
-For an explicitly supervised background execution, start it once and record the returned PID:
+Normal checks stay headless, native clipboard/genuine location stages headed, with the same real app path. The finite Python process can exit0 despite failed tests; the terminal assertion and leaf results are required. This command is not authorized to reset/provision data, create providers or start a schedule.
 
-```bash
-python3 -u "$TFP_REPAIR/run-antigravity-pending-31.py" > "$TFP_REPAIR/controller-antigravity-31.log" 2>&1 &
-echo "Controller PID=$!"
-```
+## 9. Monitoring and exact progress commands
 
-Do not run both commands. The private script is a task-specific adaptation of the existing finite coordinator, not an application feature or a new E2E framework. It records terminal state and clears its live controller identity on normal completion. If interrupted, preserve the original status and write a separate terminal observation based on actual child reports/PIDs.
-
-## 9. Monitoring and progress commands
-
-Monitor within this active task. **Do not create cron, an automation, an hourly agent or a recurring monitor**: earlier schedules were removed. Use deterministic status reads; do not repeatedly invoke AI to inspect unchanged logs. While healthy, summarize meaningful case completions/stage changes; while a long block is active, check timestamps and completed action events rather than calling it stuck because no whole test has ended. Stop monitoring once all owned children are terminal and cleanup is verified.
-
-Summary with total/passed/failed/interrupted/skipped/remaining:
+Monitor the already active finite job in this task. **Do not create cron, an automation, an hourly agent or a recurring monitor.** Prefer deterministic status reads and meaningful change notifications. For a long block, inspect timestamps, completed `human_action_completed` events, worker state and host power before calling it stuck. Stop monitoring when all owned children are terminal and cleanup is verified.
 
 ```bash
 python3 "$TFP_REPAIR/progress.py"
 ```
 
-Periodic display in a user terminal (stop with Ctrl+C; it only reads status):
+Periodic user-terminal display (Ctrl+C stops only this reader):
 
 ```bash
 while true; do python3 "$TFP_REPAIR/progress.py"; sleep 60; done
 ```
 
-Show actual per-browser/stage paths and selected counters:
+Select the actual active stage log from the live coordinator rather than guessing a31/33 path:
 
 ```bash
-python3 - <<'PY'
+export TFP_CURRENT_E2E_LOG="$(python3 - <<'PY'
 from pathlib import Path
 import json
-r=Path('/private/tmp/tfp-human-repair-20261207')
-current=json.loads((r/'status.json').read_text())
-print('Live state:', current['state'], 'controller:', current.get('controllerPid'))
-data=json.loads(Path(current['pendingMatrixStatus']).read_text())
-for job in data['jobs']:
-    print(job['browser'], job['state'], 'selected', job['selected'])
-    for attempt in job.get('attempts', []):
-        print(' ', attempt['stage'], attempt['state'])
-        print('  log:', attempt['log'])
-        print('  report:', attempt['report'])
+p=json.loads(Path('/private/tmp/tfp-e2e-repair-current.json').read_text())
+c=json.loads(Path(p['statusFile']).read_text())
+s=json.loads(Path(c['pendingMatrixStatus']).read_text())
+a=[x for j in s['jobs'] for x in j.get('attempts',[]) if x['state'] in ('preflight','running','reporting')]
+assert len(a)==1, 'No unique active stage; inspect current status before tailing'
+print(a[0]['log'])
 PY
+)"
+tail -F "$TFP_CURRENT_E2E_LOG"
 ```
 
-Once started, Chromium's current log will be:
+Concise local inspection:
 
 ```bash
-tail -F "$TFP_REPAIR/antigravity31-chromium/ordinary/execution.log"
+rg -n 'human_action_completed| passed | failed |Error:|TimeoutError' "$TFP_CURRENT_E2E_LOG"
 ```
 
-Use the stage-path command for Firefox/mobile/native rather than guessing. A concise local grep:
+When the active stage changes, refresh the log variable. Logs/traces can include private URLs: inspect locally and redact signed queries, secrets and personal data before quoting or committing them. Never `cat` secure runtime JSON, email capture or raw moderation responses.
+
+The command in section7 prints each actual report directory; use its `playwright/index.html` when it exists. For example, the current completed Firefox ordinary report is:
 
 ```bash
-rg -n 'human_action_completed| passed | failed |Error:|TimeoutError' "$TFP_REPAIR/antigravity31-chromium/ordinary/execution.log"
+open "$TFP_REPAIR/antigravity33-firefox/ordinary/report/playwright/index.html"
 ```
 
-Logs may contain private URLs. Inspect locally; sanitize signed query strings, secrets and personal data before quoting anything in chat or committing diagnostics. Do not `cat` secure runtime JSON or email capture.
-
-View the preserved previous HTML report:
-
-```bash
-open "$TFP_REPAIR/pending23-chromium/ordinary/report/playwright/index.html"
-```
-
-New actual report paths are printed by the stage-path command. Do not open a guessed path or overwrite a prior report folder. A running test with many real moderation jobs/messages can take minutes; compare actual request timestamps, action captures, worker completions and host power before changing a timeout.
+Original31/23 HTML reports remain historical failures/closures, not the latest mobile status. Keep every report distinct. Complete outstanding titles and13deferred slots are in the timestamped review appendix; refresh from live leaves before selecting another run.
 
 ## 10. Fixing a newly observed failure
 
@@ -306,13 +355,13 @@ git diff --check
 
 Actual handoff proof: types/lint pass; strict-human guard44specs/127mapped features/249use cases; focused contracts10passed/0failed. Registry counts are source inventory, not runtime passes. API/service/provider changes require their actual affected contract/unit/build checks too; do not infer them from Web types.
 
-## 12. Acceptance criteria — required proof
+## 12. Acceptance criteria — required proof (including the current review)
 
 ### A. Safety, source and execution
 
 - [ ] No existing DB reset/seed/migration squash, production/UAT deployment, key/provider/policy change, purchase or recurring schedule.
 - [ ] Review3158 remains available; stop/restart only positively owned continuation services when necessary. Preserve DB/storage/volumes/profiles, original failures and private holds.
-- [ ] Exact selected count150 admitted on the frozen source, unless an explicitly documented later failed/impacted selection supersedes it. No deleted tests, skips, blanket retries or diluted assertions.
+- [ ] Exact current selection147 (superseding historical150) admitted on its frozen source; later selections must derive only actual failed/not-completed/materially impacted slots and be explicitly admitted. No deleted tests, skips, blanket retries or diluted assertions.
 - [ ] Each ordinary actor uses its own real saved profile; guest/other member are independent. No copied auth cookies/tokens, seed-login, direct business API setup or DB writes from test helpers. Intentional auth/security cases are clearly identified.
 - [ ] Headless normal checks and headed native/OS checks use the same application/auth/moderation paths. Genuine location/clipboard failure remains failed/blocked if actual device capability is unavailable; do not substitute coordinates or mocked clipboard.
 - [ ] Context, API receipt source and harness source agree; wrong-source receipts fail. Never remove or weaken attribution guards.
@@ -326,7 +375,7 @@ Actual handoff proof: types/lint pass; strict-human guard44specs/127mapped featu
 - [ ] Recovery uses the same issued upload identity/bytes through the actual failure/retry flow and produces one intended record/normal processing result. Do not rerun already passing Chromium recovery variants without a material new upload change.
 - [ ] Shared10MiB image limits and max5 opportunity images remain unchanged. Other supported file types keep their existing validated policy; image moderation is not malware/document scanning.
 
-### C. Five corrected cases
+### C. Original five corrected cases — retain closed slots; do not replay them without impact
 
 - [ ] Catalog long-URL/actor evidence captures remain distinct and exclusive; existing listing/entry/action IDs are reused; likes/votes/shares/counts, submissions, normal permissions/moderation and exact image readback pass.
 - [ ] Workspace project/delivery/application are reused; localized role-prefixed proposal, role/consent/status/owner/count/bytes pass. Owner and selected member each click their own visible download; outsider sees no file/note. No duplicate delivery or reapplication.
@@ -334,7 +383,17 @@ Actual handoff proof: types/lint pass; strict-human guard44specs/127mapped featu
 - [ ] Discovery repairs only changed controlled profiles via normal forms, with separate evidence pairs; exact13 results,12+1 pagination, geo/radius/sort/filter preservation, correct owner portfolio/lightbox and exact rendition proof pass. Do not lower expected counts or widen matching policy.
 - [ ] Guest report gate and actor4 opportunity/event/contest/profile SPAM matrix pass exact target/surface/reason/comment/IDs; actor1's retained HARASSMENT report remains untouched. Cancellation/focus/duplicate semantics are verified through the shared helper.
 
-### D. Documentation, commits and claim limits
+### D. Additional current review criteria
+
+- [ ] Preserve accepted commits a32af7784/d826bfbfa and their passing C/F closures; no rollback or duplicate work without new contrary evidence.
+- [ ] Complete the current review's creator exact-readback resume, event RSVP phase reconciliation, image mismatch RCA, balanced retained-request evidence/terminal Quick Request resume and uncertain mobile entry readback using their existing shared owners.
+- [ ] Repeating a resumed creator/entry/workspace must preserve exact IDs/counts and perform zero unnecessary uploads, messages or logins. A missing UI element never proves a previous write did not commit.
+- [ ] Failed evidence pairing is fixed at its actual before/after caller; duplicate/overwrite/finalization guards remain strict. No fabricated after capture on an unsuccessful action.
+- [ ] Unexpected ignored developer env inputs fail admission before ordinary saved actors are asked to authenticate; do not conflate configuration shadowing with natural expiry.
+- [ ] Preserve33's original provenance/status; add a derived correction for its predecessor self-reference, and point a future coordinator to an actual preceding terminal observation.
+- [ ] List all actual remaining and deferred flows from the canonical selection/ledger, with no static snapshot presented as live or blocked delivered-email definitions marked passed from ordinary TEST signup.
+
+### E. Documentation, commits and claim limits
 
 - [ ] Update the existing readiness checklist, journey TODO and canonical RCA with actual source/browser/case counts, duration, failures, fixes, reruns and blockers. No second coverage registry.
 - [ ] Preserve original statuses/reports. If an outer status is stale, add an explicit derived terminal observation with actual child result/PID evidence; do not restamp the original as passing.
