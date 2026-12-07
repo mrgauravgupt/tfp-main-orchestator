@@ -1,5 +1,15 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Current incremental E2E fixes — 7 December 2026
+
+- [x] Fix17: reconcile an already committed contest entry only through unchanged action identity and exact owner-visible/read-only DB/media proof. Six contracts, types and affected lint pass; no duplicate submission or journal clearing.
+- [ ] Fix remaining upload-action reconciliation, reporting, Quick Request eligibility and discovery prerequisites while preserving exact expectations.
+- [ ] Rerun only failed/pending/impacted flows across Chromium, Firefox and mobile Chromium, using saved real profiles. Prior completed passes remain excluded; source fixes are not human runtime passes.
+- [ ] Record actual closures and commit each fix separately with validation and remaining limits.
+
+[Canonical fix/RCA record](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md). Pending15 original evidence remains12passed/22failed/139unrun; review3158 and all data/evidence remain. No reset/seed/deploy.
+
+
 ## Current review/commit checkpoint — 7 December 2026
 
 - [x] Review production/provider/configuration and active human-flow changes; preserve current SSOT/ports, normal permissions/moderation and private evidence.

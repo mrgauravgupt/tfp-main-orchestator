@@ -1,11 +1,8 @@
 # Workspace-Wide Agent Notes
 
-## Current review/commit priority — 7 December 2026
+## Current incremental E2E repair — 7 December 2026
 
-Reviewed all-files checkpoint is committed locally on main: product `26847e19b`, AI `b8ee142`, collage `ca95a60`; this root commit records the corresponding gitlinks/audit/checklist. Working trees are intended clean. Pending15 is stopped, not running; actual E2E closure remains12passed/22failed/139unrun. Canonical same-spec runners retain headed and headless options. No reset, deployment or private evidence/profile deletion.
-
-The operator now explicitly requests reviewing and committing **all current project changes**, followed by remaining failed/impacted E2E closure. Read [the current review/RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md) and root checklist. Pending15 was stopped after Chromium ordinary12passed/22failed/0retries;16 failures share the old planned-action readback guard. Firefox preauthentication interrupted with zero business completions;139 total slots remain unrun. Keep original outer status immutable; current pointer records review/commit priority and derived terminal observation. Do not infer current test activity from older paragraphs. Preserve saved sessions, data/private originals/evidence and review3158; no reset, seed, policy change or deployment. Fixture reuse remains allowed. The obsolete headed-full-application-suite.mjs is already absent; canonical runners support both visibility modes, with actual OS-dependent clipboard/location checks headed.
-
+The operator resumed fixing then rerunning only failed/pending browser flows with saved sessions, and explicitly requires a separate documented commit after each fix. Read [the current RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md) and root readiness checklist. Reviewed all-files checkpoint product26847e19b/roote41ff1a4 is retained. Pending15 remains terminal12passed/22failed/139unrun, not active. Fix17 adds strict read-only committed-action reconciliation for the contest corpus;6 contracts/types/lint pass, human runtime still pending. Do not clear uncertain journals, replay completed mutations, restore photo uniqueness, reset/seed/deploy, change moderation policy or discard evidence/profiles. Review3158 remains running. Use the live pointer for the actual next source/controller identity; no monitoring schedule is active.
 
 ## Current failed-only local E2E repair — 7 December 2026
 

@@ -1,5 +1,12 @@
 # Human-like E2E flow tracker
 
+## Incremental failure closure — 7 December 2026
+
+- [x] Fix17 shared contest-action readback without another business submission;6 contracts/types/lint pass.
+- [ ] Remaining uncertain uploads, report navigation, Quick Request and exact discovery prerequisites.
+- [ ] Failed/pending browser continuation with saved sessions and a separate commit per fix. No reset, bypass or deployment; preserve every original failure and review3158.
+
+
 ## Current TODO: reviewed all-files checkpoint — 7 December 2026
 
 - [x] Read pending15 actual terminal results: Chromium12passed/22failed; Firefox preauthentication interrupted with zero business completions;139 overall slots unrun. Preserve every original report/session/record.
