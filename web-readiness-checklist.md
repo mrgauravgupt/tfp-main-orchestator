@@ -7,7 +7,7 @@
 - [x] Fix19: re-establish the same13 discovery actors near the canonical fixture city through ordinary profile forms; retain exact count/page assertions. Types/lint/guard pass, human rerun pending.
 - [x] Fix20: correct the location-bound Quick Request scenario using ordinary owner cancellation/creation, same actors, verified eligibility and actual remaining batch controls. Old request/journal retained; no policy or matching bypass. Types/lint/guard/Web check pass; human closure pending.
 - [x] Fix21: prepare the real upload form before reserving its action. Read-only proof confirms zero intents for46 original fixture-preparation failures; retain their journals and use the explicit existing `repair21` experiment. Types/lint/guard and six resume contracts pass; browser closure remains pending.
-- [ ] Make failed workspace delivery readback/resume reuse the existing attachment and application rather than creating duplicates.
+- [x] Fix22: retain the journaled workspace-download project/delivery; reconcile exact committed bytes/ownership and reuse the participant application. Remove the duplicate owner-decision driver. Original legacy soft-deleted projects/evidence remain; types/lint/guard pass, browser closure pending.
 - [ ] Rerun only failed/pending/impacted flows across Chromium, Firefox and mobile Chromium, using saved real profiles. Prior completed passes remain excluded; source fixes are not human runtime passes.
 - [ ] Record actual closures and commit each fix separately with validation and remaining limits.
 
