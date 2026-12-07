@@ -2,6 +2,7 @@
 
 ## Current incremental E2E fixes — 7 December 2026
 
+- [x] Prepare the comprehensive [Antigravity execution handoff](ANTIGRAVITY_E2E_HANDOFF_2026_12_07.md): RCA/fix commits, architecture/SSOT, private process/data ownership, exact safe commands, monitoring, failure recovery, do/don't rules and acceptance criteria. Frozen code `e44ba7abc`; finite driver31 prepared, exact150-title discovery passes (C7/F72/mobile71), zero new browser execution. Antigravity must obtain actual runtime closure; no controller is active.
 - [x] User requests a comprehensive Antigravity handoff after committed confirmed fixes. Current controller is closed after Chromium ordinary completed22passed/5failed/0retries/0skips in27.1minutes; all16 upload-recovery variants pass. No next browser or headed stage ran. Preserve the original outer status and `pending23-derived-terminal-28.json`.
 - [ ] Corrected-source closure remains150 selected (C7/F72/mobile71), including five fixed Chromium failures and two unrun headed checks. Do not replay22 successful Chromium ordinary cases. Final types/lint/guard and10 focused methods pass; these are not browser closure.
 - [x] Freeze committed application/harness `a38ae434a48b0ae78bfaa5bb77de35e089fc6fc2` and start the finite preserved-data continuation:172 selected (Chromium29 /Firefox72 /mobile71). Only failed/pending and actual shared-helper/UI consumers are selected; the12 previous Chromium passes stay excluded unless affected. Startup is not a passing result.

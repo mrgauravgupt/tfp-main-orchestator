@@ -2,6 +2,7 @@
 
 ## Incremental failure closure — 7 December 2026
 
+- [x] Complete [Antigravity handoff](ANTIGRAVITY_E2E_HANDOFF_2026_12_07.md), safe finite source/driver preparation and exact150-title discovery admission; execution intentionally remains pending for the requested takeover.
 - [x] Chromium ordinary completed22passed/5failed, including16/16 recovery variants; original receipts retained and dispatcher closed for the requested Antigravity handoff.
 - [ ] Only150 failed/pending remain (C7/F72/mobile71). Do not replay the22 passing Chromium ordinary cases; corrected-source runtime remains pending.
 - [x] Start source `a38ae434a` continuation172 (C29/F72/mobile71), saved profiles and existing TEST DB/storage; actual runtime pending. Use the current private status pointer and leaf receipts, not historical outer RUNNING states.
