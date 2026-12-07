@@ -12,6 +12,7 @@
 - [x] Fix23: fingerprint complete action identities before portable evidence-path truncation. Three identity/overwrite regressions and lint pass; original catalog `EEXIST` failure remains, corrected-source human closure pending.
 - [x] Fix24: exact application assertions share the rendered catalog's localized role-prefix expectation. Focused regression/types/lint/guard pass; saved workspace project/delivery/application remain for corrected-source readback. The current Chromium child continues; next browsers wait for the corrected source.
 - [x] Fix25: replace the copied Quick Request message-report driver with the existing shared modal helper, including cancel/exact persistence/focus/duplicates; types/lint/guard pass. Corrected-source runtime pending.
+- [x] Fix26: give each existing discovery creator's profile repair its own evidence action using the public username. Duplicate-phase guard and exact13 count remain; lint/three identity contracts pass, runtime pending.
 - [ ] Rerun only failed/pending/impacted flows across Chromium, Firefox and mobile Chromium, using saved real profiles. Prior completed passes remain excluded; source fixes are not human runtime passes.
 - [ ] Record actual closures and commit each fix separately with validation and remaining limits.
 
