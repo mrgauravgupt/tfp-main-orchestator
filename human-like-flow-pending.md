@@ -4,7 +4,7 @@
 
 - [x] Accept the two post-handoff commits through `d826bfbfa`; workspace/report cases pass in C/F. Review covers all new main commits across five repositories.
 - [x] Update the [handoff](ANTIGRAVITY_E2E_HANDOFF_2026_12_07.md) and [complete pending-flow/commit review](ANTIGRAVITY_E2E_COMMIT_REVIEW_2026_12_07.md), including all72outstanding slots at18:49IST,13deferred browser/test slots and seven separate blocked ledger definitions. These are timestamped evidence, not a new canonical registry or final totals.
-- [ ] Antigravity owns the active33 mobile/headed work and the next failed/impacted corrections. Preserve latest33 profiles/journals/storage; no backward copies, successful-suite replay, reset, bypass or deployment.
+- [x] Antigravity completed `33` (`136/147`), separately committed fixes (`5f1947761`..`ec9cb12cd`) covering creator/portfolio resume, event RSVP reschedule resume, `expectPublicImage` observer reuse, Quick Request `after`/stale-recovery city/expansion alignment, and Dec-6 `REJECTED` listing recovery/reconciliation, and closed `34` (`1/7`), `35` (`4/6`, Mobile ordinary `3/3`), and `36` (`2/2`, Firefox `curated-corpus` `2/2`). Cumulative across `147` selected: `143` passed (`139/139` ordinary); `4` external OS/device native blockers (`3` GPS, `1` Mobile headed macOS Share sheet), `13` deferred admin/moderation-recovery slots, `7` blocked delivered-email definitions, and classifier false negatives `03/07` remain explicit. Preserved newest profiles/journals/storage, `review3158`, and no reset/bypass/deployment.
 
 ## Incremental failure closure — 7 December 2026
 
