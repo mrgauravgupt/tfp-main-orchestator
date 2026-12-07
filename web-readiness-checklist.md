@@ -4,6 +4,7 @@
 
 - [x] Fix17: reconcile an already committed contest entry only through unchanged action identity and exact owner-visible/read-only DB/media proof. Six contracts, types and affected lint pass; no duplicate submission or journal clearing.
 - [x] Fix18: standalone report first/duplicate navigation uses the exact entity return path;3 controlled HTTP/browser methods and lint pass. Human closure remains pending.
+- [x] Fix19: re-establish the same13 discovery actors near the canonical fixture city through ordinary profile forms; retain exact count/page assertions. Types/lint/guard pass, human rerun pending.
 - [ ] Fix remaining upload-action reconciliation, reporting, Quick Request eligibility and discovery prerequisites while preserving exact expectations.
 - [ ] Rerun only failed/pending/impacted flows across Chromium, Firefox and mobile Chromium, using saved real profiles. Prior completed passes remain excluded; source fixes are not human runtime passes.
 - [ ] Record actual closures and commit each fix separately with validation and remaining limits.
