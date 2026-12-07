@@ -3,7 +3,8 @@
 ## Incremental failure closure — 7 December 2026
 
 - [x] Fix17 shared contest-action readback without another business submission;6 contracts/types/lint pass.
-- [ ] Remaining uncertain uploads, report navigation, Quick Request and exact discovery prerequisites.
+- [x] Fix18 shared report duplicate return-path check;3 controlled browser methods/lint pass.
+- [ ] Remaining uncertain uploads, Quick Request and exact discovery prerequisites.
 - [ ] Failed/pending browser continuation with saved sessions and a separate commit per fix. No reset, bypass or deployment; preserve every original failure and review3158.
 
 
