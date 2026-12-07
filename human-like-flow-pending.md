@@ -2,6 +2,8 @@
 
 ## Incremental failure closure — 7 December 2026
 
+- [x] Chromium ordinary completed22passed/5failed, including16/16 recovery variants; original receipts retained and dispatcher closed for the requested Antigravity handoff.
+- [ ] Only150 failed/pending remain (C7/F72/mobile71). Do not replay the22 passing Chromium ordinary cases; corrected-source runtime remains pending.
 - [x] Start source `a38ae434a` continuation172 (C29/F72/mobile71), saved profiles and existing TEST DB/storage; actual runtime pending. Use the current private status pointer and leaf receipts, not historical outer RUNNING states.
 - [x] Fix17 shared contest-action readback without another business submission;6 contracts/types/lint pass.
 - [x] Fix18 shared report duplicate return-path check;3 controlled browser methods/lint pass.
@@ -13,6 +15,7 @@
 - [x] Fix24 localized exact application-message assertion reused by workspace/catalog; regression/types/lint/guard pass, runtime closure pending.
 - [x] Fix25 Quick Request message reporting through the shared modal; exact report reconciliation retained, types/lint/guard pass, runtime pending.
 - [x] Fix26 discovery owner-form evidence pairs are distinct per existing creator; duplicate-capture guard remains, runtime pending.
+- [x] Fix27 independent exact-report scope uses saved core actor4, preserving actor1's existing HARASSMENT report. Read-only absence checked across all three browser databases; runtime pending.
 - [ ] Failed/pending browser continuation with saved sessions and a separate commit per fix. No reset, bypass or deployment; preserve every original failure and review3158.
 
 

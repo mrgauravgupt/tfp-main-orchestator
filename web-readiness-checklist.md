@@ -2,6 +2,8 @@
 
 ## Current incremental E2E fixes — 7 December 2026
 
+- [x] User requests a comprehensive Antigravity handoff after committed confirmed fixes. Current controller is closed after Chromium ordinary completed22passed/5failed/0retries/0skips in27.1minutes; all16 upload-recovery variants pass. No next browser or headed stage ran. Preserve the original outer status and `pending23-derived-terminal-28.json`.
+- [ ] Corrected-source closure remains150 selected (C7/F72/mobile71), including five fixed Chromium failures and two unrun headed checks. Do not replay22 successful Chromium ordinary cases. Final types/lint/guard and10 focused methods pass; these are not browser closure.
 - [x] Freeze committed application/harness `a38ae434a48b0ae78bfaa5bb77de35e089fc6fc2` and start the finite preserved-data continuation:172 selected (Chromium29 /Firefox72 /mobile71). Only failed/pending and actual shared-helper/UI consumers are selected; the12 previous Chromium passes stay excluded unless affected. Startup is not a passing result.
 - [x] Fix17: reconcile an already committed contest entry only through unchanged action identity and exact owner-visible/read-only DB/media proof. Six contracts, types and affected lint pass; no duplicate submission or journal clearing.
 - [x] Fix18: standalone report first/duplicate navigation uses the exact entity return path;3 controlled HTTP/browser methods and lint pass. Human closure remains pending.
@@ -13,6 +15,7 @@
 - [x] Fix24: exact application assertions share the rendered catalog's localized role-prefix expectation. Focused regression/types/lint/guard pass; saved workspace project/delivery/application remain for corrected-source readback. The current Chromium child continues; next browsers wait for the corrected source.
 - [x] Fix25: replace the copied Quick Request message-report driver with the existing shared modal helper, including cancel/exact persistence/focus/duplicates; types/lint/guard pass. Corrected-source runtime pending.
 - [x] Fix26: give each existing discovery creator's profile repair its own evidence action using the public username. Duplicate-phase guard and exact13 count remain; lint/three identity contracts pass, runtime pending.
+- [x] Fix27: preserve core actor1's existing HARASSMENT report and use saved core actor4 for the independent SPAM matrix. Exact four-target absence verified read-only in all three browsers. No report rewrite, deletion or relaxed expectation; browser closure pending.
 - [ ] Rerun only failed/pending/impacted flows across Chromium, Firefox and mobile Chromium, using saved real profiles. Prior completed passes remain excluded; source fixes are not human runtime passes.
 - [ ] Record actual closures and commit each fix separately with validation and remaining limits.
 
