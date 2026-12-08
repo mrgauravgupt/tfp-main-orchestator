@@ -1,5 +1,20 @@
 # Workspace-Wide Agent Notes
 
+## Current preserved Firefox recovery — 8 December 2026
+
+See the checklist top: affected Chromium5/5 and Firefox headed3/3 pass; actual
+Chromium GPS still fails. Firefox ordinary stopped before business execution
+because an intentionally switched stale-delete jar had the other identity.
+Producta5147f17f restores only that isolated jar through real UI OTP; it preserves
+main sessions and saved-only fail-closed semantics. Status now represents actual
+failed setup as zero executed/all147 pending, never a pass. Active mobile99212977e
+stays untouched. A finite waiter under
+`/private/tmp/tfp-firefox-session-recovery-20261208-pfta6kxz` queues only147 pending
+Firefox ordinary checks AFTER the active map-cache coordinator/ports close.
+Do not duplicate it, reset DBs, delete evidence/profiles, seed or deploy. Runtime
+closure of the new Firefox preflight remains pending; use actual statuses.
+
+
 ## Current map-cache continuation — 8 December 2026
 
 Read the top of the readiness checklist. User stopped the old full run and now

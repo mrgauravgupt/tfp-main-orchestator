@@ -1,5 +1,21 @@
 # Human-like E2E flow tracker
 
+## Saved-session follow-up and actual partial closure — 8 December 2026
+
+- [x] Corrected-source Chromium affected ordinary closes **5/5 passed**, zero retries. Firefox headed closes **3/3 passed**. Genuine Chromium device location still fails and remains an external gate.
+- [x] Diagnose Firefox ordinary startup:46 main profiles passed, then an isolated stale-delete jar correctly exposed its previous intentional switch to another core identity. No business tests executed in that attempt; all147 selected checks remain pending.
+- [x] Commit `a5147f17f`: restore only mismatched isolated stale-delete jars through existing visible recipient-bound OTP; main saved profiles are untouched, and explicitly saved-only mode still fails closed. No injected auth, seed or DB write. Types/lint/human guard and seven status regression methods pass; actual restored Firefox gate is pending.
+- [x] Repair read-only status display: a proven failed global setup shows zero executed/all selected pending, with its failed exit retained. Wrong-count/corrupt/unproven zero-selection records still fail validation. This does not turn the run into a pass.
+- [x] Keep active mobile batch on frozen99212977e untouched. Prepare a finite dependent Firefox-only147-check continuation on a5147f17f; it waits for the current coordinator and all shared proxy/Firefox ports to close. No completed Firefox native or unaffected ordinary pass is replayed.
+- [ ] Collect actual mobile closure and Firefox restored-preflight/business outcomes. Fix only confirmed new failures and rerun their affected selection; no reset, deployment or blanket current-source certificate.
+
+Current active status remains `/private/tmp/tfp-map-cache-20261208-b9knnmwd/status.json`.
+Dependent Firefox preparation/waiter and later actual run live under
+`/private/tmp/tfp-firefox-session-recovery-20261208-pfta6kxz`.
+`qa:e2e:watch` keeps showing active mobile, then switches when Firefox actually starts.
+Existing data, files, profiles, original failures and source contexts remain intact.
+
+
 ## Cached-map repair and preserved-data continuation — 8 December 2026
 
 - [x] Stop the owned coordinator and active Firefox child on request. Original Chromium ordinary167/167, headed2passed/1failed (real location), Firefox20passed/7failed/1interrupted remain historical. Do not restart the old dispatcher.
