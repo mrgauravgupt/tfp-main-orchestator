@@ -9,6 +9,9 @@ no backup, then recreate users/content through the full real UI suite. Product
 `a3f373b55` includes current-source collage lineage, record-stable catalog photos
 and compact artifacts. Preserve exact DB/image checks, unchanged moderation v2,
 normal permissions and real authentication; reuse sessions after the initial gate.
+All three admin-only baselines now pass (1 user, 0 business/media rows).
+Controller11368 is active on the fresh source; six core profiles have passed
+the real initial authentication gate and the remaining profiles are progressing.
 Prior Chromium166/1 is historical, not a pass. Useful-only pruning retained raw
 results/receipts/source and45 failed attachments; old all-action visual evidence
 is incomplete after trimming. New private root is
