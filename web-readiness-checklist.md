@@ -1,5 +1,33 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Current compact restart — 8 December 2026
+
+- [x] Stop the prior queue after Chromium ordinary **166 passed /1 failed**. Keep its real outcome and failed diagnostics; Firefox/mobile remained unrun.
+- [x] Fix catalog photo identity across dependent journeys and real stale-collage reuse/late completion in shared owners. API `78dc215ce`, catalog `eae0190ac`, compact artifacts `a3f373b55` are committed to product main.
+- [x] Complete the second source/consumer review; pass12 real PostgreSQL regressions,15 media methods,15 photo/evidence/resume contracts,214 architecture/report/launcher methods, artifact-policy and actual browser failure-artifact contracts. API build, harness types, scoped lint and human guard pass. This is scoped validation, not full human certification.
+- [x] Retain raw results/source/DB receipts, one last passing before/after pair and all45 failed file attachments. Delete4,897 redundant passing media copies (2,876.2MiB). The old visual report is explicitly diagnostic-only after trimming; its outcome JSON is unchanged. No new DB/storage backup.
+- [x] Prepare a fresh source freeze `a3f373b554c43ed39c1c7293169965edd3667097` and finite local controller configuration with compact artifacts and unchanged policy/normal permissions. No six-worker shared-actor execution.
+- [ ] Apply the operator's **new** local hard-reset authorization to the same three verified TEST DBs once each, provision only admin, and verify all three exact baselines. No backup, UAT or production reset.
+- [ ] Start the complete non-deferred matrix from the beginning:510 executions (167 ordinary+3 headed per browser). Authenticate the real roster first, then reuse its saved sessions. Preserve intentional security/expiry journeys and all actual failures.
+- [ ] Collect actual terminal per-browser results and leave the resulting primary local site running for review. No reset after execution, automatic deployment or all-pass claim.
+
+New private run root: `/private/tmp/tfp-web-compact-20261208-ik9taske`.
+Source preparation/reset/start are not test passes. The canonical status pointer
+will switch to this run when preparation begins; historical pointers below must
+not be restarted. Admin/moderation-recovery, real delivered email, genuine OS/device,
+classifier03/07 and production host/capacity gates remain separate.
+
+The [current RCA and artifact policy](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md#current-collage-repair-compact-artifacts-and-requested-fresh-run--8-december-2026)
+owns implementation and evidence boundaries. Same specs support configured local,
+UAT and production targets; only local TEST reset/run is currently authorized.
+
+```bash
+cd /Users/hexa/Desktop/tfp-main-orchestator/tfpphotographers
+bash scripts/pnpm-node20.sh qa:e2e:watch
+bash scripts/pnpm-node20.sh qa:e2e:status --json
+```
+
+
 ## Fresh full restart after cooldown regression — 8 December 2026
 
 - [x] Stop the corrected continuation at the user's request: 3 passed / 1 failed / 1 interrupted; remaining selections did not run. Preserve original receipts and the explicit operator-stopped status.

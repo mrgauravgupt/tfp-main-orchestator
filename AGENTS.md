@@ -1,5 +1,23 @@
 # Workspace-Wide Agent Notes
 
+## Compact full local restart — 8 December 2026
+
+Read the top of `web-readiness-checklist.md` and the current collage/artifact RCA.
+Latest operator authorization supersedes failed-only/no-reset instructions for
+this restart: reset only the same three verified local TEST DBs to admin-only,
+no backup, then recreate users/content through the full real UI suite. Product
+`a3f373b55` includes current-source collage lineage, record-stable catalog photos
+and compact artifacts. Preserve exact DB/image checks, unchanged moderation v2,
+normal permissions and real authentication; reuse sessions after the initial gate.
+Prior Chromium166/1 is historical, not a pass. Useful-only pruning retained raw
+results/receipts/source and45 failed attachments; old all-action visual evidence
+is incomplete after trimming. New private root is
+`/private/tmp/tfp-web-compact-20261208-ik9taske`; use the canonical status pointer.
+Never add automatic local DB/storage backups. Keep UAT/production untouched,
+explicit deferred gates, no deployment or new recurring monitor. Source preparation
+or a started browser run is not terminal success.
+
+
 ## Local reset preference — 8 December 2026
 
 The user explicitly requests **no automatic local DB/storage backups unless
