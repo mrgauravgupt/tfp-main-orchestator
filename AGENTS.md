@@ -1,5 +1,47 @@
 # Workspace-Wide Agent Notes
 
+## Current Chromium-only restart — verified reset and active source
+
+The newly authorized single reset of `tfp_web_human_test_20261203_8lfxes97`
+completed. Exact baseline passes:1admin,0business/media/moderation rows.
+Firefox/mobile DB counts are unchanged; old storage/profiles/results retained,
+no DB/storage backup created. Six positively owned old review service groups
+stopped cleanly before reset. PostgreSQL/moderation-v2 service stay untouched.
+
+Controller60370 / actual Playwright child60476 now runs only167existing Chromium
+ordinary cases on frozen product`b1974488a575eea1a0893444e067963abdb3c398`,
+same ports4162/3158/7131/7132/7143/5086 and retained storage. New private auth
+profiles/journal replace invalid pre-reset sessions; real UI authentication then
+within-run session reuse. Canonical status:
+`/private/tmp/tfp-chromium-merged-20261208-cv5hxubb/status.json`.
+Use `qa:e2e:status` / `qa:e2e:watch`; startup is not a passing journey.
+
+Final prelaunch double-check verifies exact source bytes,167-case discovery,
+1,056Web tests,22existing contracts,types/lint and clean frozen source. A real
+pre-reset discovery failure exposed the earlier`import.meta.url` catalog cleanup;
+`b1974488a` restores the supported module-relative`__dirname` pattern. The
+unchanged assertions/catalog contents are retained; original failure is private.
+Keep compact current-viewport JPEG evidence/one worker; measured mobile cost and
+safety rationale are in the implementation record. Do not shorten genuine
+cooldowns/expiry or weaken proof to claim speed.
+
+No further reset, no old dispatcher/waiter restart, no concurrent browser stack,
+new human case, policy/provider switch, deployment or recurring monitor. Other
+browsers wait for Chromium ordinary closure. Listing-image remains deferred.
+All old run pointers/counts below are historical. Preserve every actual failure.
+
+## Latest operator authorization — Chromium first, after fixes
+
+The user now authorizes one full reset of only the existing local Chromium TEST
+DB `tfp_web_human_test_20261203_8lfxes97`, after confirmed fixes and validation.
+Provision admin only; recreate members/content through the existing167ordinary
+real UI cases with fresh profiles/journal, then reuse sessions within that run.
+No automatic DB/storage backup. Preserve old reports/profiles/storage; do not
+reset Firefox/mobile, UAT or production. Run Chromium ordinary only; other
+browsers await its successful closure. Same existing runtime ports, unchanged
+moderation-v2 policy, no bypass/new human case/listing-image change/deployment.
+Preparation is not a reset or runtime pass. Canonical status owns actual progress.
+
 ## Operator stop and merged-main continuation — 8 December 2026
 
 The operator explicitly requested stopping the current run and merging the SSOT

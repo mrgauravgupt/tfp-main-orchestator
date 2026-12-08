@@ -1,5 +1,9 @@
 # 📋 TFP — shared UI, gallery navigation and service recovery TODO
 
+## Current verification
+
+All worktree branches are merged into local mains. Known fixes and measured speed analysis are recorded in [the implementation record](tfpphotographers/docs/operations/SSOT_UI_RECOVERY_IMPLEMENTATION_2026_12_08.md). The authorized primary-only admin baseline passes; controller60370 now selects167existing Chromium ordinary cases on frozen`b1974488a`. Actual progress: `/private/tmp/tfp-chromium-merged-20261208-cv5hxubb/status.json`. Firefox/mobile wait for Chromium success; no new human cases, further reset or listing-image implementation. Source/build/unit checks are not a human-suite pass. Earlier batch checkboxes retain their historical scope.
+
 **Date:** 8 December 2026 (IST)  
 **Status:** Analysis backlog with implementation progressing in isolated worktrees; final human/host acceptance remains pending.  
 **Scope:** Web-wide consistency, affected shared/native contracts, moderation/image-processing resilience and provider-portable verification.
