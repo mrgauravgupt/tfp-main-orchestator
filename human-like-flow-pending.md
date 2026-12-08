@@ -1,5 +1,23 @@
 # Human-like E2E flow tracker
 
+## Four fresh-run failures: shared repair — 8 December 2026
+
+**Superseded by the seven-failure closure of implementation:** original Chromium
+finished160passed/7failed. All seven fixes are committed before corrected execution.
+Finite controller68431 on frozen `a6a695210` selects355 failed/affected/unrun slots;
+new runtime closure remains pending. The canonical status pointer follows
+`/private/tmp/tfp-web-full-20261208-x6xi99fd/status-fixes.json`.
+
+- [x] Diagnose actual traces and fix exact creator identity, isolated stale-form sessions/real cooldown handling, bounded real map recovery and explicit UI-created catalog prerequisites. Keep all tests and policy gates.
+- [x] Commit each fix; pass focused map/browser/DB/contracts, builds/types/lint and strict-human checks. Corrected source is `7159fea28`.
+- [x] Let original Chromium finish on its frozen source; preserve raw failures and latest sessions/DB/storage. Stop only the held original dispatcher after natural child cleanup.
+- [ ] Complete corrected failed/affected Chromium and previously unrun Firefox/mobile/headed selections through the finite non-destructive continuation. Actual passing runtime evidence remains pending.
+- [ ] Update terminal counts and keep local review3158/data running; no reset, seed, bypass, moderation-policy change or deployment.
+
+The top [readiness checklist](web-readiness-checklist.md#current-fresh-run-failure-repair--8-december-2026)
+and canonical RCA own exact commands/status/report paths. Earlier complete closures
+are historical source-specific evidence, not passes for this fresh full run.
+
 ## Fresh local run authorization — 8 December 2026
 
 - [x] User requests a full local reset followed by admin-only provisioning and the complete non-deferred Web human matrix, superseding prior failed-only/no-reset instructions for this run.

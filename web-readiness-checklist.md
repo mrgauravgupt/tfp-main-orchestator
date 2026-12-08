@@ -1,5 +1,55 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Current fresh-run failure repair — 8 December 2026
+
+**Current:** original Chromium ordinary closed **160 passed / 7 failed**.
+All seven confirmed implementations are committed and scoped checks pass before
+the next execution. Corrected continuation **PID68431**, frozen **`a6a695210`**,
+is now running; its actual outcome remains pending. It selects **355 executions**:
+Chromium 12 failed/affected ordinary + 3 unrun headed; Firefox/mobile Chromium
+167 ordinary + 3 headed each, all previously unrun. The canonical status pointer
+now follows `status-fixes.json`; do not restart the held original dispatcher.
+
+- [x] Fix the later message-page DOM readiness race through one exact ordered readback helper; three actual delayed-DOM browser methods reject incorrect sequences and pass.
+- [x] Preserve legitimate nearby-request notifications and use a predeclared, normally authenticated remote member for the complete pristine feed. Four actor-admission contracts pass; exact zero DB/UI checks remain mandatory.
+- [x] Align Quick Request creator/request geography through shared visible profile setup; prove the exact invitation and stale control before cancellation, then verify denied POST and zero unintended changes. Retain the original cancelled request. Existing resume contract/types/lint/guard pass.
+- [x] Complete/review/commit all seven fixes before starting the corrected execution. All three clean browser sources are pinned to `a6a695210`; original160 passes/seven failures remain preserved.
+- [ ] Collect actual corrected human results; no claim of full success follows from source/contract/discovery checks. No further reset, seed, bypass or deployment.
+
+The [seven-case RCA and actual continuation record](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md#seven-fresh-run-failures-implementation-complete--8-december-2026)
+supersedes the initial four-failure snapshot below.
+
+- [x] Confirm four RCAs from actual traces/logs: reflected search text mistaken for a hidden creator; repeated security-jar OTP requests; transient OSM tile transport failures; and a dependent catalog prerequisite not yet created.
+- [x] Fix shared owners and affected consumers; retain exact identity, normal quotas/authentication, visible creation, strict media/DB evidence and moderation v2. Commit fixes separately (`de403f657`, `9886dd147`, `8f836947c`, `6162f27d5`, `7159fea28`).
+- [x] Validate 18 real Chromium/Firefox map methods, nine identity/cooldown/roster contracts, eight temporary-schema PostgreSQL reservation methods and 209 safe architecture/report/launcher methods. API build, Astro (zero errors/warnings), harness types, affected lint and strict-human guard pass. Preserve the initial controlled-test failures/skipped invocation separately.
+- [x] Freeze corrected source `7159fea28`; discover 549 definitions and verify the exact 170 allowed/13 excluded selection per browser with the actual CLI. Discovery is not runtime certification.
+- [x] Original Chromium closed naturally at160passed/7failed. Preserve every failure, profiles/journals/private bytes and terminal leaf result; only the held dispatcher was stopped afterward.
+- [ ] Run corrected-source Chromium failures/materially affected consumers plus pending headed checks; complete previously unrun Firefox/mobile Chromium checks. Reuse existing saved sessions and exact retained records. No further reset, seed, bypass, policy change or deployment.
+- [ ] Record actual corrected runtime results and leave the primary local site/data running for review. Full current-source/host readiness remains unproven until the relevant actual gates pass.
+
+Latest observed original run at **10:00 IST**: **72 passed / 4 failed / 434 pending
+of 510**; counts change while Chromium continues. Original source is `c1057d75ea26`.
+The [four-case RCA and continuation contract](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md#four-failures-in-the-fresh-local-run--8-december-2026)
+owns causes, fixes, validation and exact private paths. The finite corrected
+continuation waits for the original child; it does not run concurrent contexts
+against its saved profiles or replay completed unaffected Chromium journeys.
+
+Read-only commands from `tfpphotographers/`:
+
+```bash
+bash scripts/pnpm-node20.sh qa:e2e:watch
+bash scripts/pnpm-node20.sh qa:e2e:status --json
+
+# Failed/time-out case names from the original run (preserved after repair):
+jq -r 'select(.type=="test-end" and (.status=="failed" or .status=="timedOut")) | "\(.project) | \(.file) | \(.titlePath[-1])"' \
+  /private/tmp/tfp-web-full-20261208-x6xi99fd/attempt02/chromium/ordinary/report/progress.jsonl
+```
+
+The earlier `PAUSED` observation applied to the original held dispatcher while its
+Chromium child ran. That child is now terminal; the held dispatcher alone is
+closed. The canonical pointer follows the corrected `status-fixes.json`.
+Neither original failures nor scoped checks are relabelled as full passes.
+
 ## Fresh local human suite — authorized 8 December 2026
 
 - [x] Reconcile the previous 12/12 affected closures; no additional member-flow defect is demonstrated by the historical unchecked snapshots below.

@@ -1,5 +1,28 @@
 # Workspace-Wide Agent Notes
 
+## Fresh-run four-failure repair — 8 December 2026
+
+Current: original Chromium ordinary is terminal160passed/7failed. All seven fixes
+are committed and focused validation passes before execution. Finite corrected
+controller68431 is active on frozen `a6a695210`; read `status-fixes.json` below.
+It selects355 (C12ordinaryfailed/affected+3headed; F/mobile170eachunrun). Original
+child89979 closed naturally; only held dispatcher89860 was terminated afterward.
+The older four-failure/live-child paragraph below is a preserved earlier snapshot.
+Do not restart that dispatcher or replay passing unaffected Chromium cases.
+
+Read the top readiness checklist and canonical 7-Dec RCA's new 8-Dec four-failure
+section. Separate committed fixes share creator identity, security-session/OTP
+timing, actual map tile recovery and UI catalog prerequisite owners. Corrected
+frozen source is `7159fea28`; focused validation passes, human closure is pending.
+Original c1057 Chromium child89979 continues; only dispatcher89860 is held before
+launching other browsers on old source. The finite corrected continuation under
+`/private/tmp/tfp-web-full-20261208-x6xi99fd` waits for child cleanup, preserves
+original terminal results, then reuses latest profiles/journal/storage. No second
+reset, seed, forced approval, policy change, deployment or recurring monitor.
+Do not unhold/restart the old dispatcher, run concurrent actor profiles, replay
+passing unaffected cases or overwrite old receipts. `status-fixes.json` owns the
+new queue; original `status-attempt02.json` and all failures remain immutable.
+
 ## Authorized fresh local human suite — 8 December 2026
 
 The latest user explicitly authorizes a complete local DB reset, provision only
