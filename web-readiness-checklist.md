@@ -1,5 +1,56 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Fresh local human suite — authorized 8 December 2026
+
+- [x] Reconcile the previous 12/12 affected closures; no additional member-flow defect is demonstrated by the historical unchecked snapshots below.
+- [x] Add a read-only status/watch command using the existing progress reporter: real PID/start identity, current journey, exact totals, retries, exit codes and report/log paths. Remove password output from the admin-only provisioning CLI.
+- [x] Keep the existing admin-only baseline, real UI sign-up/onboarding, saved actor/session owner, moderation v2 and exact read-only persistence/media verification.
+- [x] Preserve two verified local dump inventories/hashes (including a final quiesced dump), original storage/profiles/reports and the exact old process identities. Stop only 31 preview processes inheriting that exact local DB target. Reset the primary review DB and two new isolated browser DBs once each; all three read-only baselines verify exactly one admin and zero business/media/moderation records. UAT/production, prior repair DBs and unrelated local3000/4000 remain untouched.
+- [ ] Run the complete non-deferred matrix on frozen source, with isolated browser DBs and one initial authentication gate per browser. Ordinary checks run headless; actual clipboard/location checks use headed browsers. Zero test retries; continue after failures and preserve them.
+- [ ] Leave current-source local FE/API and the resulting primary browser data running for review. Do not reset again after execution.
+- [ ] Record actual final per-browser results after the job finishes. A started run is not a passing result.
+
+Progress from `tfpphotographers/`:
+
+```bash
+bash scripts/pnpm-node20.sh qa:e2e:status
+bash scripts/pnpm-node20.sh qa:e2e:watch
+bash scripts/pnpm-node20.sh qa:e2e:status --json
+```
+
+**Started:** frozen product `c1057d75ea26`, finite controller `89860`, **510 selected
+executions (167 ordinary + 3 headed per browser)**, with 39 privileged/recovery
+executions explicitly excluded. Actual live status:
+`/private/tmp/tfp-web-full-20261208-x6xi99fd/status-attempt02.json`.
+The prior launch admitted no browser cases: its grep omitted grouped ancestors,
+and the strict proxy rejected a noncanonical control filename. Both launch inputs
+are corrected using exact discovered test IDs/full titles and the existing proxy
+contract. Original startup failures remain; the corrected attempt adopts all
+three verified admin-only baselines with **no second reset**. The normal UI roster
+authentication gate and saved sessions remain mandatory. Preparation passes 216
+safe architecture/status methods, Playwright types, affected lint and human guard.
+
+Current-source review is `http://localhost:3158/en-in` as the Chromium stack starts;
+the finite coordinator restarts that same data/runtime for ongoing manual review
+after Chromium closes, while the other browser DBs remain isolated. Startup and
+planned continuation are not final runtime passes. Keep power connected.
+Actual startup observation: Web3158 HTTP200, API/AI/worker readiness completed,
+six core profiles authenticated and required scenario-profile authentication is
+progressing (46 selected actors / 48 independent profiles in this browser).
+Root inspected the real protected profile-edit screenshot. The zero completed
+test count during this gate is expected; use the authentication log below.
+
+```bash
+tail -f /private/tmp/tfp-web-full-20261208-x6xi99fd/attempt02/chromium/ordinary/execution.log | grep --line-buffered -E 'Authenticated|human_action_completed|Running [0-9]+ tests|passed|failed|Error:'
+```
+
+`test-results/human-current-run.json` points to the live private coordinator;
+the watcher is read-only and `Ctrl+C` stops only its display. Old reports and
+source-bound failures remain preserved. This finite local run does not certify
+deferred admin/delivered-email/moderation recovery, four existing OS/device gates,
+original classifier false approvals 03/07, Safari/screen-reader/language approval,
+deferred credential/CI access or production host/capacity acceptance.
+
 ## Independent Antigravity closure review and affected follow-up — 7 December 2026
 
 **Closed 8 December 2026 (IST): 12/12 affected existing human E2E slots passed.**

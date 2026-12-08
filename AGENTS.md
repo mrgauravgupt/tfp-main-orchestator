@@ -1,5 +1,27 @@
 # Workspace-Wide Agent Notes
 
+## Authorized fresh local human suite — 8 December 2026
+
+The latest user explicitly authorizes a complete local DB reset, provision only
+admin, create every member/business record through real human UI journeys and
+leave the resulting site/data available for review. Preserve a verified local DB
+dump, existing private storage, saved old profiles and all earlier evidence.
+Do not apply this authorization to UAT/production or the prior repair DBs.
+See the newest checklist entry and product agent notes. Reset invalidates prior
+sessions; the existing roster/preflight authenticates normally once, then reuses
+real saved profiles. Use `qa:e2e:status` / `qa:e2e:watch` for canonical receipts and
+actual process identity; no recurring monitor or another reset after execution.
+Admin/email/recovery and genuine external OS/classifier/host gates remain explicit.
+
+The three successful admin-only baselines are preserved; startup attempt01 ran
+zero cases and its selection/control-file errors remain immutable. Corrected
+attempt02 adopts those baselines without another reset. Frozen source c1057d75ea26,
+controller89860, 510 selected (170 per browser) /39 privileged-recovery exclusions.
+Actual status: `/private/tmp/tfp-web-full-20261208-x6xi99fd/status-attempt02.json`.
+Web3158 is now current-source and HTTP200; its six core actor logins passed and
+the selected scenario roster is authenticating. Never restart the old dispatcher
+or infer a pass from startup. The read-only watch command owns current counts.
+
 ## Independent Antigravity closure verification — 7 December 2026
 
 Final closure 8 December 2026: all 12 affected existing human E2E slots pass, 4/4 each

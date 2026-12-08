@@ -1,5 +1,22 @@
 # Human-like E2E flow tracker
 
+## Fresh local run authorization — 8 December 2026
+
+- [x] User requests a full local reset followed by admin-only provisioning and the complete non-deferred Web human matrix, superseding prior failed-only/no-reset instructions for this run.
+- [x] Implement read-only `qa:e2e:status` / `qa:e2e:watch` on the existing progress receipts; retain strict source/session/persistence/media owners.
+- [x] Preserve the old DB dump/storage/profiles/evidence and stop exact-target old previews. Reset each approved local browser DB once; three baselines verify one admin and zero business/media/moderation records.
+- [x] Start the corrected finite 510-execution queue on `c1057d75ea26` (controller89860), preserving initial zero-case launch failures and adopting the verified baselines without another reset.
+- [ ] Complete required real UI authentication and reuse saved actor profiles throughout each browser's ordinary/headed journeys.
+- [ ] Collect actual Chromium/Firefox/mobile Chromium results, retaining failures and explicit exclusions; leave fresh UI-created data available for review.
+
+The newest [readiness checklist](web-readiness-checklist.md#fresh-local-human-suite--authorized-8-december-2026)
+and `test-results/human-current-run.json` own scope and live evidence. No UAT or
+production reset/deploy, business seed, forced moderation or recurring monitor.
+
+Actual current coordinator: `/private/tmp/tfp-web-full-20261208-x6xi99fd/status-attempt02.json`.
+The queue has 170 selected executions per browser; 39 privileged/recovery slots
+are explicit exclusions, and genuine OS permission blockers remain possible.
+
 ## Independent closure follow-up — 7 December 2026
 
 **Closed 8 December 2026: all 12 affected slots passed (4 per browser project).**
