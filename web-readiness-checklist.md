@@ -1,5 +1,33 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Fresh full restart after cooldown regression — 8 December 2026
+
+- [x] Stop the corrected continuation at the user's request: 3 passed / 1 failed / 1 interrupted; remaining selections did not run. Preserve original receipts and the explicit operator-stopped status.
+- [x] Confirm the regression introduced in `9886dd147`: the generic cooldown helper demanded429 although the real login form correctly returned303, `CODE_RESEND_COOLDOWN` and `Retry-After: 4`. Fix in `f595844b8`: shared timing is transport-independent; authentication validates303/429 and its visible error, while legal retains its own429 boundary.
+- [x] Pass six focused methods, including real HTTP form interactions in Chromium/Firefox/mobile Chromium for303/429, real waits, missing/invalid timing, unexpected status, exhausted retry bounds and the legal caller. Three existing SSR Retry-After methods, harness types, affected lint and strict-human guard pass. These are scoped regressions, not full-suite passes.
+- [x] User explicitly authorizes resetting the three scoped local TEST DBs to admin-only and recreating members/content through human UI. All three readonly baselines verify one admin and zero business/media/moderation rows. Fresh run-owned journals/profiles/storage; no prior business-data restoration or session reuse across reset.
+- [x] Start the full finite510-execution queue on frozen `f595844b872f`, controller77793. Scope is167 ordinary +3 headed checks per browser, with39 privileged/recovery slots explicitly excluded. Real UI authentication precedes execution; reuse each newly authenticated actor's session throughout that browser's run.
+- [ ] Collect actual final Chromium/Firefox/mobile Chromium outcomes; keep current-source local FE/API and created data available for review. No reset after execution starts, forced approval, moderation-policy change or deployment.
+
+**Current run:** `/private/tmp/tfp-web-restart-20261208-rtyemou0/status.json`.
+The canonical `qa:e2e:status` / `qa:e2e:watch` pointer now follows this run.
+Startup/authentication is not a case pass. The initial preparation attempt failed
+on a missing Python import **before any reset or browser case**; its original
+status/log is preserved. Corrected preparation reset each target exactly once.
+Original160/7 and corrected3/1/interrupted receipts remain separate historical
+results, not part of this new run's passing count. UAT/production are untouched.
+
+**Future local resets:** no automatic DB/storage backups unless the user explicitly
+requests one. Disposable local business data should be recreated through normal UI.
+Keep normal test reports/failure diagnostics; do not add unnecessary data backups.
+This preference supersedes historical local-backup requirements below.
+
+```bash
+cd /Users/hexa/Desktop/tfp-main-orchestator/tfpphotographers
+bash scripts/pnpm-node20.sh qa:e2e:watch
+bash scripts/pnpm-node20.sh qa:e2e:status --json
+```
+
 ## Current fresh-run failure repair — 8 December 2026
 
 **Current:** original Chromium ordinary closed **160 passed / 7 failed**.

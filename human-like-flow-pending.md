@@ -1,5 +1,17 @@
 # Human-like E2E flow tracker
 
+## Fresh full restart — 8 December 2026
+
+- [x] Stop the failed continuation on request and diagnose/fix the303-versus429 cooldown regression; commit `f595844b8`. Six focused cross-browser/contract methods, three SSR header methods, types/lint/guard pass.
+- [x] Apply the newly authorized local-only reset once to each of the three TEST DBs. All admin-only baselines pass; fresh users/content are created through normal UI, with fresh run-owned sessions.
+- [x] Start controller77793 on frozen `f595844b872f`:510 selected executions,167 ordinary+3 headed per browser. Preserve39 explicit privileged/recovery exclusions and external gates.
+- [ ] Collect actual runtime results; initial authentication/service startup is not a passing case. Reuse sessions after the initial normal authentication gate. No further reset, bypass or deployment.
+- [x] Record the user's preference: future local resets take no DB/storage backup unless explicitly requested; keep ordinary test diagnostics.
+
+Current status: `/private/tmp/tfp-web-restart-20261208-rtyemou0/status.json`.
+Use the canonical watch command from the newest readiness checklist; earlier run
+counts/controller paths below are historical.
+
 ## Four fresh-run failures: shared repair — 8 December 2026
 
 **Superseded by the seven-failure closure of implementation:** original Chromium

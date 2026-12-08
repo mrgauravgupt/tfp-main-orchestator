@@ -1,5 +1,30 @@
 # Workspace-Wide Agent Notes
 
+## Local reset preference — 8 December 2026
+
+The user explicitly requests **no automatic local DB/storage backups unless
+they ask for a backup**. Local review/test business data is disposable; fresh
+restarts should recreate it through normal UI, rather than restore/reuse old
+business data. This supersedes earlier local backup requirements below for future
+local resets. Keep ordinary test reports/failure receipts as diagnostic evidence;
+do not confuse them with DB/storage backups. UAT/production backup and destructive
+operation safeguards remain unchanged. Reset authorization must still be scoped.
+
+## Current fresh full restart — 8 December 2026
+
+Corrected continuation68431 was explicitly stopped (3pass/1fail/1interrupted).
+QA regression: shared timing incorrectly demanded429 for the real auth303
+cooldown redirect. Fix `f595844b8` and six focused browser/contracts +three SSR
+methods/types/lint/guard pass. The user then authorized local admin-only resets
+and a complete restart. All three baselines pass once; current controller77793,
+frozen `f595844b872f`, selects510 executions (167ordinary+3headed/browser), with39
+privileged/recovery exclusions. Current status:
+`/private/tmp/tfp-web-restart-20261208-rtyemou0/status.json`.
+Use canonical watch; initial normal UI authentication precedes business tests.
+Fresh data/profiles replace reuse across reset; reuse saved sessions within the
+new run. No further reset, seed, moderation-policy change or deployment. Preserve
+ordinary failure evidence; earlier controller/count snapshots below are historical.
+
 ## Fresh-run four-failure repair — 8 December 2026
 
 Current: original Chromium ordinary is terminal160passed/7failed. All seven fixes
