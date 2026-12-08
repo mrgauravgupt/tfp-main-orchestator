@@ -1,5 +1,19 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Mobile and Firefox queue check — 08 December 2026, 22:17 IST
+
+- [x] Verify the actual controller and queued waiter process identities. Mobile ordinary is still active: **75 passed / 0 failed / 92 remaining**, zero retries; its3headed checks are queued. This is not a completion result.
+- [x] Confirm Firefox recovery has not started and its existing waiter76553 remains alive. Frozen `a5147f17f` selects exactly147 pending ordinary checks and retains original DB/storage/profile bindings. Driver syntax and unique run ID are valid; no reset/seed command is present. Do not create another waiter or run against the active shared proxy.
+- [x] Review the remaining Chromium location trace: the real browser returned the manual-selection fallback before any reverse-geocoding request. The exact device-location proof remains failed; no coordinates/provider/permission were fabricated and no assertion was removed. There is no confirmed mobile application failure to patch in this observation.
+- [x] Existing saved-profile/status fixes remain committed as `a5147f17f`; no additional source change or repeated browser run is justified by this check. The separate untracked UI/service-recovery TODO belongs to other work and remains untouched.
+- [ ] Let mobile finish normally, then collect actual Firefox restored-preflight/business results. Fix newly confirmed failures and rerun only their affected selection. Preserve data/evidence/sessions; no reset or deployment.
+
+Canonical watch: `bash scripts/pnpm-node20.sh qa:e2e:watch` from `tfpphotographers/`.
+The active status is still `/private/tmp/tfp-map-cache-20261208-b9knnmwd/status.json`.
+It switches to the existing dependent recovery only when that job actually starts.
+Read-only audit receipt: `mobile-and-firefox-queue-audit.json` in the active run root.
+
+
 ## Saved-session follow-up and actual partial closure — 8 December 2026
 
 - [x] Corrected-source Chromium affected ordinary closes **5/5 passed**, zero retries. Firefox headed closes **3/3 passed**. Genuine Chromium device location still fails and remains an external gate.
