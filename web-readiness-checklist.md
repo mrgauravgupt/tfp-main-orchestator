@@ -1,5 +1,48 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Three-error RCA and active corrected restart — 9 December 2026
+
+**Replacement actually started:** controller99684 / Playwright child99788,
+frozen product`ea309cde6c3ff34356ec0a27a274f784ea13c254`. A single primary reset completed;
+exact baseline1admin/0business/media/moderation passes,other browser DB counts
+unchanged. Full fresh build,preflight,guard and167-case discovery pass.
+Canonical status:`/private/tmp/tfp-chromium-403-repair-20261209-xnoxb67g/status.json`.
+Only Chromium ordinary is active,initial service/authentication stage; no passing
+business result is inferred. Fresh private profiles/journal and same retained
+storage/ports/policy are bound. Do not restart the stopped prior source.
+
+The operator explicitly stopped Chromium controller60370/child60476 after the
+three shared403-copy failures. Exact processes stopped with graceful browser/
+service cleanup; original result remains18passed/3failed/1interrupted/145unrun.
+Canonical stopped observation:
+`/private/tmp/tfp-chromium-merged-20261208-cv5hxubb/interrupted-status.json`.
+Do not restart that driver or reuse its sessions after the next authorized reset.
+
+Product`ea309cde6` fixes the stale human error expectation in existing owners.
+`068ae06fe` had replaced generic edit-error copy with status-aware ErrorCard while
+retaining correct403 ownership enforcement. All three CRUD cases failed in one
+shared assertion; four similar generic deletion assertions now require exact404
+and localized shared-card copy too. HTTP/form/security checks remain. Existing
+4browser methods/32status states,91guard methods,types/lint and two63-method
+contract batches pass; no new human case, provider/policy or app behavior change.
+Read the top canonical RCA section before modifying these checks.
+
+Fresh corrected source/build/preflight and later actual baseline/start evidence:
+`/private/tmp/tfp-chromium-403-repair-20261209-xnoxb67g`.
+The newly requested restart authorizes only the same primary Chromium TEST DB,
+admin-only provisioning,fresh real UI auth/profiles and the full167ordinary cases.
+No automatic backup,other DB reset,storage deletion,bypass or UAT/production action.
+Source preparation is not a reset or passing business test. Original evidence is
+retained and listing-image changes remain deferred.
+
+The existing same-chat automation is ACTIVE every30minutes. On an actual failed
+case it must safely stop only the owned active run,fix and validate confirmed
+causes/similar consumers,then reset the verified primary DB and rerun the whole
+ordinary selection. Without failures leave the run untouched. Never overlap jobs
+or repeatedly reset/retry an unresolved external blocker; pause after one complete
+all-pass run. This latest explicit authorization supersedes earlier no-monitor/
+no-further-reset/wait-for-terminal instructions only within this local scope.
+
 ## Current Chromium-only restart — verified reset and active source
 
 The newly authorized single reset of `tfp_web_human_test_20261203_8lfxes97`
