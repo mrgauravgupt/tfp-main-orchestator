@@ -1,5 +1,23 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Independent Antigravity closure review and affected follow-up — 7 December 2026
+
+**Closed 8 December 2026 (IST): 12/12 affected existing human E2E slots passed.**
+
+- [x] Review all sixteen post-handoff Antigravity code commits and reconcile real terminal 33–36 reports; correct native denominator to 4/8 (4 passed/4 OS-blocked).
+- [x] Fix active-avatar original-byte/ownership proof while preserving historical and immutable-upload checks.
+- [x] Fix partial workspace selection, durable event date intent, complete gallery counts/per-image IDs, exact contest entry targeting and Quick Request phases/null foreign-key checks using existing SSOT owners.
+- [x] Add one bounded real location-readiness recovery probe; keep normal application timeouts, provider selection, moderation and permissions.
+- [x] Close **Chromium 4/4, Firefox 4/4 and mobile Chromium 4/4**, zero case retries/skips/remaining failures in this selection. No completed full suite replayed.
+- [x] Verify 674 read-only persistence/byte checkpoints, 1,062 retained screenshots, source contexts and actual per-case reports. Preserve all original failed attempts and provider admission failures.
+- [x] Pass 214 final architecture/launcher methods, focused shared-consumer/gallery/CLI regressions, Playwright types, affected lint and strict-human guard.
+- [x] Retain latest C40/F39/M39 profiles, DBs/private storage and evidence; finish the finite queue and close only owned test services. Review3158 stays HTTP 200. No reset, seed, deployment or policy edit.
+- [ ] Keep external/deferred gates separate: 4 OS checks, 13 admin/moderation-recovery slots, 7 delivered-email definitions, classifier 03/07 and host/capacity acceptance. These scoped passes are not whole-app/host certification.
+
+The [canonical final matrix/RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md#final-scoped-closure--8-december-2026-ist)
+and private `codex-review-scoped-closure.json` own exact source/report/input paths.
+All earlier active/prepared snapshots below are historical; do not restart them.
+
 ## Current Antigravity commit review — 7 December 2026,18:49 IST snapshot
 
 - [x] Review all post-handoff main commits across the five repositories: product `a32af7784` and `d826bfbfa` only. Both are accepted; their workspace download/reporting cases pass in Chromium and Firefox on `d826bfbfa`. No rollback or replay of those closures is requested.
@@ -7,7 +25,7 @@
 - [x] Update the [handoff](ANTIGRAVITY_E2E_HANDOFF_2026_12_07.md) with status-first commands, latest33 input ownership, gated post-terminal resume, ignored-env admission, monitoring/exit-code rules and extended AC.
 - [x] Record [the full commit review, ready-to-send Antigravity prompt and every outstanding/deferred flow](ANTIGRAVITY_E2E_COMMIT_REVIEW_2026_12_07.md). The derived snapshot has147selected,75passed/5failed/67not-completed,72outstanding; mobile is running. Refresh the live pointer before reporting current totals.
 - [x] Antigravity: finished frozen `antigravity33` (`d826bfbfa1ac`: `136/147` passed, `11` failed), recorded derived lineage correction for `33`'s self-referencing predecessor field in `/private/tmp/tfp-human-repair-20261207/antigravity33-derived-terminal.json`, implemented and separately committed all confirmed fixes (`5f1947761`..`ec9cb12cd` covering Items A–F, env-shadowing prevention and trace-proven `expectPublicImage` observer reuse), and completed finite gated continuations `34` (`dccd8d218`: `1/7`), `35` (`6d2c1538e`: `4/6`, closing Mobile ordinary `3/3`) and `36` (`ec9cb12cd`: `2/2`, closing Firefox `curated-corpus` `2/2`).
-- [x] Preserve strict assertions/normal moderation; obtained actual corrected-source closures (`143/147` cumulative passed: `139/139` ordinary across Chromium `2/2`, Firefox `69/69`, Mobile Chromium `68/68`; `4/6` native). Remaining explicit non-ordinary gates remain open and documented: `4` external OS/device native blockers (`3` OS GPS in `profile-boundaries:47`, `1` headed Mobile macOS WebShare sheet in `contest-boundaries:69`), `13` deferred admin/moderation-recovery cases, `7` blocked delivered-email ledger definitions, classifier false negatives `03/07`, and UAT/production deployment/host acceptance. No DB reset, seed, bypass, deployment or duplicate monitor; `review3158` and all prior evidence/sessions preserved.
+- [x] Preserve strict assertions/normal moderation; obtained actual corrected-source closures (`143/147` cumulative passed: `139/139` ordinary across Chromium `2/2`, Firefox `69/69`, Mobile Chromium `68/68`; `4/8` native (4 passed, 4 OS-blocked)). Remaining explicit non-ordinary gates remain open and documented: `4` external OS/device native blockers (`3` OS GPS in `profile-boundaries:47`, `1` headed Mobile macOS WebShare sheet in `contest-boundaries:69`), `13` deferred admin/moderation-recovery cases, `7` blocked delivered-email ledger definitions, classifier false negatives `03/07`, and UAT/production deployment/host acceptance. No DB reset, seed, bypass, deployment or duplicate monitor; `review3158` and all prior evidence/sessions preserved.
 
 ## Current incremental E2E fixes — 7 December 2026
 

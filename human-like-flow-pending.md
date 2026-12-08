@@ -1,5 +1,19 @@
 # Human-like E2E flow tracker
 
+## Independent closure follow-up — 7 December 2026
+
+**Closed 8 December 2026: all 12 affected slots passed (4 per browser project).**
+
+- [x] Review Antigravity's commits and fix confirmed QA resume/evidence issues through existing SSOT helpers.
+- [x] Complete creator catalog, contest/catalog engagement and retained event galleries, Quick Request safety and private workspace review across Chromium/Firefox/mobile Chromium.
+- [x] Verify exact DB values/counts/relationships, original bytes and per-ID displayed images; keep saved ordinary sessions and normal sensitive-action verification.
+- [x] Independently validate 674 checkpoints and 1,062 captures; final 214 architecture/launcher methods plus focused regressions/types/lint/guard pass.
+- [x] Preserve all original failures and latest C40/F39/M39 inputs; no active or queued owned run remains. No reset, seed, deployment or recurring monitor.
+- [ ] External device/admin/email/moderation-recovery/classifier/host gates remain explicit in the [current readiness checklist](web-readiness-checklist.md#independent-antigravity-closure-review-and-affected-follow-up--7-december-2026).
+
+The canonical RCA final matrix and private closure JSON own source-specific results.
+Older pending/run snapshots below are historical, not instructions to replay them.
+
 ## Current Antigravity review — 7 December 2026
 
 - [x] Accept the two post-handoff commits through `d826bfbfa`; workspace/report cases pass in C/F. Review covers all new main commits across five repositories.

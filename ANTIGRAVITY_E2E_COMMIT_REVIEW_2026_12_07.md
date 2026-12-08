@@ -1,6 +1,56 @@
 # Antigravity commit review and remaining E2E work — 7 December 2026
 
-## Review scope and verdict
+## Independent post-completion review — closed 8 December 2026 (IST)
+
+The sections below retain the earlier active33 snapshot. The completed review
+covers all 16 post-handoff code commits through `ec9cb12cd`, plus documentation
+`f8094f276` and root `e096e7d`. AI/collage/moderation code is unchanged. Antigravity's
+actual 33–36 leaf reports close 139/139 selected ordinary cases. Native/OS results
+are 4 passed/8 selected with 4 blocked; the earlier 4/6 denominator was incorrect.
+This remains source-specific selected evidence, not a full final-source certificate.
+
+| Reviewed code | Result |
+| --- | --- |
+| `a32af7784`, `d826bfbfa` | Distinct workspace evidence namespace and exact intended report submission; accepted within verified fixtures |
+| `5f1947761`, `3963f1ff7`, `c24111871` | Creator/portfolio resume and delivered-image observer reuse accepted; active-avatar original proof was removed and is now restored in `ce40bdeb72` using the current user reference |
+| `9a6ae247e`, `b08d73d69`, `ec9cb12cd` | RSVP commit detection accepted; pending reschedule-date intent is now preserved by `3b035b08ef` |
+| `ff61a24fc` | Reuses the real delivered-image observer and reports its actual failure; no replacement network response |
+| `e81816b84`, `598785a97` | Balanced request-close evidence and bounded normal matching accepted; shared interested-response/stale-control phases are hardened by `bfe5c961a3` |
+| `dc0c5e3bb`, `d49c83def`, `dccd8d218`, `093ffed88`, `6d2c1538e` | Normal owner-form rejected-listing repair and exact readback accepted; partially committed workspace Apply/Select is now handled by `343a0e6d43` |
+
+The independent follow-up made nine separately committed QA fixes, through
+`6cddb112f`: active-profile original proof and immutable-upload compatibility,
+partial workspace selection, durable event dates and complete gallery identities,
+Quick Request phase/null-foreign-key checks, exact contest entry targeting and
+bounded real provider readiness. All reuse existing SSOT owners; no application,
+schema, provider, moderation policy, permission or evidence-protection change.
+Completed private controls remain historical data. Lost stale DOM is never
+reconstructed or certified from DB counts alone.
+
+**All 12 affected existing journey/browser slots passed: Chromium 4/4, Firefox
+4/4 and mobile Chromium 4/4.** C37/F38/F39/M39/C40 retain their own frozen sources;
+this is not a spliced full final-source certificate. The independent artifact
+audit verified 674 successful read-only persistence/byte checkpoints and 1,062
+distinct screenshots. Original C37/F38 failed cases and C38/C39 provider-admission
+failures remain unchanged. No test case was deleted or disabled.
+
+Final validation passes 214 architecture/launcher methods, plus focused
+shared-consumer, gallery/persistence and actual CLI readiness regressions,
+Playwright types, affected lint and strict-human guard. Groups overlap; do not
+sum them into a unique test total. Ordinary saved actor sessions are reused;
+sensitive actions retain normal TEST-console verification. No full suite replay,
+DB reset, seed, deployment, provider switch or recurring schedule occurred.
+
+The [canonical final matrix/RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md#final-scoped-closure--8-december-2026-ist)
+links exact fixes, source contexts and results. Private aggregate proof:
+`/private/tmp/tfp-human-repair-20261207/codex-review-scoped-closure.json`.
+Latest saved inputs are C40/F39/M39; no owned run or queued dependency remains.
+Review3158 is retained. Four OS checks, 13 admin/moderation-recovery slots, seven
+delivered-email definitions, classifier 03/07 and host/capacity acceptance remain
+explicit external/deferred gates. **All sections below are historical snapshots,
+including their former pending lists and execution prompt; do not restart them.**
+
+## Historical initial review scope and verdict
 
 Reviewed **every post-handoff commit reachable from main** through product `d826bfbfa1ac7407bc0df6e59d031964ea74cfc6`, using baseline product `175c6158c` / orchestrator `8c36a65`. Both new commits are in `tfpphotographers`; the orchestrator, AI, collage and moderation repositories have no newer commits at inspection. Shared author names do not identify agents, so this boundary is based on the user's handoff and Git ancestry, not author-name matching. Unmerged dependency-bot branches are not Antigravity work in this scope.
 

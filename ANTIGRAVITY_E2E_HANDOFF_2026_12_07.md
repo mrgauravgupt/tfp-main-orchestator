@@ -1,8 +1,41 @@
 # Antigravity handoff — preserved-data Web human E2E, 7 December 2026
 
-> Copy the instructions in this file into Antigravity, or ask it to read this entire file before acting. This is an execution handoff, not a passing release certificate. Record concise decisions, supporting evidence and RCA; distinguish facts from hypotheses. No instruction can guarantee zero future errors: the acceptance criteria below define the proof required.
+## Completed Codex follow-up — 8 December 2026 (IST)
 
-## 0. Current review supersedes the original prepared-only instructions
+All 16 Antigravity source commits through `ec9cb12cd` are reviewed. Nine targeted
+QA corrections are committed, and **all 12 affected journey/browser slots pass:
+4/4 Chromium, 4/4 Firefox and 4/4 mobile Chromium**, with zero case retries,
+skips or remaining selected failures. See [the review](ANTIGRAVITY_E2E_COMMIT_REVIEW_2026_12_07.md)
+and [canonical final matrix/RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md#final-scoped-closure--8-december-2026-ist).
+
+**No owned run or dependency job remains active or queued. Do not restart the
+historical commands or prompts below.** C37/F38/F39/M39/C40 retain source-specific
+passing closures, 674 exact read-only persistence/byte checkpoints and 1,062 distinct
+screenshots. Latest saved inputs are **C40/F39/M39**; the closure JSON below owns
+their exact profile, journal, storage, database and report paths. Never copy older
+inputs backward over them. All 16 owned test ports are closed; review3158 remains
+available. The completed full suite was not replayed.
+
+Read-only result commands (the progress utility shows the final C40 selection;
+the closure JSON owns the aggregate 12/12):
+
+```bash
+python3 /private/tmp/tfp-human-repair-20261207/progress.py
+python3 -m json.tool /private/tmp/tfp-human-repair-20261207/codex-review-scoped-closure.json
+```
+
+Use the live pointer and actual source-bound leaves. Original C37/F38 failures and
+outer states are preserved, with separate derived terminal observations. C38/C39
+provider-admission failures remain intact. No reset, seed,
+deployment, policy/provider switch or recurring monitor. Keep all data, private
+originals and real saved profiles. Historical ordinary 139/139 and these incremental
+passes are selected closure, not whole-app certification. Earlier native results
+are 4/8 (4 passed, 4 OS-blocked); admin, delivered-email, moderation-recovery,
+classifier 03/07 and host/capacity gates remain open.
+
+> The remaining sections preserve the original handoff and timestamped snapshots. Their old active-run statements and execution prompts are historical, not permission to replay completed work. Any later continuation needs a newly authorized failed/impacted selection. This is not a production release certificate.
+
+## 0. Historical review checkpoint — superseded by final closure above
 
 **Review checkpoint: 7 December2026,18:49 IST.** Antigravity already took this handoff, fixed two additional issues and reran them. All post-handoff main commits through product `d826bfbfa` are reviewed in [the complete commit review, correction prompt and outstanding-flow appendix](ANTIGRAVITY_E2E_COMMIT_REVIEW_2026_12_07.md).
 

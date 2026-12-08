@@ -1,5 +1,22 @@
 # Workspace-Wide Agent Notes
 
+## Independent Antigravity closure verification — 7 December 2026
+
+Final closure 8 December 2026: all 12 affected existing human E2E slots pass, 4/4 each
+in Chromium/Firefox/mobile Chromium. Read the current checklist and canonical RCA
+final matrix before inheriting any older active/pending instructions below.
+C37/F38/F39/M39/C40 source-specific reports retain 674 exact read-only checkpoints,
+1,062 screenshots and all original failures. 214 final architecture/launcher methods
+and focused contracts/types/lint/strict-human checks pass. Current live pointer is
+`/private/tmp/tfp-e2e-repair-current.json`; final proof is
+`/private/tmp/tfp-human-repair-20261207/codex-review-scoped-closure.json`.
+No owned run, queued dependency or recurring monitor remains. Do not replay passed
+suites. Latest saved inputs are C40/F39/M39; the closure JSON owns exact paths.
+Preserve all DB/storage/profiles/evidence and review3158 (HTTP 200). No reset, seed,
+deployment, purchase, provider or moderation-v2 policy change. Native OS 4/8,
+admin/email/moderation-recovery, classifier 03/07 and host/capacity gates remain
+separate; these selected passes are not a full final-source/host certificate.
+
 ## Live Antigravity review supersedes prepared-only notes — 7 December 2026
 
 The operator confirms Antigravity already took the handoff, committed fixes and reran. Read the current [handoff](ANTIGRAVITY_E2E_HANDOFF_2026_12_07.md), [full commit review/outstanding-flow appendix](ANTIGRAVITY_E2E_COMMIT_REVIEW_2026_12_07.md) and live `/private/tmp/tfp-e2e-repair-current.json` before acting. All post-handoff main commits through product `d826bfbfa` are reviewed: `a32af7784` and `d826bfbfa` accepted, their workspace/report cases passing in C/F. Continuation33 is active on frozen `d826bfbfa`; do not launch31/32/33 again, stop it, edit its candidate or copy older inputs over latest33 profiles/journal/storage. At18:49IST snapshot147selected has75passed/5failed/67not-completed; source-bound live leaves own changing totals. Four Firefox and one mobile failures need the precise shared resume/evidence/phase/media RCA described in the review.13admin/moderation-recovery slots and seven blocked delivered-email/security definitions remain distinct. This independent review edits documentation only; Antigravity retains code/run ownership. Preserve all data/evidence and review3158; no reset, seed, bypass, policy change, deployment or new recurring monitor. Existing some-photo-reuse permission remains. The older prepared/no-active-controller sections below are historical.
