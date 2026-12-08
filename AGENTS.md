@@ -1,5 +1,19 @@
 # Workspace-Wide Agent Notes
 
+## Current map-cache continuation — 8 December 2026
+
+Read the top of the readiness checklist. User stopped the old full run and now
+requires preserving DBs/storage/evidence/sessions: NO reset, seed or deployment.
+Product99212977e includes the map-cache fix and shared browser/edge cache policies.
+Controlled browser C/F/mobile cache/negative cases,91 guard,5 header and15 workerd
+methods pass; this is not human business certification. Controller99820 runs326
+failed/pending/representative affected slots from
+`/private/tmp/tfp-map-cache-20261208-b9knnmwd`. Keep original167/167 Chromium,2/1
+headed and Firefox20/7/1 interrupted outcomes; do not restart dispatcher11368.
+Use the canonical status pointer for actual progress and preserve existing private
+profiles and storage. Genuine location/admin/email/host gates remain separate.
+
+
 ## Compact full local restart — 8 December 2026
 
 Read the top of `web-readiness-checklist.md` and the current collage/artifact RCA.

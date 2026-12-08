@@ -1,5 +1,29 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Cached-map repair and preserved-data continuation — 8 December 2026
+
+- [x] Stop the owned coordinator and active Firefox child on request. Original Chromium ordinary167/167, headed2passed/1failed (real location), Firefox20passed/7failed/1interrupted remain historical. Do not restart the old dispatcher.
+- [x] Confirm all seven Firefox terminal failures came from shared map diagnostics misclassifying304; transient persistence polls were not terminal DB failures.
+- [x] Commit shared cached-image verification (`ed43354d0`) and browser/edge cache-policy fixes (`99212977e`). Valid304 requires an actual exact-URL image with positive dimensions and successful decode; no blanket error waiver, cache disabling, DOM/auth injection or moderation-policy change.
+- [x] Pass actual cache/revalidation and unusable304/404 controls in Chromium, Firefox and mobile Chromium;91 guard methods,5 Web header methods and15 local workerd methods pass. Harness/Worker types, affected lint and strict-human guard pass. Early controlled-fixture/build-order failures remain separate logs.
+- [x] Prepare clean frozen `99212977eb788110b1318e456a0d11a71da79b6c` sources, rebuild their shared dependencies and retain the original DB/storage/profile bindings. No reset, seed, deployment or new DB/storage backup.
+- [x] Start finite controller99820:326 selected executions —5 representative affected Chromium ordinary checks,1 previously failed real-location headed check,147 Firefox failed/interrupted/pending ordinary +3 unrun headed, and170 unrun mobile checks. The20 completed Firefox ordinary passes and unaffected Chromium passes are not replayed. Native OS proof remains subject to actual permission/provider results.
+- [ ] Collect actual human outcomes, fix newly confirmed failures and select only failed/impacted follow-ups. Never turn source/controlled-fixture passes into whole-app certification or retry unchanged failures to manufacture a pass.
+
+Current private source/status/report root:
+`/private/tmp/tfp-map-cache-20261208-b9knnmwd`.
+The canonical `qa:e2e:status`/`qa:e2e:watch` commands now follow this continuation.
+Saved real sessions are checked in the initial gate and retained for business
+workers. Intentional security/expiry challenges remain genuine UI flows. Existing
+admin/email/moderation-recovery/OS/host boundaries remain explicit.
+
+Read [the shared cache policy and actual verification](tfpphotographers/docs/operations/CLOUDFLARE_UPLOAD_AND_CACHE.md#browser-cache-and-conditional-image-verification--8-december-2026).
+Static fingerprinted assets retain one-year immutable framework caching;
+managed renditions retain300s browser/86400s edge limits for revocation. HTML
+and private/session responses remain no-store. Conditional edge responses never
+replace cached image bytes with an empty304. Development revalidation is intentional.
+
+
 ## Current compact restart — 8 December 2026
 
 - [x] Stop the prior queue after Chromium ordinary **166 passed /1 failed**. Keep its real outcome and failed diagnostics; Firefox/mobile remained unrun.
