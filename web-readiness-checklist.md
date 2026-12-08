@@ -1,5 +1,22 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Operator stop, SSOT merge and preserved-runtime repair — 8 December 2026
+
+- [x] Honor the new stop request: hold dispatcher99820 and Firefox waiter76553, gracefully stop actual Playwright child48361, then terminate only the held controller/waiter and owned wake helpers. Their processes and mobile ports are absent. Existing review3158 is retained.
+- [x] Preserve actual mobile ordinary **166passed /1failed /0remaining**. Mobile headed has0passes /1interrupted /2unrun at operator stop. Firefox147ordinary remain pending. No original result is restamped; separate stop receipts and the canonical pointer live under `/private/tmp/tfp-ssot-merge-main-20261208`.
+- [x] Fast-forward all authorized worktree branches into their local main branches: productSSOT/QA changes through`ad75e0e5f`, AI`55b26ee`, image`4158280`. No conflict, deployment, reset, seed or provider/policy switch.
+- [x] Trace the failed portfolio readback to profile-aware sampling: exact uploaded source bytes match the registered fixture; its actual delivered rendition compares7.45 before /1.67 after early sRGB normalization, with the original6 threshold unchanged. Existing positive/negative/exclusion checks pass. No new human E2E case is added.
+- [x] Commit`652ea0bf3`: a pending portfolio-control action first proves the exact existing visible image, unique identity, retained original checksum, approval/live linkage and independent guest readback before journal adoption. It never blindly reuploads a committed control. Harness types/lint/strict-human guard pass; actual human rerun remains pending.
+- [x] Combined main build,153Web unit files /1,056tests and47architecture methods/boundaries pass. These are scoped checks, not a human-suite certificate.
+- [ ] Replace only positively owned runtime services with frozen merged source using the same existing DB/storage/ports/profiles. Run the failed portfolio case, pending Firefox ordinary and affected existing journeys; retain all original evidence, normal UI authentication and moderation-v2 policy2.
+- [ ] Complete remaining non-deferred source/manual UI/recovery checks without adding new E2E use cases. Listing-image, genuine OS/device, delivered-email, broad privileged/recovery and production/host gates retain their explicit scopes.
+
+**Current stop receipt:** `/private/tmp/tfp-ssot-merge-main-20261208/stopped-run-status.json`.
+**Frozen-source preparation:** `/private/tmp/tfp-ssot-merge-main-20261208/source`.
+Preparation and passing unit/build checks are not runtime closure. Do not restart
+the old queue or alter any existing DB/storage snapshot, actor profile or original
+failure. No automatic backup, deployment or recurring monitor is requested.
+
 ## Mobile and Firefox queue check — 08 December 2026, 22:17 IST
 
 - [x] Verify the actual controller and queued waiter process identities. Mobile ordinary is still active: **75 passed / 0 failed / 92 remaining**, zero retries; its3headed checks are queued. This is not a completion result.

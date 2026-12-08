@@ -1,5 +1,27 @@
 # Workspace-Wide Agent Notes
 
+## Operator stop and merged-main continuation — 8 December 2026
+
+The operator explicitly requested stopping the current run and merging the SSOT
+worktree into main. Controller99820, its mobile headed child48361 and queued
+Firefox waiter76553 are stopped after exact process verification; do not restart
+those drivers. Mobile ordinary is terminal166passed/1failed. Headed mobile stopped
+with0passes/1interrupted/2unrun; Firefox147ordinary remain pending. Original raw
+reports/statuses/profiles/data remain immutable. Canonical status now points to
+`/private/tmp/tfp-ssot-merge-main-20261208/stopped-run-status.json`.
+
+Product main includes the full SSOT branch and existing-main fixes, plus
+`652ea0bf3` exact recovery of the already committed portfolio upload. AI main is
+`55b26ee`, image main `4158280`. Image comparison normalizes colour before sampling
+without changing its threshold; no expected media identity or policy is relaxed.
+Corrected runtime execution is still being prepared, not a pass. Reuse the same
+three existing TEST DBs/storage/real actor profiles and ports; no reset, seed,
+separate runtime, forced moderation outcome or new E2E use case is authorized.
+Frozen source is staged under the new private root; this is a source snapshot,
+not a new database/runtime. Preserve review3158 until its exact owned services
+are safely replaced. Listing-image changes and existing external gates remain
+deferred. No push, deployment, backup or recurring monitor.
+
 ## Current preserved Firefox recovery — 8 December 2026
 
 See the checklist top: affected Chromium5/5 and Firefox headed3/3 pass; actual
