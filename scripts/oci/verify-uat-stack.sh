@@ -22,10 +22,13 @@ units=(
   tfp-main-uat-web.service
   tfp-ai-interface.service
   tfp-ai-interface-worker.service
-  tfp-moderation-service.service
   tfp-collage-service.service
   cloudflared.service
 )
+# OpenRouter is remote; only the in-house adapter depends on the local classifier.
+if [[ "$EXPECTED_IMAGE_PROVIDER" == "moderation_v2" ]]; then
+  units+=(tfp-moderation-service.service)
+fi
 
 for unit in "${units[@]}"; do
   if ! systemctl is-active --quiet "$unit"; then
@@ -35,14 +38,18 @@ for unit in "${units[@]}"; do
   fi
 done
 
-for endpoint in \
+endpoints=(
   http://127.0.0.1:4000/health \
   http://127.0.0.1:4000/ready \
   http://127.0.0.1:8080/health \
   http://127.0.0.1:7011/health/live \
-  http://127.0.0.1:7001/health/live \
   http://127.0.0.1:7004/health/live \
-  http://127.0.0.1:7003/health/live; do
+  http://127.0.0.1:7003/health/live
+)
+if [[ "$EXPECTED_IMAGE_PROVIDER" == "moderation_v2" ]]; then
+  endpoints+=(http://127.0.0.1:7001/health/live)
+fi
+for endpoint in "${endpoints[@]}"; do
   curl --fail --silent --show-error --max-time 15 "$endpoint" >/dev/null
 done
 
@@ -125,8 +132,13 @@ PY_IMAGE_MODERATION
 
 listeners="$(ss -ltnH)"
 # Check every binding, including simultaneous loopback and specific-address listeners.
-awk '
-BEGIN { split("4000 5432 7001 7003 7004 7011 8080", required); for (i in required) ports[required[i]]=1 }
+awk -v image_provider="$EXPECTED_IMAGE_PROVIDER" '
+BEGIN {
+  split("4000 5432 7003 7004 7011 8080", required)
+  for (i in required) { ports[required[i]]=1; needed[required[i]]=1 }
+  ports[7001]=1
+  if (image_provider == "moderation_v2") needed[7001]=1
+}
 {
   address=$4; port=address; sub(/^.*:/, "", port)
   host=address; sub(/:[^:]*$/, "", host)
@@ -138,7 +150,7 @@ BEGIN { split("4000 5432 7001 7003 7004 7011 8080", required); for (i in require
   }
 }
 END {
-  for (port in ports) if (!(port in found)) {
+  for (port in needed) if (!(port in found)) {
     print "Required loopback listener is missing: 127.0.0.1:" port > "/dev/stderr"; failed=1
   }
   exit failed
@@ -150,7 +162,7 @@ if [[ -e /srv/tfp-folder-moderation ]]; then
 fi
 
 printf 'active_units=%s\n' "${#units[@]}"
-printf 'reachable_loopback_endpoints=7\n'
+printf 'reachable_loopback_endpoints=%s\n' "${#endpoints[@]}"
 printf 'database=ready\n'
 printf 'private_listeners=loopback-only\n'
 EOF
