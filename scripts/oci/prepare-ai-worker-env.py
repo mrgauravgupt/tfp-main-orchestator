@@ -137,14 +137,32 @@ def check_worker_database(app_values: dict[str, str], current: dict[str, str]) -
         raise ValueError("The AI worker must retain its dedicated database role")
 
 
+def check_image_provider(values: dict[str, str]) -> str:
+    spec = importlib.util.spec_from_file_location(
+        "provider_ids", ROOT / "tfp-ai-interface/src/tfp_ai_interface/provider_ids.py"
+    )
+    providers = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(providers)
+    provider = providers.parse_image_provider(values.get("TFP_AI_IMAGE_PROVIDER", ""))
+    if provider not in {"openrouter", "moderation_v2"}:
+        raise ValueError("UAT requires an explicitly selected OpenRouter or moderation_v2 provider")
+    if values.get("TFP_AI_IMAGE_MAX_SIDE") != str(providers.IMAGE_DEFAULT_MAX_SIDE[provider]):
+        raise ValueError("UAT image preprocessing must match the selected provider contract")
+    return provider
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Read-only canonical application/worker DB comparison")
     parser.add_argument("--env-file", type=Path)
+    parser.add_argument("--check-image-provider", action="store_true", help="Validate and print only the selected UAT image provider")
     args = parser.parse_args()
-    app_values = load_app_values(ROOT)
     target = args.env_file or ROOT / "tfp-ai-interface/.env.uat.local"
     current = read_env(target) if target.exists() else {}
+    if args.check_image_provider:
+        print(check_image_provider(current))
+        return
+    app_values = load_app_values(ROOT)
     if args.check:
         check_worker_database(app_values, current)
         print("AI worker database matches the canonical UAT application environment")

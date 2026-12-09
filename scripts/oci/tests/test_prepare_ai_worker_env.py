@@ -13,6 +13,17 @@ spec.loader.exec_module(worker_env)
 
 
 class DatabaseBindings(unittest.TestCase):
+    def test_selected_image_provider_matches_its_registered_preprocessing(self):
+        for provider, size in [("openrouter", "600"), ("moderation_v2", "1024")]:
+            values = {"TFP_AI_IMAGE_PROVIDER": provider, "TFP_AI_IMAGE_MAX_SIDE": size}
+            self.assertEqual(worker_env.check_image_provider(values), provider)
+            with self.assertRaises(ValueError):
+                worker_env.check_image_provider({**values, "TFP_AI_IMAGE_MAX_SIDE": "123"})
+        for provider in ["", "noop", "inhouse", "unknown"]:
+            with self.assertRaises(ValueError):
+                worker_env.check_image_provider({"TFP_AI_IMAGE_PROVIDER": provider, "TFP_AI_IMAGE_MAX_SIDE": "600"})
+
+
     def test_worker_inherits_application_endpoint_database_and_tls_but_keeps_role(self):
         app = {"DATABASE_URL": "postgresql://app:app-secret@db.internal:6432/uat_data?sslmode=require&schema=public"}
         actual = worker_env.worker_database_bindings(app, {"TFP_AI_DATABASE_URL": "postgres://tfp_ai_worker:pass%2540@old/other"})

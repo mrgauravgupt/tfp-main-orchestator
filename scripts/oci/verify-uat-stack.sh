@@ -7,9 +7,12 @@ DEPLOY_PORT="${OCI_UAT_PORT:-22}"
 PUBLIC_URL="${OCI_UAT_PUBLIC_URL:-https://uat.tfpphotographers.com}"
 SSH_OPTS=(-p "$DEPLOY_PORT" -o BatchMode=yes -o ConnectTimeout=15 -o StrictHostKeyChecking=accept-new)
 
+ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+EXPECTED_IMAGE_PROVIDER="$(python3 "$ROOT_DIR/scripts/oci/prepare-ai-worker-env.py" --check-image-provider)"
+
 echo "Verifying OCI UAT service graph on $DEPLOY_USER@$DEPLOY_HOST"
 
-ssh "${SSH_OPTS[@]}" "$DEPLOY_USER@$DEPLOY_HOST" 'bash -s' <<'EOF'
+ssh "${SSH_OPTS[@]}" "$DEPLOY_USER@$DEPLOY_HOST" EXPECTED_IMAGE_PROVIDER="$EXPECTED_IMAGE_PROVIDER" 'bash -s' <<'EOF'
 set -euo pipefail
 
 units=(
@@ -90,9 +93,10 @@ print("app_ai_collage_database_identity=matched (read-only connections)")
 PY
 
 # Verify the running gateway, not just a prepared environment file. The image
-# provider must serve the same policy-v2 pipeline selected by local human E2E.
-sudo /srv/tfp-ai-interface/current/.venv/bin/python - <<'PY_IMAGE_MODERATION'
+# provider and preprocessing must match the explicitly selected UAT configuration.
+sudo env EXPECTED_IMAGE_PROVIDER="$EXPECTED_IMAGE_PROVIDER" /srv/tfp-ai-interface/current/.venv/bin/python - <<'PY_IMAGE_MODERATION'
 import json
+import os
 import subprocess
 from pathlib import Path
 from urllib.request import Request, urlopen
@@ -109,13 +113,14 @@ try:
     })
     with urlopen(request, timeout=20) as response:
         readiness = json.load(response)
-    if readiness.get("provider") != "moderation_v2" or readiness.get("status") != "ready":
+    expected = os.environ["EXPECTED_IMAGE_PROVIDER"]
+    if readiness.get("provider") != expected or readiness.get("status") != "ready":
         raise ValueError()
-    if bindings.get(b"TFP_AI_IMAGE_MAX_SIDE") != str(IMAGE_DEFAULT_MAX_SIDE["moderation_v2"]).encode():
+    if bindings.get(b"TFP_AI_IMAGE_MAX_SIDE") != str(IMAGE_DEFAULT_MAX_SIDE[expected]).encode():
         raise ValueError()
 except Exception:
-    raise SystemExit("UAT image moderation parity failed: require ready moderation_v2 with 1024-pixel preprocessing") from None
-print("image_moderation_pipeline=moderation_v2 (authenticated running gateway)")
+    raise SystemExit("UAT image moderation parity failed: running provider/preprocessing must match the selected UAT contract") from None
+print(f"image_moderation_pipeline={expected} (authenticated running gateway)")
 PY_IMAGE_MODERATION
 
 listeners="$(ss -ltnH)"
