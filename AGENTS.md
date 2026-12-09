@@ -1,5 +1,27 @@
 # Workspace-Wide Agent Notes
 
+## UAT full Chromium preparation — 9 December 2026
+
+The operator authorizes latest-main OCI UAT deployment, one UAT-only reset to an
+admin-only baseline, OpenRouter image moderation, B2 storage and full Chromium
+ordinary execution. Console OTP and necessary UAT quota increases are explicitly
+authorized. Keep real app-issued OTP verification, expiry, rate limits and MFA;
+production console capture and seed-login remain forbidden. Email delivery was
+verified separately by the operator.
+
+E2E is our primary regression coverage because there is no dedicated tester.
+Preserve failures and exact assertions. Setup or focused passes cannot certify a
+full suite. Repeat-run requirements live in the existing UAT runbook and owning
+code comments; no new human E2E cases or recurring monitor are added.
+
+Current owner: `/private/tmp/tfp-uat-chromium-20261209-kescotcs/status.json`.
+Recovery dump verified; B2 objects preserved. Console OTP and policy-driven quota
+changes pass full build, API/E2E types, changed-file lint, 128 configuration tests,
+7 focused OTP/email methods and 210 harness methods. Deployment/reset/execution
+are still pending. Old UAT profile directories are empty: establish sessions
+through normal initial UI authentication and reuse them afterward. Preserve local
+DB/storage/profiles/evidence and review3158; production remains untouched.
+
 ## Dedicated roster-member compatibility verified — 9 December 2026
 
 Maina71eed1f1 adds shared MEMBER_CHECK_ACTORS for create-hub access and event form
