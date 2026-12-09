@@ -1,19 +1,23 @@
 # Workspace-Wide Agent Notes
 
-## Chromium failed/impacted closure complete — 9 December 2026
+## Dedicated roster-member compatibility verified — 9 December 2026
 
-Original full Chromium on f313f7a47f33 remains163passed/4failed,zero retries/skips.
-All4failed slots plus1direct messaging impact now pass5/5 on frozen f12e1df41ca6,
-zero retries/skips. Actual results/context/progress and original failures remain
-under `/private/tmp/tfp-corrected-chromium-restart-20261209-c0ivfd58/attempt05`.
-Controller15032 and child are absent; review3158 is restored and HTTP200.
-Main fixes only E2E document-wheel targeting and ordinary create-hub fixture
-isolation. No application/permission/quota/hold/image-check change. Reviewed exact
-failed-source C/F helper regression passes,retaining modal/broken/held checks;
-types/lint and unchanged guard91 pass. See canonical RCA. These scoped closures
-are not a new full final-source single-run certificate. Preserve all DB/storage/
-profiles/evidence; no full replay,reset,seed,bypass,new human cases,monitor or deploy.
-Earlier active descriptions below are historical. No owned test remains active.
+Maina71eed1f1 adds shared MEMBER_CHECK_ACTORS for create-hub access and event form
+validation. Existing planner/preflight creates and authenticates their ordinary
+members via UI; both read-only checks reuse saved profiles and preserve quotas,
+role denial and exact validation assertions. Other intentionally fresh-identity
+journeys remain guarded and require their existing fresh-identity execution mode.
+Target rosters must be refreshed with the existing planner before initial auth.
+No new cases,actor cycling,reset,seed,bypass or application-source change.
+
+Frozen a71eed1f1cf9 passes exactly2impacted Chromium cases with explicit bootstrap
+and fixed-roster guard assertions enabled,zero retries/skips,and0authPOSTs during
+business execution. Existing6actor-admission and210architecture methods,types/lint
+and strict-human source guard pass. Original163/4 and five-slot repair receipts
+remain immutable; this is not a new full-suite certificate. Actual status/results:
+`/private/tmp/tfp-corrected-chromium-restart-20261209-c0ivfd58/attempt06/status.json`.
+Controller27754 and child are absent; review3158 restoredHTTP200. Same DB/storage/
+profiles retained. No active test,full replay,monitor,provider change or deploy.
 
 ## Corrected preserved-state verification — 9 December 2026
 
