@@ -1,5 +1,15 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Six mobile failures; main fixes prepared — 9 December 2026
+
+Main`e37e232f6`,`f67fbdbe2`,`ad5dda422` fix preserved-state setup/resume assumptions:
+three ordinary-member event quotas,held portfolio deletion,completed contest
+rejection phase and an old DM in a supposed empty feed. Read top canonical RCA.
+Types/lint,unchanged guard91 and architecture119 pass; browser closure is pending.
+Keep controller84761 and both frozen full selections untouched. After the full
+queue and child cleanup,rerun failed/direct impacts only on corrected source and
+the same data/profiles. No reset,guard/policy change,bypass,new cases or monitor.
+
 ## Full mobile and Chromium ordinary suites active — 9 December 2026
 
 Controller84761 on frozen`07605a421e26` selects334 executions: mobile167,then
