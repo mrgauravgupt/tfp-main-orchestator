@@ -1,5 +1,43 @@
 # Workspace-Wide Agent Notes
 
+## Affected Chromium closure; full Firefox active — 9 December 2026
+
+All five original Chromium failed slots have actual passing affected reruns:
+4/4on`6a0db50ee` (workshop corpus,event gallery,opportunity pagination,controlled
+error pages),then1/1complete creator publishing/discovery on`c3c416a6c`.
+Zero retries/skips in those passing slots. Original full Chromium162/5 and all
+intermediate failures remain unchanged; no spliced full single-run certificate.
+Exact source-bound closure matrix:
+`/private/tmp/tfp-firefox-ordinary-20261209-zf9lmr70/chromium-affected-closure.json`.
+
+FullFirefox ordinary167cases is active on frozen`c3c416a6ce5a86f86dcef65d65434a4850156239`,
+controller83491 / Playwright child83799.
+Actual status:`/private/tmp/tfp-firefox-ordinary-20261209-zf9lmr70/status-attempt02.json`.
+Original startup status remains blocked with zero cases/services: private primary
+review descriptor lacked its database field; corrected before browser execution.
+The earlier pending dispatcher was held before launching Firefox against Chromium
+storage; active Chromium was left unchanged. Firefox now has its own retained DB,
+profiles,journal and storage,as recorded in`storage-binding.json`. Primary review
+3158/4162 stays on its own Chromium DB/storage. No reset,seed,file copy/deletion,
+provider/policy switch,unaffected Chromium replay or new E2E case occurred.
+
+RCA and fixes: list Back/Forward proofs precede permalink history for all3types;
+single-item gallery controls are asserted disabled plus exact unchanged keyboard
+image proof; native close waits for actual URL cleanup; array-valued expected500
+fixture uses explicit tuple. Geo provider503 at4000ms was retained; exact recovery
+and full workshop rerun pass without changing deadline. Shared photographer's
+2/2active quota was legitimate after failed attempts: publishing now creates its
+own ordinary photographer through existing visible signup/onboarding,under the
+same quotas/permissions. Evidence pairs stay within each actor namespace.
+Types/lint,91guards,14existing browser methods and source builds pass. No bypass.
+
+The same-chat automation stays ACTIVE every45minutes,now monitoring this Firefox
+run and repairing only failed/affected cases on preserved data. Let healthy work
+run;do not restart old controllers or overlap profiles/proxy ports. Do not follow
+older reset/full-Chromium instructions below. Delete the job after Firefox terminal
+execution and any required affected closure. Mobile/UAT/B2/OpenRouter activation,
+external delivered-email/OS/host proof and listing-image changes remain separate.
+
 ## Five-failure preserved-data repair and conditional Firefox — 9 December 2026
 
 **Actual preserved-data dispatch:** controller71462,frozen`6a0db50ee1ff225a85affcc83a7a9b4ff83698ea`,
