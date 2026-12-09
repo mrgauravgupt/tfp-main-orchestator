@@ -1,5 +1,40 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Five-failure preserved-data repair and conditional Firefox — 9 December 2026
+
+**Actual preserved-data dispatch:** controller71462,frozen`6a0db50ee1ff225a85affcc83a7a9b4ff83698ea`,
+5failed Chromium ordinary cases active;167Firefox ordinary queued only after
+Chromium closure. Source build,read-only DB capacity,existing saved profile/journal
+admission and exact5/167-case discovery pass. Only the six positively owned prior
+review service groups stopped. No reset or seed occurred. Canonical status:
+`/private/tmp/tfp-five-affected-20261209-kl66mex3/status.json`.
+Startup/authentication is not a pass. Original162/5 remains unchanged.
+
+Latest operator scope supersedes the reset/full-Chromium loop: fix the five
+confirmed failures,rerun ONLY failed/directly impacted Chromium cases on preserved
+DB/storage/profiles,then run full Firefox ordinary after affected Chromium passes.
+No reset,business seed,unaffected Chromium replay,new case,UAT/provider activation
+or listing-image change. Same-chat automation remains ACTIVE every45minutes and
+has been updated to these instructions. Do not follow older reset-loop text below.
+
+Full original Chromium`ea309cde6` is terminal162passed/5failed/0retry/skip/unrun.
+Product`6a0db50ee` fixes four stale test behaviors: listing Back/Forward before
+permalink helper navigation,single-image disabled button/keyboard assertions,
+settled close/URL cleanup,and explicit Playwright array-valued fixture tuple.
+The fifth is real provider503 at4000ms for San Francisco; exact read-only probe
+now returns200/six suggestions in3866ms. Keep the deadline and original failure;
+no fake fallback/ignored503 or arbitrary timeout patch. Read top canonical RCA.
+Types/lint,91guards and14existing browser methods pass. Human rerun is pending.
+
+Prepared frozen source/controller (not yet a runtime pass):
+`/private/tmp/tfp-five-affected-20261209-kl66mex3`.
+Its queue is5Chromium ordinary failed cases,then167Firefox ordinary conditional on
+Chromium success. Latest saved Chromium profiles/journal belong to the prior403
+repair root; Firefox uses its own compact-run profiles/journal and existing DB.
+Never mix those browser DB/session identities. Preserve all original failures,
+old sources and retained storage. Only stop positively identified owned review
+services when the replacement is ready; no concurrent proxy/actor stack.
+
 ## Three-error RCA and active corrected restart — 9 December 2026
 
 **Replacement actually started:** controller99684 / Playwright child99788,
