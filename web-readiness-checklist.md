@@ -1,5 +1,14 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Prepared Firefox fixes; active runtime unchanged — 9 December 2026
+
+Product`f9f4648e7` fixes foreground-modal evidence readiness;`4a129ec97` serves the
+same pinned Leaflet1.9.4 assets first-party after actual unpkg marker-shadow503.
+Read the top canonical RCA for validation. Guard91,controlled browser checks,
+types/lint,33methods and Web build pass; human affected reruns remain pending.
+Let fullFirefox`c3c416a6c` finish untouched,then rerun only failed/impacted existing
+slots with preservedFirefox DB/storage/profiles. No reset,seed or new E2E cases.
+
 ## Current Firefox image-readiness RCA — 9 December 2026
 
 The standalone-report case passed actual report persistence/admin review,then
