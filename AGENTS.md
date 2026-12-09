@@ -1,5 +1,22 @@
 # Workspace-Wide Agent Notes
 
+## Scoped fixes verified; two final reruns active — 9 December 2026
+
+Prior scoped candidate b6cb finishes mobile10passed/1failed and Chromium3passed/
+1failed,zero retries/skips. All original ten measured failures now have passing
+affected runs except the two new QA integration omissions: revision owner lacked
+before evidence; core contest security helper requested a new OTP. Main840c15e7f
+adds the explicit before capture; c5391d2c4 restores the preauthenticated core
+security profile. Types/lint/unchanged guard91 pass; runtime closure is pending.
+Controller89357 on frozen c5391d2c4914 reruns only those two failed slots, then
+starts full167Chromium ONLY if both pass. It verifies all13 prior scoped passes
+and exact failure identities before admission. Status:
+`/private/tmp/tfp-corrected-chromium-restart-20261209-c0ivfd58/attempt03/status.json`.
+Use canonical status/watch. Same distinct DB/storage/profiles, serialized5086;
+all original reports and sources retained. No reset,seed,bypass,new cases,quota/
+hold/assertion changes,monitor or deployment. Earlier active notes below are
+historical. Scoped passes are not a full final-source single-run certificate.
+
 ## Corrected preserved-state verification — 9 December 2026
 
 User stopped old Chromium and requests all fixes before a full Chromium restart.
