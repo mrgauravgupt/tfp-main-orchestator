@@ -1,5 +1,24 @@
 # Workspace-Wide Agent Notes
 
+## UAT session/checkpoint preservation — 9 December 2026
+
+Operator explicitly requests saving UAT sessions and reusable setup state. All
+58 real UI-authenticated browser profiles already persist in the current private
+run. Keep the same UAT DB, journal and profiles for ordinary continuation; do not
+reset or repeat onboarding unnecessarily. Session expiry/revocation and MFA still
+require normal UI authentication when applicable.
+
+A finite task waits for controller70678 to close and verifies no actor browser is
+active, then uses the existing UAT DB backup helper and archives closed profiles,
+journal, auth receipt, private bindings and terminal status. Durable destination:
+`/Users/hexa/Library/Application Support/TFP/uat-e2e/20261209-kescotcs/checkpoint.json`.
+Read its actual state before claiming a saved backup. This is a post-run checkpoint,
+not a retrospective pre-test baseline or an all-pass/restore certificate. No reset,
+restore, B2 object deletion/copy or recurring monitor is authorized by this save.
+For future deliberate fresh runs, take an aligned checkpoint after normal actor
+setup (and prerequisite creation when reuse is intended). Restoring a DB alone
+cannot establish matching browser/journal/media state. Keep credentials private.
+
 ## UAT full Chromium preparation — 9 December 2026
 
 The operator authorizes latest-main OCI UAT deployment, one UAT-only reset to an
