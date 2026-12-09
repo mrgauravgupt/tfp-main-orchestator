@@ -1,5 +1,16 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Firefox affected closure complete — 9 December 2026
+
+All7 originalFirefox failures and2direct gallery impacts have passing source-bound
+reruns:8passes on`6eb8b5016c15`,then final report-only1/1 on`f8a380e1bf00`.
+Original160/7 and intermediate8/1 remain immutable; no full final-source certificate.
+See top canonical RCA and private`firefox-affected-closure.json` under the current
+Firefox run root. Controllers/children exited,owned ports clear; review3158HTTP200
+remains on older separate Chromium source/data. Preserve all DB/storage/profiles/
+evidence. Completed45-minute automation deleted; no active run or new monitor.
+No reset,seed,replay,new cases,bypass,deployment or mobile/UAT run is pending here.
+
 ## Seven Firefox failures; affected-only repair active — 9 December 2026
 
 FullFirefox`c3c416a6c` is terminal160passed/7failed,zero retries/skips. All7 map
