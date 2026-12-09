@@ -15,12 +15,25 @@ full suite. Repeat-run requirements live in the existing UAT runbook and owning
 code comments; no new human E2E cases or recurring monitor are added.
 
 Current owner: `/private/tmp/tfp-uat-chromium-20261209-kescotcs/status.json`.
-Recovery dump verified; B2 objects preserved. Console OTP and policy-driven quota
-changes pass full build, API/E2E types, changed-file lint, 128 configuration tests,
-7 focused OTP/email methods and 210 harness methods. Deployment/reset/execution
-are still pending. Old UAT profile directories are empty: establish sessions
-through normal initial UI authentication and reuse them afterward. Preserve local
-DB/storage/profiles/evidence and review3158; production remains untouched.
+OCI app release `20261209T151705Z-79412146`, AI `f15a653` and collage `4158280`
+are deployed. Authenticated OpenRouter readiness, B2 runtime binding, matching
+service DB identities, private listeners and public routing pass. One guarded
+UAT reset completed: one operator admin and zero business/media/outbox rows.
+Original recovery dump and B2 objects are preserved. No member/business seed ran.
+
+Effective UAT rate limiting is enabled using the existing Redis adapter and a
+new loopback-only host Redis dependency. Cache remains memory-backed. Finite
+UAT limits are monthly 8 / active 4, auth 120/min and uploads 240/min. Stale host
+quota overrides were removed so the prepared UAT overlay owns these settings.
+Console OTP remains private and seed-login false. Verify effective process
+bindings, including host overrides, before each run.
+
+Actual canonical UAT admission is 150 of the 167 local ordinary blocks; the 17
+local-only blocks and 11 privileged/device gates remain explicit. Do not change
+admission to manufacture coverage. Normal UI initial authentication and the
+selected suite are not complete yet. Preserve local DB/storage/profiles/evidence
+and review3158. Production remains untouched; no new recurring monitor.
+
 
 ## Dedicated roster-member compatibility verified — 9 December 2026
 
