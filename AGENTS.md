@@ -1,5 +1,13 @@
 # Workspace-Wide Agent Notes
 
+## Communication and token efficiency
+
+- Keep updates and final answers short, relevant and easy to scan.
+- Report outcomes, RCA, blockers and next actions; omit repeated plans, verbose logs and unnecessary detail.
+- Limit tool output to the evidence needed; batch useful reads and avoid repeating completed checks.
+- Do not create extra reports, debug files or documentation unless requested or required for the authorized task. Reuse existing files and SSOT owners.
+- Preserve necessary validation, failure evidence and safety checks; token savings must not weaken correctness or hide failures.
+
 ## Current Firefox image-readiness RCA — 9 December 2026
 
 The standalone-report case passed actual report persistence/admin review,then
