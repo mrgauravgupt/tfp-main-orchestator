@@ -1,5 +1,21 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Current Firefox image-readiness RCA — 9 December 2026
+
+The standalone-report case passed actual report persistence/admin review,then
+failed after-action evidence waiting for all layout-visible images. Private
+retained-screen/native-browser reproduction identifies the offscreen lazy footer
+logo`.footer-logo-image` (`/images/brand/tfp-logo-modern-icon.webp`). The open
+report modal locks document scrolling; Firefox leaves it pending while the helper
+counts its layout rect as visible. Offline Firefox reproduces15029ms timeout;
+unlocking/scrolling the offline copy loads512px image; Chromium predicate passes
+in25ms. BaseCSS304s were restored from frozen source for this controlled replay;
+all resources stayed offline. Read top canonical RCA and private
+`/private/tmp/tfp-firefox-ordinary-20261209-zf9lmr70/image-readiness-rca/offline-probe.json`.
+No active test,app source,threshold,DB/profile or runtime change. Fix belongs in
+foreground-aware shared evidence readiness after full-run collection; retain exact
+image/error checks and original failure. Do not treat offline proof as an E2E pass.
+
 ## Affected Chromium closure; full Firefox active — 9 December 2026
 
 All five original Chromium failed slots have actual passing affected reruns:
