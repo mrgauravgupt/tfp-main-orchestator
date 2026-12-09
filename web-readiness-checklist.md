@@ -1,5 +1,14 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Seven Firefox failures; affected-only repair active — 9 December 2026
+
+FullFirefox`c3c416a6c` is terminal160passed/7failed,zero retries/skips. All7 map
+to the three prepared fixes below. Controller59381 runs7failed+2direct gallery
+impacts on frozen`6eb8b5016c15`; current status is under the prior run root at
+`repairs/attempt01/status-attempt02.json`. Read top canonical RCA and status command.
+Reuse the sameFirefox DB/storage/profiles; preserve original160/7 and source.
+No reset,seed,full replay,new cases,bypass or overlapping runtime. Review3158 stays.
+
 ## Shared cached-tile repair prepared — 9 December 2026
 
 Product`6c0d449ea` pins exact cached map-image identity through decode/readback,
