@@ -1,21 +1,20 @@
 # Workspace-Wide Agent Notes
 
-## Scoped fixes verified; two final reruns active — 9 December 2026
+## All affected slots closed; full Chromium restart active — 9 December 2026
 
-Prior scoped candidate b6cb finishes mobile10passed/1failed and Chromium3passed/
-1failed,zero retries/skips. All original ten measured failures now have passing
-affected runs except the two new QA integration omissions: revision owner lacked
-before evidence; core contest security helper requested a new OTP. Main840c15e7f
-adds the explicit before capture; c5391d2c4 restores the preauthenticated core
-security profile. Types/lint/unchanged guard91 pass; runtime closure is pending.
-Controller89357 on frozen c5391d2c4914 reruns only those two failed slots, then
-starts full167Chromium ONLY if both pass. It verifies all13 prior scoped passes
-and exact failure identities before admission. Status:
-`/private/tmp/tfp-corrected-chromium-restart-20261209-c0ivfd58/attempt03/status.json`.
-Use canonical status/watch. Same distinct DB/storage/profiles, serialized5086;
-all original reports and sources retained. No reset,seed,bypass,new cases,quota/
-hold/assertion changes,monitor or deployment. Earlier active notes below are
-historical. Scoped passes are not a full final-source single-run certificate.
+All15 unique affected slots have passing source-bound reruns,zero retries/skips:
+attempt02 mobile10passes and Chromium3passes on b6cb1016e4ea; attempt03 contest
+CRUD1pass on c5391d2c4914; attempt04 final mobile revision1pass on f313f7a47f33.
+All original failures and frozen sources remain immutable. This scoped union is
+not a full final-source single-run certificate. Final revision explicitly pairs
+reporter, independent owner and public-reader evidence without relaxing guards.
+Controller98109 verified those retained receipts, passed its final one-slot gate,
+and started the user-requested full167Chromium on frozen f313f7a47f33. Actual status:
+`/private/tmp/tfp-corrected-chromium-restart-20261209-c0ivfd58/attempt04/status.json`.
+Use canonical qa:e2e:status/watch. Preserve the same Chromium DB/storage/profiles
+and origin5086 serialization; keep the candidate frozen and collect all results.
+The full run remains unfinished. No reset,seed,bypass,new cases,quota/hold/assertion
+changes,monitor or deployment. Earlier active notes below are historical.
 
 ## Corrected preserved-state verification — 9 December 2026
 
