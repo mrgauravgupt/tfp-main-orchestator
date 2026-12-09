@@ -1,5 +1,14 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Shared cached-tile repair prepared — 9 December 2026
+
+Product`6c0d449ea` pins exact cached map-image identity through decode/readback,
+replacing indexed scans that raced profile navigation. Four existing controlled
+browser methods,guard91,architecture119,types/lint pass; bare304,changed-source
+and permanent failures still fail. See top canonical RCA. FullFirefox`c3c416a6c`
+is untouched; await terminal collection before failed/impacted-only reruns on its
+preserved DB/storage/profiles. No reset,seed,new E2E cases or bypass.
+
 ## Prepared Firefox fixes; active runtime unchanged — 9 December 2026
 
 Product`f9f4648e7` fixes foreground-modal evidence readiness;`4a129ec97` serves the
