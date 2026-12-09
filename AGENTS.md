@@ -1,5 +1,25 @@
 # Workspace-Wide Agent Notes
 
+## Corrected preserved-state verification — 9 December 2026
+
+User stopped old Chromium and requests all fixes before a full Chromium restart.
+Old mobile is terminal 158 passed / 9 failed; Chromium 37 passed / 1 failed /
+1 interrupted / 128 not completed. These receipts remain immutable. Main fixes
+isolate mutable profile recovery owners, ordinary quota-sensitive creators and
+empty-state journeys, and reconcile exact completed moderation phases. Existing
+quotas, evidence holds, permissions and byte/link assertions remain unchanged.
+Frozen `b6cb1016e4ea` selects 11 mobile failed/impacted, then 4 Chromium
+failed/impacted; full 167 Chromium starts only after both selected stages pass.
+Controller 78768 status: `/private/tmp/tfp-corrected-chromium-restart-20261209-c0ivfd58/attempt02/status.json`.
+The first corrected launcher attempt executed zero tests because its transport
+control basename violated the existing safety contract; attempt02 corrects only
+that private binding. Original failure is preserved, not counted as a test pass.
+Use canonical qa:e2e:status/watch. Preserve each browser's DB/storage/profiles,
+serialize shared origin5086, keep candidates frozen, and inspect actual results.
+No reset, seed, bypass, new E2E cases, new monitor or deployment. Earlier active
+controller notes below are historical; startup/static checks are not closure.
+
+
 ## Communication and token efficiency
 
 - Keep updates and final answers short, relevant and easy to scan.
