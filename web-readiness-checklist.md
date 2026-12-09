@@ -1,20 +1,18 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
-## All affected slots closed; full Chromium restart active — 9 December 2026
+## Chromium163/4 repaired; five-slot verification active — 9 December 2026
 
-All15 unique affected slots have passing source-bound reruns,zero retries/skips:
-attempt02 mobile10passes and Chromium3passes on b6cb1016e4ea; attempt03 contest
-CRUD1pass on c5391d2c4914; attempt04 final mobile revision1pass on f313f7a47f33.
-All original failures and frozen sources remain immutable. This scoped union is
-not a full final-source single-run certificate. Final revision explicitly pairs
-reporter, independent owner and public-reader evidence without relaxing guards.
-Controller98109 verified those retained receipts, passed its final one-slot gate,
-and started the user-requested full167Chromium on frozen f313f7a47f33. Actual status:
-`/private/tmp/tfp-corrected-chromium-restart-20261209-c0ivfd58/attempt04/status.json`.
-Use canonical qa:e2e:status/watch. Preserve the same Chromium DB/storage/profiles
-and origin5086 serialization; keep the candidate frozen and collect all results.
-The full run remains unfinished. No reset,seed,bypass,new cases,quota/hold/assertion
-changes,monitor or deployment. Earlier active notes below are historical.
+Full Chromium ordinary on f313f7a47f33 finished163passed/4failed,zero retries/skips.
+Original reports/source remain immutable under attempt04. Mainf12e1df41 corrects
+native evidence-wheel targeting outside nested chat scrollers and gives the
+create-hub enabled-link case an independent ordinary UI member under unchanged
+quotas. Read the top canonical RCA; controlled C/F helper,types/lint and guard91
+pass. Controller15032 runs only4failed+1direct messaging impact on frozen
+f12e1df41ca6,same Chromium DB/storage/profiles. Actual status:
+`/private/tmp/tfp-corrected-chromium-restart-20261209-c0ivfd58/attempt05/status.json`.
+Use canonical status/watch. No full replay,reset,seed,bypass,new human cases,
+policy change,monitor or deployment. Scoped runtime closure is still pending;
+older active-controller descriptions below are historical.
 
 ## Corrected preserved-state verification — 9 December 2026
 
