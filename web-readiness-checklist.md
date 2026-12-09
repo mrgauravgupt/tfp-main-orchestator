@@ -1,5 +1,23 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Full mobile and Chromium ordinary suites active — 9 December 2026
+
+Controller84761 on frozen`07605a421e26` selects334 executions: mobile167,then
+Chromium167. Both are newly requested full ordinary runs; prior affected closures
+are not substituted for these results. Sequential execution preserves existing
+absolute localhost5086 links without crossing DBs or rewriting actor journals.
+Mobile uses`tfp_full_test_20261208_x6xi99fd_mobile`,its original storage and
+`private/mobile-chromium` profiles/journal under the compact run root. Chromium
+uses`tfp_web_human_test_20261203_8lfxes97`,its original storage,and latest403-repair
+Chromium profiles/journal. Exact bindings and actual changing status are under
+`/private/tmp/tfp-chromium-mobile-ordinary-20261209-v7ppm50y`.
+Source builds,read-only DB identity/counts and capacity pass. No reset,seed,bypass,
+new case or runtime-policy change. Authentication gate reuses real profiles or
+normal UI recovery/signup,then enforces saved-session business execution. Collect
+all cases despite failures; only failed/directly impacted repairs afterward.
+Startup is not success. No new recurring monitor; completed old automation remains
+deleted. The finite controller owns the preview transition/restoration for3158.
+
 ## Firefox affected closure complete — 9 December 2026
 
 All7 originalFirefox failures and2direct gallery impacts have passing source-bound

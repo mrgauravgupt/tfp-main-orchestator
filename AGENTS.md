@@ -8,6 +8,23 @@
 - Do not create extra reports, debug files or documentation unless requested or required for the authorized task. Reuse existing files and SSOT owners.
 - Preserve necessary validation, failure evidence and safety checks; token savings must not weaken correctness or hide failures.
 
+## Full mobile and Chromium ordinary suites active — 9 December 2026
+
+Latest user authorizes BOTH full ordinary suites,with own preserved DB/storage/
+profiles and no reset,bypass or new cases. Controller84761 uses frozen`07605a421e26`:
+mobile167 first,then Chromium167 automatically. Preserved journals contain absolute
+localhost5086 routes,so serialize; do not overlap that shared origin or rewrite
+journals to force parallelism. Current canonical status:
+`/private/tmp/tfp-chromium-mobile-ordinary-20261209-v7ppm50y/status.json`.
+Read its bindings/selection/private operator driver before acting. Read-only DB
+identity/counts and capacity pass; startup is not a case pass. Keep frozen sources
+unchanged during execution. Collect failures,fix confirmed shared causes minimally,
+then rerun only failed/direct impacts; no new cases,reset,seed,policy/provider
+change or deployment. Existing45-minute monitor stays deleted; no new one requested.
+The finite controller verifies/stops only owned older preview processes before
+Chromium and restores review3158 on its current-source preserved Chromium runtime
+afterward. Preserve all earlier Firefox/Chromium closure and failure evidence.
+
 ## Firefox affected closure complete — 9 December 2026
 
 All7 originalFirefox failures and2direct gallery impacts have passing source-bound
