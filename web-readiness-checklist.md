@@ -1,18 +1,19 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
-## Chromium163/4 repaired; five-slot verification active — 9 December 2026
+## Chromium failed/impacted closure complete — 9 December 2026
 
-Full Chromium ordinary on f313f7a47f33 finished163passed/4failed,zero retries/skips.
-Original reports/source remain immutable under attempt04. Mainf12e1df41 corrects
-native evidence-wheel targeting outside nested chat scrollers and gives the
-create-hub enabled-link case an independent ordinary UI member under unchanged
-quotas. Read the top canonical RCA; controlled C/F helper,types/lint and guard91
-pass. Controller15032 runs only4failed+1direct messaging impact on frozen
-f12e1df41ca6,same Chromium DB/storage/profiles. Actual status:
-`/private/tmp/tfp-corrected-chromium-restart-20261209-c0ivfd58/attempt05/status.json`.
-Use canonical status/watch. No full replay,reset,seed,bypass,new human cases,
-policy change,monitor or deployment. Scoped runtime closure is still pending;
-older active-controller descriptions below are historical.
+Original full Chromium on f313f7a47f33 remains163passed/4failed,zero retries/skips.
+All4failed slots plus1direct messaging impact now pass5/5 on frozen f12e1df41ca6,
+zero retries/skips. Actual results/context/progress and original failures remain
+under `/private/tmp/tfp-corrected-chromium-restart-20261209-c0ivfd58/attempt05`.
+Controller15032 and child are absent; review3158 is restored and HTTP200.
+Main fixes only E2E document-wheel targeting and ordinary create-hub fixture
+isolation. No application/permission/quota/hold/image-check change. Reviewed exact
+failed-source C/F helper regression passes,retaining modal/broken/held checks;
+types/lint and unchanged guard91 pass. See canonical RCA. These scoped closures
+are not a new full final-source single-run certificate. Preserve all DB/storage/
+profiles/evidence; no full replay,reset,seed,bypass,new human cases,monitor or deploy.
+Earlier active descriptions below are historical. No owned test remains active.
 
 ## Corrected preserved-state verification — 9 December 2026
 
