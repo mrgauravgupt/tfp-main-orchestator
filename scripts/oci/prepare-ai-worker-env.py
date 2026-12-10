@@ -112,6 +112,14 @@ def load_app_values(root: Path) -> dict[str, str]:
     return json.loads(result.stdout)
 
 
+def check_worker_storage(app_values: dict[str, str], current: dict[str, str]) -> None:
+    """A provider cutover must reach the AI reader as well as the application."""
+    for name, expected in resolve_private_storage(app_values).items():
+        if current.get(name, "").strip() != expected:
+            # Report names only; endpoint credentials and access keys stay private.
+            raise ValueError(f"AI worker private storage binding differs: {name}")
+
+
 def worker_database_bindings(app_values: dict[str, str], current: dict[str, str]) -> dict[str, str]:
     app_url = app_values.get("DATABASE_URL", "")
     _contract.database_target(app_url)
@@ -165,7 +173,8 @@ def main() -> None:
     app_values = load_app_values(ROOT)
     if args.check:
         check_worker_database(app_values, current)
-        print("AI worker database matches the canonical UAT application environment")
+        check_worker_storage(app_values, current)
+        print("AI worker database and private storage match the canonical UAT application environment")
         return
 
     update_env(target, {

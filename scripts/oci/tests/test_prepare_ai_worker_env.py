@@ -123,6 +123,17 @@ class PrivateStorageBindings(unittest.TestCase):
         actual = worker_env.resolve_private_storage({**self.legacy(), "STORAGE_PRIVATE_ACCESS_KEY_ID": "   "})
         self.assertEqual(actual["TFP_AI_STORAGE_ACCESS_KEY_ID"], "private-key")
 
+    def test_cutover_check_rejects_each_stale_worker_binding_without_secrets(self):
+        values = {**self.legacy(), "STORAGE_PRIVATE_ENDPOINT": "https://account.r2.cloudflarestorage.com",
+                  "STORAGE_PRIVATE_REGION": "auto"}
+        expected = worker_env.resolve_private_storage(values)
+        worker_env.check_worker_storage(values, expected)
+        for name in expected:
+            with self.subTest(binding=name), self.assertRaisesRegex(ValueError, name) as caught:
+                worker_env.check_worker_storage(values, {**expected, name: "stale-private-secret"})
+            self.assertNotIn("stale-private-secret", str(caught.exception))
+            self.assertNotIn("synthetic-private-secret", str(caught.exception))
+
 
 if __name__ == "__main__":
     unittest.main()
