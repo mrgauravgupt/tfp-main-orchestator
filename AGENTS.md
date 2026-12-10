@@ -1,5 +1,21 @@
 # Workspace-Wide Agent Notes
 
+## UAT quota RCA and requested restart — 10 December 2026
+
+Read the current UAT runbook and canonical failure RCA. Original Chromium is
+terminal73passed/77failed; repair03 passes3 existing harness checks and repair04
+passes1 profile-media journey. Application37141baf7 is deployed; diagnostics are
+not a provider repair. Backblaze console exposes an unpaid1GB/day download cap,
+with1GB reported usage; increasing it requires operator billing setup and a
+finite approved budget. Do not start a knowingly quota-blocked full run.
+
+Operator now requests Chromium ordinary from test1. Preserve current UAT DB,
+profiles,journal and originals. The durable22:36UTC post-run checkpoint has a
+verified dump,58 profiles and journal; both hashes rechecked. It is not a clean
+pre-test baseline or a B2 snapshot. Current state already holds prerequisites;
+no restoration/reset has been performed. Do not infer all77 failures are fixed.
+Remaining translation,moderation-fixture and media-delivery roots need closure.
+
 ## UAT session/checkpoint preservation — 9 December 2026
 
 Operator explicitly requests saving UAT sessions and reusable setup state. All
