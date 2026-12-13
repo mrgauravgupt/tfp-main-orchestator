@@ -16,8 +16,12 @@ retained local media, configurable 8/4 quotas and a fresh admin-only TEST reset.
 Stop at the first failure for diagnosis; never count remaining tests as passes.
 UAT/production and the unrelated translation edits remain untouched.
 
-Current controller 72803 is rebuilding the isolated checkout. Actual status:
-`/private/tmp/tfp-chromium-rca-restart-20261213-u5b7hli1/status.json`.
+The isolated full build passes. Attempt01 preflight found the local v2 service
+absent on 7001 and stopped before reset/tests. HTTP-only service 74650 restores
+authenticated readiness with the unchanged YAML hash; no historical DB worker.
+Controller 74765/attempt02 has verified the fresh 03:34:26 UTC baseline: 1 admin,
+zero business/media/moderation. Fresh UI authentication is active. Actual status:
+`/private/tmp/tfp-chromium-rca-restart-20261213-u5b7hli1/attempt02/status.json`.
 Use `qa:e2e:status` / `qa:e2e:watch` for changing outcomes. Startup is not a pass.
 
 ## Configurable quotas and fresh Chromium execution — 13 December 2026
