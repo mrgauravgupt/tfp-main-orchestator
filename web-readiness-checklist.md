@@ -25,6 +25,21 @@ allowances. Fresh UI authentication precedes the same 167 ordinary blocks.
 Current status: `/private/tmp/tfp-chromium-rca-restart-20261213-u5b7hli1/attempt03/status.json`.
 Use canonical status/watch for changing outcomes; startup is not a business pass.
 
+Read-only pipeline verification at 05:25 UTC confirms the in-house M2M100 path:
+78 completed translation requests and 78 applied results, with 156 completed
+Hindi/Arabic cache fields and no pending, retrying or failed translation events
+at that observation. All sampled approved opportunities (23), events (6) and
+contests (22) have persisted Hindi titles/descriptions. The public Hindi heading
+also renders correctly. This verifies the configured pipeline, not linguistic
+quality for every supported UI language. Private proof is
+`/private/tmp/tfp-chromium-rca-restart-20261213-u5b7hli1/attempt03/translation-pipeline-proof.json`.
+
+At 05:30 UTC Chromium remains running: 22/167 passed, zero failures/retries/skips.
+The operator takes over monitoring with `qa:e2e:watch`; leave the healthy run
+active. It stops at the first failure. No recurring monitor or automatic reset.
+The user's separate catalog corrections pass validation, types and 145 i18n
+tests; they remain preserved outside this frozen source.
+
 ## Source-drift RCA and isolated Chromium restart — 13 December 2026
 
 The preceding run stopped at 0 passed / 40 failed / 127 not completed. All six
