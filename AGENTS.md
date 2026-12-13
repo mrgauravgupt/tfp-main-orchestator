@@ -1,5 +1,31 @@
 # Workspace-Wide Agent Notes
 
+## Safe UAT parallel continuation — 13 December 2026
+
+The operator now requests all 150 ordinary Chromium cases from test 1, including
+the failed prerequisite, preserving existing UAT data and sessions. Original
+`ad79561a8` stopped 0 passed / 1 failed / 149 unrun: the private origin proxy
+returned 502/ECONNRESET on a reused HTTP connection. Progress/trace/error context
+are retained; a boundary signal interrupted JSON finalization. No second reset.
+Harness `169c89585` fixes the private hop without request retries or ignored 5xx.
+Corrected parallel harness `626e7f8e3` adds two bounded canonical child lanes with
+complete disjoint 150-slot discovery. Each child retains one worker. Guest documents can overlap the shared
+prefix; opportunity/event catalogues use distinct real administrator jars and
+journals, with conflict-checked merges before dependent execution. Shared-state
+order elsewhere is preserved. Existing authentication, quotas and assertions stay.
+
+Controller 22285 observes the existing prerequisite on frozen `169c89585`, then
+automatically admits the other 149 on clean frozen `626e7f8e3` after the first
+runner fully closes and passes. The old coordinator alone is held; its active
+browser runner was never interrupted. Dedicated JSON discovery files avoid the
+normal environment-wrapper stdout banner; actual UAT collection verifies all 150.
+Status: `/private/tmp/tfp-architecture-uat-20261213-f5d2/uat/parallel-continuation/status.json`.
+The status forwards to the parallel child coordinator when admitted. App stays
+`ad79561a8`; harness source is separate. Preserve original reports, current UAT
+DB/media/profiles and local/production state. No third worker, reset, seed,
+deployment, provider/quota change or recurring monitor. Static checks are not
+an all-pass human-suite certificate; inspect actual leaf results.
+
 ## Current fresh UAT request — 13 December 2026
 
 Read the top of `web-readiness-checklist.md`. Architecture fixes `ad79561a8`

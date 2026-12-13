@@ -1,5 +1,42 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Safe two-lane UAT continuation — 13 December 2026
+
+- [x] Preserve the original 0-pass/1-failure/149-unrun attempt and all created data.
+  Trace identifies a private-hop 502/ECONNRESET; API/Web stayed healthy with zero
+  restarts. The failed boundary signal interrupted JSON reporter completion;
+  original progress, trace and error context remain available.
+- [x] Reproduce stale socket reuse with actual TCP/HTTPS and fix only the private
+  hop. Genuine upstream errors and reset failures still fail; POST runs once.
+- [x] Add a two-child UAT scheduler using existing canonical one-worker runners,
+  separate journals and existing UI-authenticated administrator profiles. Its
+  discovery gate retains all 150 ordinary slots without duplication or omission;
+  source mismatches, conflicts and a third worker are rejected.
+- [x] Full lint, workspace/E2E types, **293 harness checks**, updated target
+  contracts and an actual Chromium two-profile isolation control pass.
+- [x] Start source-pinned harness `169c89585` on the same UAT data, profiles and
+  deployed app `ad79561a8`, from test 1. Controller **22285** observes the active
+  prerequisite, then queues all other 149 on frozen harness `626e7f8e3` after
+  successful normal runner closure. Its old coordinator is held without touching
+  the active browser or its existing journal.
+- [x] Actual read-only UAT discovery verifies all 150 and every planned child.
+  JSON reporter files keep structured collection separate from the resolver's
+  stdout banner; the regression CLI includes that real banner boundary.
+- [ ] Actual passing prerequisite and subsequent two-lane 150-case closure remain
+  runtime gates. No passing case or speedup is inferred from startup/unit controls.
+
+The scheduler overlaps four independent guest documents with the shared prefix,
+then opportunity/event catalogue creation after creator setup. Other shared-state
+work keeps its original order. It permits at most two concurrent children; each
+child's Playwright log still says one worker. No database/media reset, repeated actor
+bootstrap, quota/provider change or application deployment occurs in this repair.
+
+Current monitor: `bash scripts/pnpm-node20.sh qa:e2e:watch` from the product folder.
+Stable explicit status:
+`/private/tmp/tfp-architecture-uat-20261213-f5d2/uat/parallel-continuation/status.json`.
+It forwards to the two-lane coordinator after prerequisite admission. Original
+failure receipts and distinct application/harness revisions remain authoritative.
+
 ## Fresh hybrid UAT run active — 13 December 2026
 
 The operator explicitly authorizes clearing UAT R2/B2 test data, an admin-only DB
