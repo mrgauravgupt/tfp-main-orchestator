@@ -1,5 +1,31 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## UAT OTP receipt failure and preserved repair — 13 December 2026
+
+- Original parallel attempt: **6 passed / 1 failed / 143 unrun**, zero retries.
+  `WEB-E2E-SEC-007` passed the real expired-auth rejection but could not obtain the
+  fresh sign-in receipt. The API spool contains both emitted codes; the laptop's
+  alive idle SSH tail stopped forwarding after the first sign-in. Exact network
+  idle-drop cause is unproven; stale transport and missing local bytes are proven.
+- Frozen harness **`ae60dd049`** uses bounded authenticated snapshots of genuine
+  UAT receipts, with exact append-only bytes, no output of codes and fail-closed
+  rewrite/conflict/transport guards. Actual remote/local byte parity, full
+  lint/types and **295 harness checks** pass. No product auth policy changes.
+- The six passing source-bound leaves remain retained. Multiple original context/
+  report admission verifies all **150 slots = 6 prior passes + 144 failed/pending**
+  without repeat or omission. The original failure is immutable.
+- Controller **86082** is rerunning the complete failed case on the same UAT data,
+  sessions, deployed app `ad79561a8` and frozen harness `ae60dd049`. It waits through
+  the original ten-minute security window and resumes the remaining 143 only after
+  the actual pass. A setup-only missing mirror host binding executed zero cases;
+  its receipt is retained before the corrected run, without another reset.
+- Pending: actual failed-case closure and all unfinished ordinary journeys.
+
+Monitor: `bash scripts/pnpm-node20.sh qa:e2e:watch` from the product folder.
+Stable status: `/private/tmp/tfp-architecture-uat-20261213-f5d2/uat/receipt-recovery-01/status.json`.
+UAT DB/media/profiles and original reports remain preserved. No reset, new seed,
+weakened check, lowered wait, provider/quota change or application deployment.
+
 ## Safe two-lane UAT continuation — 13 December 2026
 
 - [x] Preserve the original 0-pass/1-failure/149-unrun attempt and all created data.
