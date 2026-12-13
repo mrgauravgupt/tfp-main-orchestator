@@ -647,3 +647,22 @@ at a failure for diagnosis rather than cascading through an invalid run. Current
 status: `/private/tmp/tfp-chromium-rca-restart-20261213-u5b7hli1/status.json`.
 Read the [canonical RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md#local-chromium-source-drift-and-requested-restart--13-december-2026)
 and canonical status/watch output for actual progress; no full pass is inferred.
+
+### Genuine regional-translation failure found after isolation
+
+The corrected isolated run passed 36 blocks, then failed creator publishing because
+Hindi content never appeared within the unchanged 180-second deadline. No Hindi
+job existed: canonicalization stored India-authored English content as en_US / US,
+using the master catalog's country as author geography. Main `1c68578cc` retains
+en-US as master while preserving the actual region and honoring the stored source
+locale in translation plans. Same-language country aliases no longer create
+redundant translation jobs. The fix is shared by opportunities/events/contests;
+no new queue, schema, provider, quota bypass or weaker E2E assertion.
+
+Four regressions were reproduced before the fix. The exact failed real-UI journey
+then passed 1/1 in 55.7 seconds, zero retries/skips, on preserved local data. Stored
+metadata en_US / IN and the completed primary hi_IN request confirm actual routing;
+Computer Use verified the rendered Hindi page. API 1,692 + isolated outbox 5, Web
+1,075, native 821, shared 330, i18n 145, harness 212 and guard 91 pass. A fresh full
+167-block restart on committed main is required; 36 passing blocks plus a focused
+pass are not combined into an all-pass certificate. See the [canonical RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md#master-locale-geography-and-missing-translation-jobs--13-december-2026).

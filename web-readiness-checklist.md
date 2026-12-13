@@ -1,5 +1,23 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Authoring-region RCA and full restart preparation — 13 December 2026
+
+The isolated `2a17a657e` run stopped at 36 passed / 1 failed / 130 not run. It
+resolved the source-drift cascade and exposed a separate product defect: English
+content authored in India inherited US geography from the en-US master, so its
+regional translation job was never created. Main `1c68578cc` preserves actual
+authoring country independently of master locale and omits redundant same-language
+translation targets. No schema, provider, quota, assertion or timeout change.
+
+Focused real-UI publishing rerun passes 1/1 in 55.7 seconds, including real Hindi
+translation. Stored metadata is en_US / IN, with a completed primary hi_IN job;
+Computer Use verified the rendered Hindi heading/image. API 1,692 + isolated
+outbox 5, Web 1,075, native 821, shared 330, i18n 145, harness 212 and guard 91 pass.
+The [canonical RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md#master-locale-geography-and-missing-translation-jobs--13-december-2026)
+owns details and original evidence. The focused candidate is diagnostic, not a
+spliced full-suite pass. The requested fresh 167-block main run is being prepared;
+canonical status/watch owns its actual source, baseline and changing outcomes.
+
 ## Source-drift RCA and isolated Chromium restart — 13 December 2026
 
 The preceding run stopped at 0 passed / 40 failed / 127 not completed. All six
