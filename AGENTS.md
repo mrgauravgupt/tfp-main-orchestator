@@ -9,18 +9,21 @@ returned 502/ECONNRESET on a reused HTTP connection. Progress/trace/error contex
 are retained; a boundary signal interrupted JSON finalization. No second reset.
 Harness `169c89585` fixes the private hop without request retries or ignored 5xx.
 Corrected parallel harness `626e7f8e3` adds two bounded canonical child lanes with
-complete disjoint 150-slot discovery. Each child retains one worker. Guest documents can overlap the shared
-prefix; opportunity/event catalogues use distinct real administrator jars and
+complete disjoint 150-slot discovery. Each child retains one worker. Guest documents
+can overlap the shared prefix; opportunity/event catalogues use distinct real administrator jars and
 journals, with conflict-checked merges before dependent execution. Shared-state
 order elsewhere is preserved. Existing authentication, quotas and assertions stay.
 
-Controller 22285 observes the existing prerequisite on frozen `169c89585`, then
-automatically admits the other 149 on clean frozen `626e7f8e3` after the first
-runner fully closes and passes. The old coordinator alone is held; its active
-browser runner was never interrupted. Dedicated JSON discovery files avoid the
+The prerequisite on frozen `169c89585` passed 1/1 with existing records and zero
+retries/skips. Coordinator 57478 now runs the other 149 on clean frozen `626e7f8e3`.
+At 10:51 UTC the exact aggregate is 6 passed / 0 failed / 144 remaining; all four
+guest journeys passed concurrently with the shared prefix. Old coordinator and
+browser/tunnel children are closed. Dedicated JSON discovery files avoid the
 normal environment-wrapper stdout banner; actual UAT collection verifies all 150.
+One existing guest journey passed concurrently with the active prerequisite;
+that focused diagnostic is separate from the complete 150-case accounting.
 Status: `/private/tmp/tfp-architecture-uat-20261213-f5d2/uat/parallel-continuation/status.json`.
-The status forwards to the parallel child coordinator when admitted. App stays
+The status forwards to the active parallel child coordinator. App stays
 `ad79561a8`; harness source is separate. Preserve original reports, current UAT
 DB/media/profiles and local/production state. No third worker, reset, seed,
 deployment, provider/quota change or recurring monitor. Static checks are not

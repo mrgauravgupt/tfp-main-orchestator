@@ -15,15 +15,21 @@
 - [x] Full lint, workspace/E2E types, **293 harness checks**, updated target
   contracts and an actual Chromium two-profile isolation control pass.
 - [x] Start source-pinned harness `169c89585` on the same UAT data, profiles and
-  deployed app `ad79561a8`, from test 1. Controller **22285** observes the active
-  prerequisite, then queues all other 149 on frozen harness `626e7f8e3` after
-  successful normal runner closure. Its old coordinator is held without touching
-  the active browser or its existing journal.
+  deployed app `ad79561a8`, from test 1. The prerequisite passed **1/1**, zero
+  retries/skips. Its normal runner closed before controller **57478** started
+  the other 149 on frozen harness `626e7f8e3`; old owned processes are closed.
 - [x] Actual read-only UAT discovery verifies all 150 and every planned child.
   JSON reporter files keep structured collection separate from the resolver's
   stdout banner; the regression CLI includes that real banner boundary.
-- [ ] Actual passing prerequisite and subsequent two-lane 150-case closure remain
-  runtime gates. No passing case or speedup is inferred from startup/unit controls.
+- [x] One existing real UAT guest journey passes concurrently with the active
+  prerequisite, zero retries/skips. This focused concurrency diagnostic remains
+  separate from the full 150-case results; it does not certify the whole suite.
+- [x] Actual full-selection progress at **10:51 UTC**: **6 passed / 0 failed /
+  144 remaining**, zero retries/skips. The four guest cases all pass while the
+  shared prefix runs; the exact retained prerequisite counts once. Guest journal
+  bytes/structure remain unchanged. The real recent-auth expiry wait remains.
+- [ ] Full 150-case closure remains a runtime gate. Focused concurrency and static
+  checks do not certify the complete suite or establish a whole-run speedup.
 
 The scheduler overlaps four independent guest documents with the shared prefix,
 then opportunity/event catalogue creation after creator setup. Other shared-state
@@ -34,7 +40,7 @@ bootstrap, quota/provider change or application deployment occurs in this repair
 Current monitor: `bash scripts/pnpm-node20.sh qa:e2e:watch` from the product folder.
 Stable explicit status:
 `/private/tmp/tfp-architecture-uat-20261213-f5d2/uat/parallel-continuation/status.json`.
-It forwards to the two-lane coordinator after prerequisite admission. Original
+It forwards to the active two-lane coordinator. Original
 failure receipts and distinct application/harness revisions remain authoritative.
 
 ## Fresh hybrid UAT run active — 13 December 2026
