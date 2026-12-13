@@ -10,13 +10,16 @@ Harness `ae60dd049` replaces idle tails with bounded private SSH snapshots and
 admits multiple original source-bound reports, retaining the six exact passes.
 Full lint/types, 295 harness checks and actual remote/local receipt byte parity pass.
 
-Controller 86082 is rerunning the unchanged failed case, including its natural
-ten-minute expiry wait, then resumes the 143 unfinished cases after that pass.
+The unchanged failed case passes **1/1** on `ae60dd049`, zero retries/skips, after
+the natural ten-minute expiry wait and successful fresh OTP/deletion checks.
+Controller **97133** now runs the remaining 143 with seven exact prior passes
+retained; all 150 distinct slots are accounted for once. Original 6/1/143 stays
+immutable. Parent controller 86082 owns the bounded receipt mirror and lifecycle.
 Stable status: `/private/tmp/tfp-architecture-uat-20261213-f5d2/uat/receipt-recovery-01/status.json`.
 The canonical watch pointer follows it. Preserve all original UAT data/media/
 profiles/reports; no reset, seed, timeout/assertion change, deployment or recurring
 monitor. App stays `ad79561a8`; frozen harness stays `ae60dd049` during execution.
-Do not claim runtime closure before actual leaf results. Other main API/i18n
+The full suite is still incomplete; inspect actual leaf results. Other main API/i18n
 working changes belong to concurrent work and remain untouched.
 
 ## Safe UAT parallel continuation — 13 December 2026

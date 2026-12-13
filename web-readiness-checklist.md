@@ -14,12 +14,21 @@
 - The six passing source-bound leaves remain retained. Multiple original context/
   report admission verifies all **150 slots = 6 prior passes + 144 failed/pending**
   without repeat or omission. The original failure is immutable.
-- Controller **86082** is rerunning the complete failed case on the same UAT data,
-  sessions, deployed app `ad79561a8` and frozen harness `ae60dd049`. It waits through
-  the original ten-minute security window and resumes the remaining 143 only after
-  the actual pass. A setup-only missing mirror host binding executed zero cases;
-  its receipt is retained before the corrected run, without another reset.
-- Pending: actual failed-case closure and all unfinished ordinary journeys.
+- The unchanged failed case passes **1/1**, zero retries/skips, in **629.4 seconds**
+  on the same UAT data/sessions, app `ad79561a8` and frozen harness `ae60dd049`.
+  The ten-minute wait, expired-auth rejection, fresh OTP and actual QA-account
+  deletion all pass. A setup-only missing mirror host binding executed zero cases;
+  its receipt remains retained before the corrected run, without another reset.
+- Controller **97133** now runs the other **143**, retaining seven exact passes.
+  Discovery proves **150 distinct slots**, without duplicate or omitted cases.
+  Parent **86082** owns the healthy bounded receipt mirror. Original 6/1/143 stays
+  immutable; the repaired aggregate is separate from a single-source certificate.
+- Pending: all unfinished ordinary journeys and their actual terminal outcomes.
+
+At **11:35 UTC** the resumed aggregate is **12 passed / 0 failed / 138 remaining**,
+zero retries/skips. The original six passes and repaired expiry case are retained;
+five more existing journeys have passed. This is a continuing source-bound run,
+not a full-suite completion certificate.
 
 Monitor: `bash scripts/pnpm-node20.sh qa:e2e:watch` from the product folder.
 Stable status: `/private/tmp/tfp-architecture-uat-20261213-f5d2/uat/receipt-recovery-01/status.json`.
