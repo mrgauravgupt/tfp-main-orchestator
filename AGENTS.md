@@ -1,5 +1,15 @@
 # Workspace-Wide Agent Notes
 
+## Current fresh UAT request — 13 December 2026
+
+Read the top of `web-readiness-checklist.md`. Architecture fixes `ad79561a8`
+are deployed and the local 54-case continuation passes 54/54. The operator now
+authorizes one fresh UAT admin-only reset and all 150 admitted Chromium ordinary
+blocks after readiness. Recovery dump, B2 doctor and service graph pass; current
+B2 billing/download-cap confirmation is pending. No new reset or UAT test has run.
+Canonical status is `/private/tmp/tfp-architecture-uat-20261213-f5d2/uat/status.json`.
+Preserve local/production data, UAT media, old checkpoints and original failures.
+
 ## UAT quota RCA and requested restart — 10 December 2026
 
 Read the current UAT runbook and canonical failure RCA. Original Chromium is

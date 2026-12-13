@@ -1,5 +1,43 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Architecture fixes and requested fresh UAT run — 13 December 2026
+
+Main `ad79561a8` resolves all three architecture-lint violations through existing
+Web URL/route-policy helpers and composition-root injection of SES feedback
+persistence. Both oversized-file caps are tightened; no lint exemption or response
+contract change. Full lint/types, 1,085 Web tests, three SES persistence methods,
+271 harness methods and four affected real-browser journeys pass. Actual HTTP
+probes verify canonical redirects and unauthenticated-feedback rejection. Original
+shared-build race failures and the corrected notification fixture remain recorded
+in the [canonical RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md#architecture-closure-and-ordinary-continuation--13-december-2026).
+
+The preceding ordinary continuation is terminal **54/54 passed**, zero failures,
+retries or skips. Original 112/1, the passing repair and this continuation stay
+separate; every original slot has passing evidence, not one final-source full run.
+
+Latest operator instruction authorizes a fresh UAT admin-only reset, normal UI
+authentication and all UAT-admitted Chromium ordinary cases. Local and production
+data are excluded. The current UAT release/configuration is checked live; a new
+48,986,156-byte recovery dump passes archive inspection and SHA-256 verification.
+All six B2 storage doctor operations pass, and the stale en_IN master override is
+prepared as en_US. Application-only deployment preserves old releases and B2 data.
+
+Release `20261213T081916Z-ad79561a` is now deployed. All eight units and six
+loopback health endpoints pass; authenticated OpenRouter readiness and matching
+application/AI/collage DB identities pass. Actual API/worker bindings show en_US,
+B2, opted-in console OTP, seed-login disabled and enabled rate limiting. Existing
+8/month / 4 active limits and 3000 global / 240 auth / 600 upload ceilings remain.
+Real Playwright collection verifies 150 target ordinary blocks and 17 local-only
+exclusions. No new test has executed and no new reset has occurred.
+
+The reset/full run is still gated on current Backblaze billing/download-cap
+information: historical unpaid 1 GB/day capacity blocked the earlier full run and
+console access is unavailable in this chat. Operator information is requested.
+Private readiness status:
+`/private/tmp/tfp-architecture-uat-20261213-f5d2/uat/status.json`.
+The canonical `qa:e2e:status` / `qa:e2e:watch` pointer now shows this explicit
+BLOCKED state with 0 executed / 150 remaining. It starts no reset or test itself.
+
 ## Contest-directory repair and pending-only continuation — 13 December 2026
 
 The `1c68578cc` ordinary run is terminal **112 passed / 1 failed / 54 not run**,
