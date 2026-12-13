@@ -1,5 +1,31 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+
+## Four-commit review closure — 13 December 2026
+
+Product `c83fe8aa7` fixes public legal/onboarding policy navigation, shared visible
+E2E acceptance, the eight-slot certification/WebKit UAT transport and transient
+SNS certificate-stream classification. Focused C/F/WebKit is 12/12; Web 1,075,
+native 821, email 43, focused API 13 and audit 0 pass. See section 13 of the
+[launch review](LAUNCH_READINESS_REVIEW_2026_12_12.md#13-four-commit-verification-and-e2e-follow-up--13-december-2026).
+No full ordinary/UAT replay, reset or deployment occurred. Real SES delivery,
+legal approval and target readiness remain separate.
+
+## Launch implementation candidate — 12 December 2026
+
+Authorized nine-workstream implementation is on product branch `codex/launch-readiness-20261212`.
+Commits: `cd4d44568` and acceptance-wording follow-up `59bc15053`.
+See [the launch review and implementation record](LAUNCH_READINESS_REVIEW_2026_12_12.md#12-implemented-launch-candidate--12-december-2026).
+Dependency audit is clean. API 1,687 + independently isolated outbox 5, Web 1,069,
+native 816, i18n 145, shared 322 and email 41 checks pass. Focused C/F/WebKit browser
+integration is 9/9; original failed attempts are preserved. Three additive migrations
+are required before rollout. Provider identity guards and uncertain-send review apply.
+The seven delivered-email definitions are implemented in the live-provider target lane,
+but actual SES/inbox runs and legal approval remain pending. This is not a full final-source
+ordinary/target/device/host certificate. Existing saved ordinary/UAT data/profiles/evidence
+remain preserved. No reset, production deploy, provider purchase or recurring monitor occurred.
+
+
 ## Dedicated roster-member compatibility verified — 9 December 2026
 
 Maina71eed1f1 adds shared MEMBER_CHECK_ACTORS for create-hub access and event form
