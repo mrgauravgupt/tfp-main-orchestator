@@ -1,6 +1,6 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
-## Configurable quotas and fresh Chromium preparation — 13 December 2026
+## Configurable quotas and fresh Chromium execution — 13 December 2026
 
 Product main `adbeed8c9` preserves configurable allowances, adds shared quota and
 UTC renewal copy, bounds policy caches at month rollover and updates the existing
@@ -12,8 +12,16 @@ outbox 5 pass. See [launch review section 14](LAUNCH_READINESS_REVIEW_2026_12_12
 The operator authorizes discarding the two setup-only local attempts, recompiling
 latest main, one reset of `tfp_photographers_test` to admin only, fresh UI actor
 authentication and 167 ordinary Chromium blocks. No UAT/production reset, storage
-deletion, automatic backup, bypass or recurring monitor. The canonical status/watch
-pointer owns actual progress; preparation is not a completed reset or passing suite.
+deletion, automatic backup, bypass or recurring monitor.
+
+Latest-main full build and provider/database-capacity preflight pass. The single
+reset baseline at 03:03:18 UTC is verified: 1 admin and zero business/media/moderation
+records. Controller 50651 starts fresh UI authentication on frozen `adbeed8c9`.
+Actual API process values confirm 8/4 allowances, rate limiting enabled, global
+100,000, auth 240 and telemetry/upload 600. Exact selection is 167 blocks / 221
+business contracts / 39 specs. Canonical status:
+`/private/tmp/tfp-local-chromium-main-fresh-20261213-7j7eh36b/status.json`.
+The status/watch command owns changing totals; setup is not a passing business suite.
 
 
 ## Four-commit review closure — 13 December 2026

@@ -591,8 +591,9 @@ attempts' results. Neither stopped attempt executed a business test. UAT and
 production are outside this reset; no local DB/storage backup is requested.
 
 The **249 business use cases** are contracts mapped into human UI journeys across
-45 files. A block can verify multiple contracts, so 167 is an execution-block
-count, not a reduction to 167 business declarations. The 11 privileged/device
+45 files. Current exact collection maps the 167 ordinary blocks to **221 business
+contracts across 39 files**. A block can verify multiple contracts, so 167 is an
+execution-block count. The 11 privileged/device
 gates and seven real delivered-email cases are outside this ordinary selection.
 Definitions and collection do not establish runtime passes or external delivery.
 
@@ -618,3 +619,12 @@ Its test now sets a small isolated limiter value without changing application
 quotas. Corrected telemetry/cache checks pass 9/9; independently isolated outbox
 checks pass 5/5. All 212 strict-human architecture/launcher checks pass. Startup and admin provisioning are not
 business passes; use the canonical status/watch command for actual progress.
+
+Actual restart: product main `adbeed8c9` passed a full rebuild before the single
+reset. Provider and DB capacity admission pass. At 03:03:18 UTC the baseline was
+verified as 1 admin / 0 business / 0 media / 0 moderation. Controller 50651 owns
+fresh UI authentication and the 167-block selection; the API process confirms
+the configured 8/4 allowances and unchanged 100,000 global limit. No ordinary
+business pass is inferred from those prerequisites. Read current progress with
+`bash scripts/pnpm-node20.sh qa:e2e:watch`; the private source-bound status is
+`/private/tmp/tfp-local-chromium-main-fresh-20261213-7j7eh36b/status.json`.
