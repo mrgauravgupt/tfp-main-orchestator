@@ -1,5 +1,25 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Source-drift RCA and isolated Chromium restart — 13 December 2026
+
+The preceding run stopped at 0 passed / 40 failed / 127 not completed. All six
+runtime ports are clear. The common cause is mid-run source drift: 91 translation
+catalogs changed after context creation. An in-memory replay of their committed
+bytes, without changing the user's files, exactly reproduces the original SHA-256
+input fingerprint. The integrity guard is correct and remains enforced.
+
+Main `2a17a657e` makes the persistence subprocess preserve that exact safe diagnostic.
+25 subprocess/contract checks, 212 harness checks, guard 91, E2E types and lint pass.
+See the [canonical RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md#local-chromium-source-drift-and-requested-restart--13-december-2026).
+The restarted 167-block Chromium selection uses a separate clean checkout of main,
+retained local media, configurable 8/4 quotas and a fresh admin-only TEST reset.
+Stop at the first failure for diagnosis; never count remaining tests as passes.
+UAT/production and the unrelated translation edits remain untouched.
+
+Current controller 72803 is rebuilding the isolated checkout. Actual status:
+`/private/tmp/tfp-chromium-rca-restart-20261213-u5b7hli1/status.json`.
+Use `qa:e2e:status` / `qa:e2e:watch` for changing outcomes. Startup is not a pass.
+
 ## Configurable quotas and fresh Chromium execution — 13 December 2026
 
 Product main `adbeed8c9` preserves configurable allowances, adds shared quota and
