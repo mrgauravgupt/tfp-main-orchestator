@@ -1,5 +1,28 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Contest-directory repair and pending-only continuation — 13 December 2026
+
+The `1c68578cc` ordinary run is terminal **112 passed / 1 failed / 54 not run**,
+zero retries/skips. The 25-author contest pagination case selected a declared
+member that ordinary authentication preflight omitted. Main `52058d198` shares
+the deterministic author selector between preflight and the existing journey;
+normal UI authentication and every guard/assertion remain enforced.
+
+The exact failed journey now passes **1/1 in 3.1 minutes**, zero retries/skips,
+on the same DB/storage/profiles. All 25 original author identities remain unchanged;
+pagination, actual image bytes, history/reload and winner checks pass. Nine focused
+contracts, 271 harness methods, guard 91, workspace/E2E types, full build and
+changed-file lint pass. Three architecture-lint violations reproduce on unchanged
+baseline main; see the [canonical RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md#contest-directory-actor-admission-mismatch--13-december-2026).
+
+Only the 54 original unexecuted ordinary blocks continue on a separate clean
+checkout of committed main `52058d198`. Same DB/storage/profiles, no reset or
+replay of the 112 passes. Status:
+`/private/tmp/tfp-chromium-rca-restart-20261213-u5b7hli1/pending54/status.json`.
+Use `qa:e2e:status` / `qa:e2e:watch` for actual changing counts. The original
+112/1 report and the focused dirty-candidate repair remain separate evidence;
+there is no full final-source certificate. User catalog edits stay preserved.
+
 ## Authoring-region RCA and full Chromium restart — 13 December 2026
 
 The isolated `2a17a657e` run stopped at 36 passed / 1 failed / 130 not run. It
