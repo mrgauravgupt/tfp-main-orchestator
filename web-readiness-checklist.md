@@ -1,5 +1,41 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Fresh hybrid UAT run active — 13 December 2026
+
+The operator explicitly authorizes clearing UAT R2/B2 test data, an admin-only DB
+reset and all 150 admitted ordinary Chromium blocks. Computer's direct Chrome
+access verifies Backblaze caps: 15 KB downloaded today / 1 GB daily, and 3 GB / 10 GB
+storage at observation. No cap is exhausted and no account-wide setting is changed.
+The generic `STORAGE_PROVIDER=backblaze` names the compatible adapter: actual private
+endpoint/bucket is R2 `tfp-app-uat-private-temp`, public renditions use B2
+`tfp-app-uat-public`. The earlier private storage doctor exercised R2, not B2.
+
+The three scoped UAT buckets are verified empty, including B2 historical versions,
+delete markers and unfinished multipart uploads. Production/backup buckets remain.
+The operator declined the new DB backup; its dump was removed. Old test reports
+remain for RCA. Setup receipts stay private under the current run root.
+
+The single reset completed at **09:15:34 UTC**, baseline **1 admin / 0 business,
+media, outbox and moderation rows**, with worker grants restored. Actual source is
+deployed/clean frozen `ad79561a8`, en_US master, R2 private/B2 public, unchanged finite
+8/month / 4 active allowances, and enabled 3000 global / 240 auth / 600 upload limits.
+The healthy service graph precedes fresh real UI OTP/MFA and 61 saved profiles.
+All 150 ordinary blocks are selected; 17 local-only blocks remain excluded.
+One worker, zero retries, stop at the first failure, no new recurring monitor.
+
+Canonical status/watch:
+`/private/tmp/tfp-architecture-uat-20261213-f5d2/uat/status.json` via
+`bash scripts/pnpm-node20.sh qa:e2e:watch`. Authentication/startup is not a case pass.
+
+Setup-only stops remain preserved: the audit-retention worker wrote new R2 archives
+between the initial inventory and shutdown, so deletion now inventories after
+quiescing writers. The general target wrapper required deliberately stopped AI
+services; offline maintenance instead uses existing DB-only admission helpers.
+A preserved working receipt collision stopped before reset; an early health probe
+also stopped after reset but before execution. The execution-only continuation
+adopts the verified baseline without another reset. Strict emptiness, target,
+permission, OTP, source, image and persistence checks remain unchanged.
+
 ## Architecture fixes and requested fresh UAT run — 13 December 2026
 
 Main `ad79561a8` resolves all three architecture-lint violations through existing

@@ -3,12 +3,17 @@
 ## Current fresh UAT request — 13 December 2026
 
 Read the top of `web-readiness-checklist.md`. Architecture fixes `ad79561a8`
-are deployed and the local 54-case continuation passes 54/54. The operator now
-authorizes one fresh UAT admin-only reset and all 150 admitted Chromium ordinary
-blocks after readiness. Recovery dump, B2 doctor and service graph pass; current
-B2 billing/download-cap confirmation is pending. No new reset or UAT test has run.
+are deployed and the local 54-case continuation passes 54/54. The operator explicitly
+authorizes UAT R2/B2 test-media erasure, one admin-only reset and all 150 admitted
+Chromium ordinary blocks. All three UAT buckets were verified empty, including B2
+versions/markers. Reset completed at 09:15:34 UTC: one admin and zero business/media/
+outbox/moderation. The operator declined retaining the new DB dump; it was removed.
+Computer/Chrome confirms B2 15 KB of 1 GB/day downloads and 3 GB of 10 GB storage;
+neither is exhausted. R2 owns private uploads, B2 owns public renditions. Fresh
+real UI authentication (61 profiles) and the 150-case run are now active.
 Canonical status is `/private/tmp/tfp-architecture-uat-20261213-f5d2/uat/status.json`.
-Preserve local/production data, UAT media, old checkpoints and original failures.
+Preserve local/production data, new UAT state and original failure reports. No
+further reset, test weakening, account-wide cap change or recurring monitor.
 
 ## UAT quota RCA and requested restart — 10 December 2026
 
