@@ -1,5 +1,20 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Configurable quotas and fresh Chromium preparation — 13 December 2026
+
+Product main `adbeed8c9` preserves configurable allowances, adds shared quota and
+UTC renewal copy, bounds policy caches at month rollover and updates the existing
+quota journeys. Local/UAT FREE limits are 8/month and 4/active; local global rate
+capacity retains 100,000. Production policy is unchanged. C/F/WebKit 12/12,
+212 harness checks, 9 corrected API quota/cache/telemetry checks and isolated
+outbox 5 pass. See [launch review section 14](LAUNCH_READINESS_REVIEW_2026_12_12.md#14-configurable-quotas-and-requested-fresh-chromium-run--13-december-2026).
+
+The operator authorizes discarding the two setup-only local attempts, recompiling
+latest main, one reset of `tfp_photographers_test` to admin only, fresh UI actor
+authentication and 167 ordinary Chromium blocks. No UAT/production reset, storage
+deletion, automatic backup, bypass or recurring monitor. The canonical status/watch
+pointer owns actual progress; preparation is not a completed reset or passing suite.
+
 
 ## Four-commit review closure — 13 December 2026
 

@@ -581,3 +581,40 @@ review. Full combined certification is `bash scripts/qa/run-human-web-certificat
 after its prerequisites pass; it requires matching deployed UAT HEAD and the live
 proof inputs. It performs isolated local resets, so do not use it as a read-only
 status command. `bash scripts/pnpm-node20.sh qa:e2e:status` is read-only.
+
+## 14. Configurable quotas and requested fresh Chromium run — 13 December 2026
+
+The operator stopped the two setup-only local attempts and requested a fresh
+latest-main build, one local Chromium TEST reset to admin only, fresh UI-authenticated
+profiles and all **167 ordinary Chromium blocks**, without retaining those two
+attempts' results. Neither stopped attempt executed a business test. UAT and
+production are outside this reset; no local DB/storage backup is requested.
+
+The **249 business use cases** are contracts mapped into human UI journeys across
+45 files. A block can verify multiple contracts, so 167 is an execution-block
+count, not a reduction to 167 business declarations. The 11 privileged/device
+gates and seven real delivered-email cases are outside this ordinary selection.
+Definitions and collection do not establish runtime passes or external delivery.
+
+Creation limits and traffic capacity remain configurable through their existing
+environment owners. The local harness now preserves configured limits. Local/UAT
+FREE allowances are 8/month and 4/active; UAT's actual process values were checked
+read-only. Local global rate capacity remains 100,000. Production was not changed.
+See the [capacity and reset semantics](tfpphotographers/docs/operations/PROVIDER_AND_SERVICE_INVENTORY.md#e2e-capacity-and-creation-allowance--13-december-2026)
+for the exact configuration, monthly UTC boundary and production-test restrictions.
+
+Shared en-US quota copy now supplies the configured usage, exact renewal time,
+active-slot action and deletion semantics. Web/API policy caches cannot retain
+the old monthly allowance across the reset boundary. The existing quota journeys
+assert renewal copy and retain enforcement, stale-form denial and persistence checks.
+PostgreSQL checks verify month rollover leaves active usage intact. The focused
+C/F/WebKit lane passes 12/12, including the phone-width exhausted-allowance screen.
+
+Verification before the fresh run: Web 1,075, native 821, shared 329, i18n 145,
+strict-human guard 91 and architecture 47 pass; API/Web builds, Web/native/E2E types,
+changed-file lint and legal-copy checks pass. The broad API run passed 1,687/1,688;
+the remaining telemetry timeout inherited the larger development traffic allowance.
+Its test now sets a small isolated limiter value without changing application
+quotas. Corrected telemetry/cache checks pass 9/9; independently isolated outbox
+checks pass 5/5. All 212 strict-human architecture/launcher checks pass. Startup and admin provisioning are not
+business passes; use the canonical status/watch command for actual progress.
