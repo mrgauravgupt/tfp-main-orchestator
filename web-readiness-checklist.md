@@ -1,6 +1,6 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
-## Authoring-region RCA and full restart preparation — 13 December 2026
+## Authoring-region RCA and full Chromium restart — 13 December 2026
 
 The isolated `2a17a657e` run stopped at 36 passed / 1 failed / 130 not run. It
 resolved the source-drift cascade and exposed a separate product defect: English
@@ -15,8 +15,15 @@ Computer Use verified the rendered Hindi heading/image. API 1,692 + isolated
 outbox 5, Web 1,075, native 821, shared 330, i18n 145, harness 212 and guard 91 pass.
 The [canonical RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md#master-locale-geography-and-missing-translation-jobs--13-december-2026)
 owns details and original evidence. The focused candidate is diagnostic, not a
-spliced full-suite pass. The requested fresh 167-block main run is being prepared;
-canonical status/watch owns its actual source, baseline and changing outcomes.
+spliced full-suite pass.
+
+Full controller 6894 rebuilt clean main `1c68578cc`; provider/capacity admission
+passes. The single 04:49:03 UTC reset baseline is verified: 1 admin and zero
+business/media/moderation. Actual API settings confirm en_US master / IN default
+market, enabled finite rate limits, retained global 100,000 and 8/month / 4/active
+allowances. Fresh UI authentication precedes the same 167 ordinary blocks.
+Current status: `/private/tmp/tfp-chromium-rca-restart-20261213-u5b7hli1/attempt03/status.json`.
+Use canonical status/watch for changing outcomes; startup is not a business pass.
 
 ## Source-drift RCA and isolated Chromium restart — 13 December 2026
 
