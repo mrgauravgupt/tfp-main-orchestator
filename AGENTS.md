@@ -1,5 +1,21 @@
 # Workspace-Wide Agent Notes
 
+## Current fresh UAT execution — 14 December 2026
+
+The operator explicitly authorizes one new UAT-only admin reset and full Chromium
+human execution with **no stop on case failure**. Frozen/deployed source `d7370c207`
+is active; the reset receipt proves 1 admin and 0 business/media/outbox/moderation rows.
+Existing R2/B2 objects and all original reports are preserved; local/production
+remain untouched. Parent **48452** adopts that completed reset and authenticates fresh
+actors normally. Never restart the reset controller or edit active frozen source.
+Actual CLI selection is **168 blocks / 220 mapped** use cases, not the older 150. Canonical
+target launcher uses maxFailures=0, retries=0 and one worker; the two-lane scheduler's
+first-failure dependency policy is unchanged. Setup is not a business pass.
+Status: `/private/tmp/tfp-uat-fresh-20261214/uat/status-execution.json`;
+product `bash scripts/pnpm-node20.sh qa:e2e:watch` follows actual leaves.
+See [UAT runbook](tfpphotographers/docs/operations/UAT_CURATED_HUMAN_RUN_2026_12_02.md) for recovery, startup-race evidence and admission limits. No new monitor.
+The earlier local GPS permission blocker remains unresolved; do not fake location
+or grant sensitive OS access without the pending explicit confirmation.
 
 ## Current real device-location blocker and continuation — 14 December 2026
 
