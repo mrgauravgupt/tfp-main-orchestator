@@ -1,5 +1,29 @@
 # Workspace-Wide Agent Notes
 
+## Signed R2 image diagnostics repair — 14 December 2026
+
+Original private-file continuation is terminal **97 passed / 1 failed / 52 unrun**,
+zero retries/skips. Owner profile activity tabs passed their business assertions,
+then supervised-page cleanup rejected a transient R2 thumbnail error despite a
+later identical signed-URL HTTP 200/full 372001-byte response. The upstream drop
+cause is unproven; actual image recovery and the diagnostic inconsistency are proven.
+Read canonical RCA. Main includes frozen harness `74c8657c3`: one shared primary/
+supervised-page tracker recognizes HTTPS B2/R2 and requires a later exact-URL GET
+to fully transfer and decode. Unresolved/304/changed-signature/corrupt/HTTP errors
+still fail. Full lint/types, 297 harness checks and four real-socket browser outcomes pass.
+
+The failed activity-tabs case and both private-media impacts pass **1/1 each**,
+zero retries/skips. Finite parent **34190** owns continuation **36760**, running
+the remaining **52** with **98 distinct passing ordinary slots** retained.
+All 97 source-bound passes are retained once; the two impacted reruns are separate
+evidence. Actual status:
+`/private/tmp/tfp-architecture-uat-20261213-f5d2/uat/signed-image-recovery-01/status.json`.
+Canonical watch follows it or its active parallel child. App remains `ad79561a8`;
+all UAT DB/media/profiles/journals and original failure evidence stay preserved.
+No reset, seed, deployment, quota/policy/timeout change or overlapping owner.
+The existing authorized hourly heartbeat remains active; pause only after all 150
+distinct ordinary slots and direct impacts actually pass. Startup is not a pass.
+
 ## Private-file 404 preserved UAT repair — 14 December 2026
 
 Original receipt-recovery run is terminal **89 passed / 1 failed / 60 unrun**,

@@ -1,5 +1,29 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Recovered signed R2 image and preserved continuation — 14 December 2026
+
+The prior continuation reached **97 passed / 1 failed / 52 unrun**, zero retries/
+skips. The activity-tabs case completed its business assertions, then failed
+secondary-page diagnostics on an R2 image transport error. Trace proves the exact
+signed URL subsequently returned 200 with 372001 JPEG bytes. The primary recovery
+classifier recognized only B2, and secondary pages did not share it.
+
+Frozen harness **`74c8657c3`**, merged into main, shares one stricter tracker across
+both page types: HTTPS B2/R2 image GET, later exact complete URL, finished transfer
+and fully decoded body. Unrecovered errors, 304s, changed signatures, failed/corrupt
+bodies and HTTP failures cannot pass. Full lint/workspace/E2E types and all 297
+harness checks pass, including actual Chromium socket-drop recovery and three
+negative browser outcomes. No application deployment or assertion relaxation.
+
+The failed activity-tabs case and both private-media impacts pass **1/1 each**,
+zero retries/skips. Finite parent **34190** owns continuation **36760**, running the
+remaining **52** with **98 distinct ordinary passes** retained. Original 97 passes
+count once; impacted reruns are additional evidence. UAT DB/media/profiles/journals and original failures remain.
+Stable status: `/private/tmp/tfp-architecture-uat-20261213-f5d2/uat/signed-image-recovery-01/status.json`.
+Monitor from the product folder: `bash scripts/pnpm-node20.sh qa:e2e:watch`.
+The existing hourly same-chat repair/check job remains active. Full closure awaits
+actual failed/impacted and pending leaf results; production remains untouched.
+
 ## Private-file guest 404 repair — 14 December 2026
 
 Original UAT continuation stopped **89 passed / 1 failed / 60 unrun**, zero
