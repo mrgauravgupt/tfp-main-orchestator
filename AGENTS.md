@@ -1,5 +1,34 @@
 # Workspace-Wide Agent Notes
 
+## Preserved local worker-isolation repair — 14 December 2026
+
+Original local two-lane Chromium is terminal **4 passed / 1 failed / 178 unrun**
+in 183 selected blocks, zero retries/skips. Same-database workers on different
+ports read different source storage directories; exact original bytes exist.
+Read the canonical RCA. Product main **06c29f84e** now checks all known service
+consumers by database before cleanup/reset, shares absolute configurable storage
+across API/AI/image roles, binds child storage identity, and scopes AI cleanup to
+the selected DB. Full lint/workspace/E2E types and **307 harness checks** pass.
+Seven focused policy/isolation checks pass. The broader session-env scan has eight
+unrelated failures reproduced unchanged on pre-fix main; they are not hidden.
+
+Only verified stale TEST groups were stopped. Existing operator tooling recovered
+one exact rendition job (1 processed / 0 failed), then normal owner UI resubmission
+proved APPROVED/PUBLISHED with unchanged title, description and image key. This
+operator recovery is separate from business E2E success. Local data/media/profiles
+and original failures are preserved; no new Chromium reset, quota/policy/timeout
+change or weakened assertion. UAT/production and the separate review DB stay intact.
+
+Finite parent **5807**, frozen harness **06c29f84e**, resumes the unchanged failed
+prerequisite before unfinished cases through the shared two-lane runner. Four exact
+guest passes are retained once. Later browser profiles remain conditional on the
+first browser succeeding and keep their normal isolated fresh-baseline behavior.
+App source is unchanged from **205d62ddd**; no app/packages code changed. Current
+run root: `/private/tmp/tfp-local-two-lanes-20261214/recovery01`.
+Monitor `bash scripts/pnpm-node20.sh qa:e2e:watch` from the product folder, or
+`tail -f /private/tmp/tfp-local-two-lanes-20261214/recovery01/execution.log`.
+Startup/session checks are not passing business cases. No new recurring monitor.
+
 ## Shared two-lane local performance run — 14 December 2026
 
 The operator stopped local controller 25617 and explicitly permits a fresh local
