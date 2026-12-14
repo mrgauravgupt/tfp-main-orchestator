@@ -1,6 +1,30 @@
 # Workspace-Wide Agent Notes
 
 
+## Current human hero-cover contract continuation — 14 December 2026
+
+All4 owning CRUD/form impacts pass on a6e75d11d; stale-profile preflight is
+verified through real UI. Current application4ca20b735 has11 exact distinct
+passes (3 contest +4 enforcement +4 CRUD/form), zero retries/skips. The next
+136-case stage stops0passed/1failed/135unrun at DAT005's obsolete
+`detail-split-hero__image-frame--contain` selector. Actual trace DOM has the
+published collage master; the requested covering hero removed that class.
+
+Product main/frozen harness **f02c51801** fixes both shared-media/creator-publishing
+selectors and adds computed-cover assertions. Exact counts, source checksums,
+delivered collage bytes/hash, full lineage, moderation/public/privacy checks and
+evidence remain unchanged. Both C/F sizing checks,310 harness methods,91 guards,
+E2E types and full lint pass. No application/geometry/JS/policy/timeout change.
+Finite controller **8636** retains11 exact passes and owns failed prerequisite1,
+creator-publishing impact1, then134 remaining cases on preserved data/sessions/
+latest journal. App remains4ca20b735; sourcef02c51801 stays frozen. Status:
+`/private/tmp/tfp-local-two-lanes-20261214/hero-cover-recovery09/status.json`.
+Product `bash scripts/pnpm-node20.sh qa:e2e:watch` follows actual leaves.
+Read the canonical [RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md).
+Preserve every original report/source, DB/media/profile/journal and disabled
+subject. No reset/seed, migration replay, UAT/production or recurring monitor.
+Older controller83260 is terminal; do not restart it. Startup is not case closure.
+
 ## Current stale-form security preflight repair — 14 December 2026
 
 Application **4ca20b735** has7 exact impact passes (3 contest +4 enforcement),
