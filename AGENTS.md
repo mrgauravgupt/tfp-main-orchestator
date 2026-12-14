@@ -14,6 +14,11 @@ source/PID/start/DB/ports/profiles/storage/private ownership checks remain stric
 All310 harness checks,91 human guards,8 focused methods,lint/workspace/E2E types
 and fresh API/Web builds pass. These do not certify business E2E completion.
 
+The unchanged MOD002 failed case now passes **1/1**, zero retries/skips; actual
+outage, administrator rerun, persisted media and public publication pass, with all
+three before/after actor pairs visually reviewed. The next3 ranked-winner cases
+and144 other cases remain pending/running; this is not148/148 closure.
+
 After terminal cleanup, the authorized ranked-prize migration was applied only to
 `tfp_photographers_test`; read-only before/after fingerprints across19 tables match
 all old row values and counts. No reset/seed/backup or media/profile deletion ran.
