@@ -1,6 +1,29 @@
 # Workspace-Wide Agent Notes
 
 
+## Current real device-location blocker and continuation — 14 December 2026
+
+Frozen f02c51801/app4ca20b735 is terminal76passed/1failed/70unrun, zero retries/
+skips/interruption. PRO017's real device-location detection shows Select manually;
+exact native-source/map/coordinates assertions remain unchanged. Computer live
+inspection confirms macOS Location ServicesON but ChromiumOFF and Google Chrome
+for TestingOFF. Actual configured executable is Google Chrome for Testing.
+Trace location/context200 and no reverse call do not prove a reverse API outage.
+An explicit user confirmation is pending before enabling sensitive OS location
+access; no switch changed, fake coordinates, skipped case or weakened check.
+Provider availability after permission is still unverified; preserve original
+failure/report under `hero-cover-recovery09/remaining-impacts-and-unrun/report`.
+
+Finite controller71362 retains76 exact source-bound passes once and runs70 other
+pending cases; GPS remains an included unresolved blocked slot. Actual status:
+`/private/tmp/tfp-local-two-lanes-20261214/location-recovery10/status.json`.
+Use product `bash scripts/pnpm-node20.sh qa:e2e:watch`. Original controller15927
+is terminal and must not be restarted. Preserve DB/media/profiles/latest journal,
+all originals and frozen sources. No reset/seed, policy/quota/timeout change,
+new monitor, deployment or UAT/production action. Full closure requires actual
+GPS pass, not permission configuration alone. See the canonical
+[RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md).
+
 ## Prevent recurring human/media regressions — 14 December 2026
 
 Product main3a2cc4079 adds `test:e2e:human:regressions` to existing Monorepo
