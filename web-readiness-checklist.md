@@ -1,5 +1,26 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## UAT Chromium ordinary complete — 14 December 2026
+
+**150/150 distinct ordinary cases passed**, with **0 failures, retries, skips,
+interruptions or remaining cases**. Finished **09:02:24 IST (03:32:24 UTC)**.
+Final read-only verification revalidates all 17 source-bound report contexts and
+all 9 recent failed/impacted reports against actual canonical discovery, preserving
+every original failure. Latest harness `cbfa4ef11` passes the complete 25-author
+contest case and both impacts, then 46/46 remaining cases. Accounting is exact:
+102 retained + 48 new ordinary passes; additional impacted reruns do not inflate 150.
+
+App stays `ad79561a8`; all UAT DB/R2/B2/profiles/sessions/journals remain intact.
+No reset, seed, deployment, quota/policy/timeout change or weakened assertion.
+This is a preserved same-app continuation across verified harness sources;
+newer app versions and separate privileged/device/email/production gates retain
+their own verification requirements. See the canonical [RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md).
+
+Final private evidence: `/private/tmp/tfp-architecture-uat-20261213-f5d2/uat/contest-mfa-recovery-01/closure.json`.
+Controllers and owned browsers are closed. The completed hourly job was deleted.
+`bash scripts/pnpm-node20.sh qa:e2e:watch` now shows terminal COMPLETED; no replay
+or replacement monitor is queued. Earlier active snapshots below are historical.
+
 ## Expired administrator MFA recovery — 14 December 2026
 
 The prior continuation is terminal **102 passed / 1 failed / 47 unrun**, zero

@@ -1,5 +1,24 @@
 # Workspace-Wide Agent Notes
 
+## UAT Chromium ordinary verified complete — 14 December 2026
+
+All 150 distinct admitted ordinary cases pass: **150 passed / 0 failed / 0 remaining**,
+zero retries/skips/interruption. Completion 03:32:24 UTC (09:02:24 IST); final read-only
+closure revalidates 17 source-bound reports and all 9 recent failed/impacted reports,
+with exact discovery/registry identities and no duplicate or missing slot.
+App remains `ad79561a8`; latest harness `cbfa4ef11` contributes 48 new ordinary
+passes to 102 retained passes. The extra private-reference impact is separate.
+This is preserved same-app continuation with source-specific repairs, not a single
+final-harness replay or certification of newer app/production/excluded gates.
+
+Parent 70842/child 79694 are terminal; no owned UAT actor browser remains. Actual
+final evidence is `/private/tmp/tfp-architecture-uat-20261213-f5d2/uat/contest-mfa-recovery-01/closure.json`.
+Canonical watch is terminal COMPLETED. The completed hourly heartbeat
+`3b1caa85-1a24-4ec1-8add-1684bf3c6f55` is deleted; older active notes below are
+historical. Do not recreate a monitor, restart owners or replay passing suites.
+Preserve all UAT DB/R2/B2/media/profiles/sessions/journals and original failures.
+No reset, seed, deployment or weakened assertion occurred; production stays untouched.
+
 ## Preserved contest creation MFA recovery — 14 December 2026
 
 Original signed-image continuation is terminal **102 passed / 1 failed / 47 unrun**,
