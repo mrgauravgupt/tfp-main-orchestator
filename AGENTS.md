@@ -12,17 +12,23 @@ duplicate link and keeps the canonical footer author link visible on hover/focus
 No image geometry/JavaScript, normal click assertion, quota or timeout changes.
 All10 browser impacts,1094 Web tests,91 guards,Web lint/E2E types and build pass.
 
-Finite controller **58664** owns preserved-data reruns: the failed contest flow
-and2 other winner impacts, then144 remaining impacted/unrun cases. All3 priority
-cases now pass, zero retries/skips, with primary paired evidence visually reviewed.
-The other144 are running/pending; the earlier MOD002 pass is separate evidence.
-Status: `/private/tmp/tfp-local-two-lanes-20261214/gallery-recovery06/status.json`.
+All3 priority contest cases pass, zero retries/skips, with primary paired evidence
+visually reviewed. The next144-case stage blocked during actor preflight before
+business execution: the two already-disabled enforcement subjects correctly lack
+sessions. Read-only DB checks confirm DISABLED; do not revive them or relax auth.
+Finite controller **66743** retains those3 exact passes, runs4 enforcement impacts
+with a separate predeclared cohort through the existing normal UI signup planner,
+then140 other cases on the original latest journal/sessions. Original disabled
+actors, evidence holds and journals are preserved; this is no DB reset/seed,
+quota evasion or authentication exemption. Source4ca20b735 stays frozen. The
+MOD0021/1 is separate evidence; actual full closure remains pending.
+Status: `/private/tmp/tfp-local-two-lanes-20261214/enforcement-recovery07/status.json`.
 Product `bash scripts/pnpm-node20.sh qa:e2e:watch` follows this actual owner.
 Read the canonical [RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md).
 Preserve original95 passes, all failed reports, latest journal, DB/media/profiles
 and frozen sources. The additive migration already preserves19-table old values;
-no replay/reset/seed, new monitor or UAT/production changes. The below owner50220
-entry is historical and must not be restarted; first-failure policy stays intact.
+no replay/reset/seed, new monitor or UAT/production changes. The older owners50220/58664
+are terminal and must not be restarted; first-failure policy stays intact.
 
 ## Current shared AI transport ownership repair — 14 December 2026
 
