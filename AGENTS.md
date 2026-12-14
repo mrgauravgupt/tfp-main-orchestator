@@ -10,9 +10,9 @@ authorization. Frozen harness `ae1e7f5ea` adds exact read-only APPROVED/PUBLISHE
 parent readiness and an immediate unchanged-parent assertion after rejection.
 All original privacy/byte/status checks remain; lint/types and 295 harness checks pass.
 
-The unchanged failed assertions pass **1/1**, zero retries/skips, on the repaired
-harness. Finite controller **6910** verifies unsafe private contest
-reference and exact workspace download impacts, then unfinished ordinary slots.
+The failed case and both impacts pass **1/1 each**, zero retries/skips. Finite
+parent **6910** owns child **9996**, running the remaining 59 with 91 exact passes
+retained. The extra download rerun stays outside the 150-slot ordinary count.
 Original 89 passes retain their exact reports once; the already-passing download's
 additional rerun is separate evidence. Actual status:
 `/private/tmp/tfp-architecture-uat-20261213-f5d2/uat/private-file-approval-01/status.json`.

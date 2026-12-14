@@ -15,9 +15,10 @@ rejection leaves that parent unchanged. All original checks, waits and permissio
 remain. Full lint/workspace/E2E types and 295 harness checks pass. Application
 `ad79561a8`, all UAT data/media/profiles/journals and original 89 passes stay intact.
 
-The failed case passes **1/1**, zero retries/skips, including all original assertions
-and the stronger parent-state checks. Controller **6910** verifies the unsafe contest
-reference and exact private workspace download impacts, then remaining cases.
+The failed case and both neighboring checks pass **1/1 each**, zero retries/skips,
+including all original assertions and the stronger parent-state checks. Finite
+parent **6910** owns controller **9996**, now running the remaining **59** with
+**91 exact passing slots** retained across 150 distinct admitted slots.
 The already-passing download rerun is additional evidence, never a duplicate slot.
 Pending runtime closure remains explicit. Monitor from the product folder:
 `bash scripts/pnpm-node20.sh qa:e2e:watch`.
