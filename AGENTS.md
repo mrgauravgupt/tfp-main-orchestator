@@ -10,9 +10,9 @@ and saved actor contexts consume it. The scheduler preserves caller mode. Assert
 media, source IDs, permissions, quotas and timeouts stay unchanged.
 
 The unchanged failed case now passes **1/1**, zero retries/skips. **35 distinct
-ordinary slots pass; 148 remain.** Finite parent **17442** runs the two additional
-headed-mode boundary impacts, then conditionally continues the 148 with all35 exact
-ordinary passes retained once. Additional impacts stay separate from the183-slot
+ordinary slots pass; 148 remain.** Finite parent **17442** verified both additional
+headed-mode boundary impacts **2/2 passing** and now owns canonical continuation of
+the148 with all35 exact ordinary passes retained once. Additional impacts stay separate from the183-slot
 ledger. Keep source68f916957 frozen and preserve all DB/media/profiles/journals,
 original failures and reports. No reset, seed, deployment or new recurring monitor.
 Actual status: `/private/tmp/tfp-local-two-lanes-20261214/clipboard-recovery04/status.json`;
