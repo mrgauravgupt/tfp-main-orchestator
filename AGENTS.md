@@ -14,9 +14,17 @@ access; no switch changed, fake coordinates, skipped case or weakened check.
 Provider availability after permission is still unverified; preserve original
 failure/report under `hero-cover-recovery09/remaining-impacts-and-unrun/report`.
 
-Finite controller71362 retains76 exact source-bound passes once and runs70 other
-pending cases; GPS remains an included unresolved blocked slot. Actual status:
-`/private/tmp/tfp-local-two-lanes-20261214/location-recovery10/status.json`.
+Finite controller71362 is terminal: its final70 pass70/70 in34.2minutes, zero
+retries/skips. Independent closure revalidates7 reports and146 distinct passing
+current-app slots; PRO017 is the only unresolved slot within147. No new failure,
+missing/duplicate pass or remaining non-GPS case. This is not a full183-slot or
+latest-main/production certificate. Owned runtime ports are clear. Fresh Computer
+inspection still shows the test browser location permissionOFF; approval remains
+pending. No OS switch changed or pointless same-blocker rerun was launched.
+GPS remains an included unresolved blocked slot, not an exclusion. Original
+status/reports stay immutable; exact proof is `location-recovery10/verified-closure.json`.
+Canonical status:
+`/private/tmp/tfp-local-two-lanes-20261214/location-recovery10/verified-status.json`.
 Use product `bash scripts/pnpm-node20.sh qa:e2e:watch`. Original controller15927
 is terminal and must not be restarted. Preserve DB/media/profiles/latest journal,
 all originals and frozen sources. No reset/seed, policy/quota/timeout change,
