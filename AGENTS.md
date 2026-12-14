@@ -1,5 +1,33 @@
 # Workspace-Wide Agent Notes
 
+## Current native clipboard repair — 14 December 2026
+
+Original actor continuation is terminal **34 passed / 1 failed / 148 unrun**,
+zero retries/skips. CON031's true keyboard paste ran headless despite its native
+clipboard requirement. Frozen harness **68f916957** declares the visible-browser
+requirement in the owning spec through standard Playwright `test.use`; both primary
+and saved actor contexts consume it. The scheduler preserves caller mode. Assertions,
+media, source IDs, permissions, quotas and timeouts stay unchanged.
+
+The unchanged failed case now passes **1/1**, zero retries/skips. **35 distinct
+ordinary slots pass; 148 remain.** Finite parent **17442** runs the two additional
+headed-mode boundary impacts, then conditionally continues the 148 with all35 exact
+ordinary passes retained once. Additional impacts stay separate from the183-slot
+ledger. Keep source68f916957 frozen and preserve all DB/media/profiles/journals,
+original failures and reports. No reset, seed, deployment or new recurring monitor.
+Actual status: `/private/tmp/tfp-local-two-lanes-20261214/clipboard-recovery04/status.json`;
+product `qa:e2e:watch` follows it or the active canonical child.
+Full lint/workspace/E2E types, unchanged91 guards and310 harness checks pass,
+including real socket/native clipboard checks in primary and saved actor contexts.
+Startup/static proof is not full-suite success; inspect actual leaves.
+
+Gemini's rootGEMINI.md changes were reviewed and preserved, with the prerequisite
+self-reference corrected and intended user/security behavior distinguished from
+observed code. Git inspection works with a command-local fsmonitor override; no
+Git reset, rebase, global configuration change or data cleanup was needed.
+See the canonical [RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md)
+for evidence and the shared browser-mode contract. UAT/production stay untouched.
+
 ## Current local continuation admission repair — 14 December 2026
 
 The setup blocker is repaired on frozen harness **24bcd7c7f**. The complete
