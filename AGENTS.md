@@ -1,6 +1,31 @@
 # Workspace-Wide Agent Notes
 
 
+## Current stale-form security preflight repair — 14 December 2026
+
+Application **4ca20b735** has7 exact impact passes (3 contest +4 enforcement),
+zero retries/skips. MOD002's1/1 is separate earlier evidence. The next140-case
+stage blocked before business execution because a dedicated stale-delete jar
+still held the other identity deliberately used by its passing ownership test.
+Main jars were not changed; this is another zero-case setup blocker, not a new
+business failure. Preserve its original report and security state.
+
+Product main/frozen harness **a6e75d11d** repairs only these declared security jars
+through normal visible OTP/MFA in the initial preflight. The canonical roster
+owns pool0/1/5, planner consumes it and other core/scenario declarations fail.
+Main saved-only authentication remains strict. All11 focused contracts,310
+harness checks,91 guards,full workspace/E2E types and lint pass. No application,
+provider, quota, timeout, assertion or business-flow changes are introduced.
+
+Finite controller **83260** retains7 exact passes once, then runs4 owning CRUD/
+form impacts and136 other pending cases on the same DB/media/profiles/latest
+journal. App stays4ca20b735; sourcea6e75d11d stays frozen. Actual status:
+`/private/tmp/tfp-local-two-lanes-20261214/security-profile-recovery08/status.json`.
+Product `bash scripts/pnpm-node20.sh qa:e2e:watch` follows it. Preparation is not
+case closure. No reset/seed, auth shortcut, new monitor or UAT/production action.
+Read the canonical [RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md).
+Older controllers66743/58664/50220 are terminal; do not restart them.
+
 ## Current gallery author hit-target repair — 14 December 2026
 
 MOD002 recovery passes1/1 on frozen45c47c390/app591b22703. Its next winner stage
