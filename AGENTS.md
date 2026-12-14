@@ -1,6 +1,25 @@
 # Workspace-Wide Agent Notes
 
 
+## Prevent recurring human/media regressions — 14 December 2026
+
+Product main3a2cc4079 adds `test:e2e:human:regressions` to existing Monorepo
+Validation before launch E2E:11 actor/auth contracts and12 C/F browser methods.
+The hero test renders the real Astro component and resolves the actual human
+consumer selectors; restoring obsolete contain selectors fails both browsers
+in4.91s. Restored methods pass2/2 again; all23 checks, types/lint/guard91 and
+workflow/package binding pass. Remote CI has not been claimed as executed.
+Use the existing [E2E README](tfpphotographers/tests/e2e/README.md) command before
+long runs or changes to shared hero/gallery/profile/auth consumers. Preserve
+normal click/keyboard/byte/lineage/security assertions. Never copy source-position
+discovery across frozen revisions; collect it with the current canonical CLI.
+Completed disabled security subjects stay disabled; a deliberate destructive
+replay must declare its own normal UI cohort while retaining original evidence.
+Active harnessf02c51801/controller15927 remains untouched; new changes are only
+validation/tooling/docs. Latest observed current-app continuation23passed/0failed/
+124remaining is a snapshot; the live status owns later counts. No reset/seed,
+service restart, provider or UAT/production change and no new monitor.
+
 ## Current human hero-cover contract continuation — 14 December 2026
 
 All4 owning CRUD/form impacts pass on a6e75d11d; stale-profile preflight is
