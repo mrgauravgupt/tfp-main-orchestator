@@ -1,5 +1,38 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Preserved local contest closure and tooling repair — 14 December 2026
+
+Original worker-isolation continuation is terminal **31 passed / 1 failed /
+151 unrun** of 183 Chromium blocks, zero retries/skips. The earlier rendition
+prerequisite passes. The new failure is a stale closed-voting UI expectation:
+actual stale vote HTTP409, exact unchanged counts and no winner already passed;
+closed pages omit reaction forms and show shared localized copy. Frozen harness
+**051dd6ede** shares that exact closed-state assertion with the winner lifecycle.
+The failed natural-completion case now passes **1/1**, zero retries/skips, with
+actual paired evidence visually reviewed. Thus **32 distinct passes** are verified.
+
+Finite parent **67994** owns direct winner-lifecycle impact, then conditional
+continuation of the remaining 150 slots with all 33 exact passes retained if the
+impact passes. No concurrent actor stack or replay of unaffected passes. Later
+browser profiles remain conditional on Chromium closure. Preserve the same TEST
+DB/media/profiles/journal and every original failure; no new Chromium reset or
+weakening of quotas/authentication/MFA/timeouts/first-failure policy.
+Current private root: `/private/tmp/tfp-local-two-lanes-20261214/contest-recovery02`.
+Use product `bash scripts/pnpm-node20.sh qa:e2e:watch` for actual leaf outcomes.
+
+All eight reported tooling failures are fixed against existing canonical owners:
+54 session checks, 37 process/aggregate checks, 308 harness checks, 91 strict-human
+guards, 7 shared pending-auth tests, full lint/workspace/E2E types pass. No native
+app behavior or test flow changed. The supplied Gemini recommendations are
+reconciled in the canonical RCA: no direct business seed, test-session shortcut,
+automatic retry, blanket diagnostics exclusion, arbitrary 4–8 shared workers or
+lost paired evidence. All real human flows and coverage IDs remain. The registry
+has 249 mapped cases: 242 local-capable, 7 actual-delivery target-only; 29 cases
+omit target capability. These are not executed all-pass certificates. UAT150
+closure remains separate; its data and production remain untouched. No new monitor.
+Product main **7d95ddf4e** includes code051dd6ede plus accurate authentication and
+artifact documentation; frozen execution remains051dd6ede on unchanged app205d62ddd.
+
 ## Preserved local worker-isolation repair — 14 December 2026
 
 Original local two-lane Chromium is terminal **4 passed / 1 failed / 178 unrun**
