@@ -1,5 +1,39 @@
 # Workspace-Wide Agent Notes
 
+## Current local continuation admission repair — 14 December 2026
+
+The natural-voting case and direct winner lifecycle pass 1/1 each on051dd6ede:
+**33 distinct Chromium passes** retained, zero retries/skips. A subsequent full
+continuation executed zero business cases: preflight selected the completed
+admin-disable subject whose sessions were legitimately revoked. Read-only state
+confirms the account is ACTIVE after restoration; old sessions correctly stay
+revoked. Do not weaken this behavior or restore its old cookies.
+
+Main **24bcd7c7f** shares source-bound prior-report admission between scheduler and
+actor preflight, selecting only unfinished consumers. The 25-author directory
+uses reusable core/curated/discovery creators rather than security subjects.
+Actual admission analysis excludes the completed disable subject, retains the
+unrun directory case, and requires exactly 25 existing onboarded accounts. Full
+lint/workspace/E2E types, 309 harness checks, 91 guards and 9 actor contracts pass.
+No business seed, session bypass, quota/timeout change or database reset.
+
+Finite parent **87097** owns the complete existing 25-author UI/upload/lineage/
+pagination impact on frozen24bcd7c7f, after actual UI preflight passed. Only after
+its exact passing source-bound leaf and process cleanup will the canonical runner
+continue the other149 slots with34 passes retained. Until then status is33passed /
+0failed /150remaining, including the active impact. Original zero-case setup
+failure and all older reports/data/media/profiles/journals remain intact.
+Private root: `/private/tmp/tfp-local-two-lanes-20261214/actor-recovery03`.
+The product `qa:e2e:watch` pointer follows actual focused/continuation leaves.
+UAT/production and the separate review DB stay unchanged; no new recurring job.
+
+Product main **912776af5** adds the requested comprehensive documentation-only
+Gemini handoff at `prompts/gemini-e2e-documentation-reconciliation.prompt.md`.
+It requires rootGEMINI.md updates, source/runtime/DOM/transaction/queue/provider
+tracing, exact coverage distinctions, SSOT links and bounded code comments;
+it forbids changing active sources, test weakening, direct business seed,
+auth shortcuts or unsupported performance/certification claims.
+
 ## Preserved local contest closure and tooling repair — 14 December 2026
 
 Original worker-isolation continuation is terminal **31 passed / 1 failed /
