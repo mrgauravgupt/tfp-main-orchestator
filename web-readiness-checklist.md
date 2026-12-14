@@ -8,8 +8,11 @@ now runs Chromium, Firefox, mobile Chromium and WebKit sequentially with at most
 two safe business lanes per browser. One shared scheduler owns local/UAT ordering,
 journal isolation, dependency holds and concurrency. No pilot subset is substituted.
 
-The fresh baseline passes 1 admin / 0 business/media/moderation. Services and real UI
-actor setup are active; business outcomes remain pending. Full lint/workspace/E2E
+The fresh baseline passes 1 admin / 0 business/media/moderation. All 69 real UI
+profiles are authenticated. Actual Chromium discovery retains
+**183 cases**; coordinator **930** proves maximum concurrency **2**. The four guest
+cases pass concurrently with prerequisite creation; full runtime closure is pending.
+Full lint/workspace/E2E
 types, shell syntax and 302 harness checks pass. A setup-only relative-path failure
 executed zero business cases and remains preserved; actual nested config collection
 now passes. Stop-on-first-matrix-failure is enabled to hold later resets on failure.

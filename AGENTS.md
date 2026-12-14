@@ -12,8 +12,11 @@ setup. Other dependencies stay serial. No subset pilot or unrestricted workers.
 
 Frozen source **205d62ddd**, controller **96989**, runs all four local browser
 profiles sequentially through that same scheduler. Fresh local TEST reset is
-verified 1 admin / 0 business/media/moderation. Real UI actor setup is active; startup
-is not a passing business test. No automatic backup is created. Preserve old reports.
+verified 1 admin / 0 business/media/moderation. All 69 real UI profiles are
+authenticated. Child coordinator **930** discovers
+**183 Chromium cases** and proves maximum concurrency **2**. All four guest cases
+pass while prerequisite creation continues; remaining cases are pending. No
+automatic backup is created. Preserve old reports.
 Actual run root: `/private/tmp/tfp-local-two-lanes-20261214/attempt02`.
 Monitor `tail -f /private/tmp/tfp-local-two-lanes-20261214/attempt02/execution.log`.
 The canonical `qa:e2e:watch` pointer follows setup and then the active lane status,
