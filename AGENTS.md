@@ -13,8 +13,9 @@ No image geometry/JavaScript, normal click assertion, quota or timeout changes.
 All10 browser impacts,1094 Web tests,91 guards,Web lint/E2E types and build pass.
 
 Finite controller **58664** owns preserved-data reruns: the failed contest flow
-and2 other winner impacts, then144 remaining impacted/unrun cases. All147 remain
-pending until actual leaves pass; the earlier MOD002 pass is separate evidence.
+and2 other winner impacts, then144 remaining impacted/unrun cases. All3 priority
+cases now pass, zero retries/skips, with primary paired evidence visually reviewed.
+The other144 are running/pending; the earlier MOD002 pass is separate evidence.
 Status: `/private/tmp/tfp-local-two-lanes-20261214/gallery-recovery06/status.json`.
 Product `bash scripts/pnpm-node20.sh qa:e2e:watch` follows this actual owner.
 Read the canonical [RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md).
