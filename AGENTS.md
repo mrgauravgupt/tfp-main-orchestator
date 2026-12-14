@@ -2,37 +2,26 @@
 
 ## Current local continuation admission repair — 14 December 2026
 
-The natural-voting case and direct winner lifecycle pass 1/1 each on051dd6ede:
-**33 distinct Chromium passes** retained, zero retries/skips. A subsequent full
-continuation executed zero business cases: preflight selected the completed
-admin-disable subject whose sessions were legitimately revoked. Read-only state
-confirms the account is ACTIVE after restoration; old sessions correctly stay
-revoked. Do not weaken this behavior or restore its old cookies.
+The setup blocker is repaired on frozen harness **24bcd7c7f**. The complete
+25-author real UI/upload/lineage/pagination impact passes **1/1**, zero retries/
+skips. **34 distinct Chromium slots pass; 149 remain.** Source-bound prior
+admission and the reusable creator cohort are shared SSOT owners. Full lint/
+workspace/E2E types, 309 harness checks, 91 guards and 9 actor contracts pass.
+Read the canonical [RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md)
+for exact evidence, original zero-case setup failure and security-state nuance.
 
-Main **24bcd7c7f** shares source-bound prior-report admission between scheduler and
-actor preflight, selecting only unfinished consumers. The 25-author directory
-uses reusable core/curated/discovery creators rather than security subjects.
-Actual admission analysis excludes the completed disable subject, retains the
-unrun directory case, and requires exactly 25 existing onboarded accounts. Full
-lint/workspace/E2E types, 309 harness checks, 91 guards and 9 actor contracts pass.
-No business seed, session bypass, quota/timeout change or database reset.
+Finite parent **87097** owns the preserved full continuation under
+`/private/tmp/tfp-local-two-lanes-20261214/actor-recovery03`.
+Use product `bash scripts/pnpm-node20.sh qa:e2e:watch` for actual leaves. Preserve
+all TEST data/media/profiles/journals, original failures and frozen sources;
+no seed/auth shortcut, reset, weakened assertion/timeout/quota, new monitor,
+production change or overlapping controller. UAT remains separately closed150/150.
 
-Finite parent **87097** owns the complete existing 25-author UI/upload/lineage/
-pagination impact on frozen24bcd7c7f, after actual UI preflight passed. Only after
-its exact passing source-bound leaf and process cleanup will the canonical runner
-continue the other149 slots with34 passes retained. Until then status is33passed /
-0failed /150remaining, including the active impact. Original zero-case setup
-failure and all older reports/data/media/profiles/journals remain intact.
-Private root: `/private/tmp/tfp-local-two-lanes-20261214/actor-recovery03`.
-The product `qa:e2e:watch` pointer follows actual focused/continuation leaves.
-UAT/production and the separate review DB stay unchanged; no new recurring job.
-
-Product main **912776af5** adds the requested comprehensive documentation-only
-Gemini handoff at `prompts/gemini-e2e-documentation-reconciliation.prompt.md`.
-It requires rootGEMINI.md updates, source/runtime/DOM/transaction/queue/provider
-tracing, exact coverage distinctions, SSOT links and bounded code comments;
-it forbids changing active sources, test weakening, direct business seed,
-auth shortcuts or unsupported performance/certification claims.
+The requested comprehensive [Gemini prompt](tfpphotographers/prompts/gemini-e2e-documentation-reconciliation.prompt.md)
+requires code-first verification, confirmed fixes, stale-doc reconciliation,
+rootGEMINI.md updates and justified comments without disturbing active ownership.
+Product main **c50f0ae40** contains the code24bcd7c7f and subsequent handoff/docs;
+active application source stays205d62ddd. Static checks/startup are not full-suite success.
 
 ## Preserved local contest closure and tooling repair — 14 December 2026
 
