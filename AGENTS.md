@@ -1,5 +1,28 @@
 # Workspace-Wide Agent Notes
 
+## Preserved contest creation MFA recovery — 14 December 2026
+
+Original signed-image continuation is terminal **102 passed / 1 failed / 47 unrun**,
+zero retries/skips. The 25-author contest case posted with administrator MFA 61572s
+old, beyond the unchanged 43200s gate. API correctly denied creation; the helper
+waited for a success redirect instead of first completing visible MFA. Read RCA.
+Frozen harness `cbfa4ef11` checks the guarded admin workspace and completes its
+actual challenge before successful direct/hub contest creation. Fresh MFA submits
+no extra code; invalid/replay/expiry cases and security gates remain unchanged.
+Full lint/types and 298 harness checks pass, including actual browser MFA controls.
+
+Finite controller **70842** reruns the failed full 25-author/pagination/image-lineage
+case, then admin/QA workspace traversal and unsafe contest-reference impacts, then
+the other 46 pending slots. The admin traversal is one of the 47 unrun ordinary cases;
+the reference rerun is additional evidence. Preserve 102 exact prior passes once.
+Actual status:
+`/private/tmp/tfp-architecture-uat-20261213-f5d2/uat/contest-mfa-recovery-01/status.json`.
+Canonical watch follows it or its active parallel child. No pass is inferred from
+startup or static checks. App stays `ad79561a8`; no deployment/reset/seed, policy,
+quota or timeout change. Preserve UAT DB/R2/B2/profiles/journals and all originals.
+The same hourly heartbeat stays active, now following current receipts without
+stale counts. Avoid overlapping owners or edits to active frozen sources.
+
 ## Signed R2 image diagnostics repair — 14 December 2026
 
 Original private-file continuation is terminal **97 passed / 1 failed / 52 unrun**,

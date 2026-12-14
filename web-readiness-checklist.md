@@ -1,5 +1,25 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Expired administrator MFA recovery — 14 December 2026
+
+The prior continuation is terminal **102 passed / 1 failed / 47 unrun**, zero
+retries/skips. Contest creation correctly denied MFA 61572seconds old against the
+unchanged 12-hour gate. Frozen harness **`cbfa4ef11`** now visits the guarded admin
+workspace, completes its visible authenticator challenge when needed, and then
+fills the direct/hub contest form. No token injection, expiry relaxation or retry.
+Full lint/workspace/E2E types and **298 harness checks** pass, including actual
+browser controls for expired/fresh MFA and non-administrator denial.
+
+Finite controller **70842** reruns the failed full 25-author contest pagination/
+image-lineage case, then both direct impacts and the remaining ordinary selection.
+The 102 prior passing slots and all original failures remain preserved. The admin/QA
+impact advances one of the 47 pending slots; the unsafe reference rerun is separate
+evidence. After those pass, 46 ordinary slots remain. Full runtime closure is pending.
+Stable status: `/private/tmp/tfp-architecture-uat-20261213-f5d2/uat/contest-mfa-recovery-01/status.json`.
+Monitor from the product folder: `bash scripts/pnpm-node20.sh qa:e2e:watch`.
+App `ad79561a8`, UAT DB/R2/B2/profiles/journals and all permissions stay unchanged.
+The hourly same-chat job stays active with current-status instructions; no new job.
+
 ## Recovered signed R2 image and preserved continuation — 14 December 2026
 
 The prior continuation reached **97 passed / 1 failed / 52 unrun**, zero retries/
