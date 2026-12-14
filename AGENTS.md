@@ -1,6 +1,33 @@
 # Workspace-Wide Agent Notes
 
 
+## Current shared AI transport ownership repair — 14 December 2026
+
+Original clipboard continuation is terminal **95 passed / 1 failed / 87 unrun**
+of183 Chromium blocks, zero retries/skips. MOD002 failed in its automatic fixture
+before business actions: child report ID differed from the shared parent proxy ID.
+The first-failure gate correctly stopped dependent work and later browser resets.
+Read the canonical [RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md).
+Product main/frozen harness **45c47c390** delegates fault control through the existing
+validated live TEST runtime receipt. One SSOT producer binds parent ID/control path;
+source/PID/start/DB/ports/profiles/storage/private ownership checks remain strict.
+All310 harness checks,91 human guards,8 focused methods,lint/workspace/E2E types
+and fresh API/Web builds pass. These do not certify business E2E completion.
+
+After terminal cleanup, the authorized ranked-prize migration was applied only to
+`tfp_photographers_test`; read-only before/after fingerprints across19 tables match
+all old row values and counts. No reset/seed/backup or media/profile deletion ran.
+Finite controller **50220** activates application **591b22703** and reruns148 distinct
+new-build cases: failed moderation1, ranked-winner impacts3, then144 other affected/
+originally unrun cases. Original95 passes remain separate old-app evidence; no new
+183-slot certificate is implied. Current status:
+`/private/tmp/tfp-local-two-lanes-20261214/owner-recovery05/status.json`.
+Use product `bash scripts/pnpm-node20.sh qa:e2e:watch` for actual leaves. Preserve
+all DB/media/profiles/journals, original failures and frozen sources. Focused mutable
+flows are serialized; the canonical full-run maximum of2 safe lanes is unchanged.
+No new recurring monitor, UAT/production change or reset is authorized here.
+The older presentation section below describes the state before this activation.
+
 ## Independent public presentation update — 14 December 2026
 
 Product main `591b22703` adds shared permanent-ID author links, explicit three-rank
