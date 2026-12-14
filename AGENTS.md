@@ -1,5 +1,32 @@
 # Workspace-Wide Agent Notes
 
+
+## Independent public presentation update — 14 December 2026
+
+Product main `591b22703` adds shared permanent-ID author links, explicit three-rank
+contest awards, reused compact winner cards/badges, filename-free image reference
+cards, aligned contest listing rows and shared stronger group headings. Hero
+images fill their frames; existing ratio/size/focal rules remain and JS batches
+resize/load work while skipping unchanged styles. Hero titles retain authored case.
+Read the new section in the canonical
+[SSOT record](tfpphotographers/docs/operations/CODE_CLEANUP_AND_SSOT_2026_12_04.md).
+
+All 1,094 Web, 44 focused API/PostgreSQL/notification, 331 shared, 310 harness and
+91 strict-human guard checks pass, plus lint/workspace/E2E types, Web build and
+scoped Chromium/Firefox layout checks. Actual collection remains 183 Chromium
+blocks. Real separate-port guest navigation confirms immutable author ID to the
+current canonical profile. These scoped checks do not certify a new full human run.
+
+The active local controller remains on frozen harness `68f916957` / app `205d62ddd`;
+its data/media/profiles/journals/reports are preserved. No migration, reset,
+application restart or deployment was applied to that run, UAT or production.
+The additive `20261214170000_contest_prize_winners` migration and new API must be
+activated together after frozen execution closes; the updated human winner and
+public-directory flows still require execution against that new application.
+Do not attribute old-app passes to this application, swap the active source,
+restart a healthy controller or create a new monitor. No queued activation job
+was added. The temporary separate-port visual preview is closed after review.
+
 ## Current native clipboard repair — 14 December 2026
 
 Original actor continuation is terminal **34 passed / 1 failed / 148 unrun**,
