@@ -1,5 +1,33 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Private-file guest 404 repair — 14 December 2026
+
+Original UAT continuation stopped **89 passed / 1 failed / 60 unrun**, zero
+retries/skips. Its first-failure safeguard deliberately held the remaining cases;
+there was no automatic repair job. The failed private-image case opened its parent
+as a guest before publication completed (guest 404 at 15:48:51.476 UTC; parent approval
+event at 15:48:52.989 UTC). Owner visibility during review was mistaken for readiness.
+See the canonical [RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md).
+
+Frozen harness **`ae1e7f5ea`** now requires the exact parent to be APPROVED/PUBLISHED
+through the existing read-only checker before the private upload, then asserts
+rejection leaves that parent unchanged. All original checks, waits and permissions
+remain. Full lint/workspace/E2E types and 295 harness checks pass. Application
+`ad79561a8`, all UAT data/media/profiles/journals and original 89 passes stay intact.
+
+The failed case passes **1/1**, zero retries/skips, including all original assertions
+and the stronger parent-state checks. Controller **6910** verifies the unsafe contest
+reference and exact private workspace download impacts, then remaining cases.
+The already-passing download rerun is additional evidence, never a duplicate slot.
+Pending runtime closure remains explicit. Monitor from the product folder:
+`bash scripts/pnpm-node20.sh qa:e2e:watch`.
+Stable status: `/private/tmp/tfp-architecture-uat-20261213-f5d2/uat/private-file-approval-01/status.json`.
+
+The explicitly requested hourly same-chat job is ACTIVE, ID
+`3b1caa85-1a24-4ec1-8add-1684bf3c6f55`. It avoids overlapping active work, repairs
+confirmed causes without weakening checks or resetting data, and pauses after all
+150 distinct admitted slots plus impacted reruns actually pass. No production change.
+
 ## UAT OTP receipt failure and preserved repair — 13 December 2026
 
 - Original parallel attempt: **6 passed / 1 failed / 143 unrun**, zero retries.

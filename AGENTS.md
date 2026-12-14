@@ -1,5 +1,31 @@
 # Workspace-Wide Agent Notes
 
+## Private-file 404 preserved UAT repair — 14 December 2026
+
+Original receipt-recovery run is terminal **89 passed / 1 failed / 60 unrun**,
+zero retries/skips. The private workspace rejection case opened its parent as a
+guest before public publication completed. Trace guest404 is 15:48:51.476 UTC;
+the parent's approval event is 15:48:52.989. Read canonical RCA before changing
+authorization. Frozen harness `ae1e7f5ea` adds exact read-only APPROVED/PUBLISHED
+parent readiness and an immediate unchanged-parent assertion after rejection.
+All original privacy/byte/status checks remain; lint/types and 295 harness checks pass.
+
+The unchanged failed assertions pass **1/1**, zero retries/skips, on the repaired
+harness. Finite controller **6910** verifies unsafe private contest
+reference and exact workspace download impacts, then unfinished ordinary slots.
+Original 89 passes retain their exact reports once; the already-passing download's
+additional rerun is separate evidence. Actual status:
+`/private/tmp/tfp-architecture-uat-20261213-f5d2/uat/private-file-approval-01/status.json`.
+The canonical watch follows it or its active parallel child. App stays `ad79561a8`;
+no deployment/reset/seed, quota/policy/timeout change or data deletion. Preserve
+all UAT DB/media/profiles/journals, original reports and frozen sources.
+
+The operator now explicitly authorizes an hourly same-chat repair/check heartbeat,
+ID `3b1caa85-1a24-4ec1-8add-1684bf3c6f55`, superseding the older no-monitor note
+for this scope. Avoid overlapping controllers or edits to active frozen source.
+Pause it only after 150 distinct admitted slots and affected reruns actually pass.
+Preparation/startup is not a pass; inspect actual leaves. Production stays untouched.
+
 ## UAT recent-auth receipt recovery — 13 December 2026
 
 Original two-lane attempt is terminal **6 passed / 1 failed / 143 unrun**, zero
