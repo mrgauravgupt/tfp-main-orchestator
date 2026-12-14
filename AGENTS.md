@@ -15,10 +15,16 @@ selectors and adds computed-cover assertions. Exact counts, source checksums,
 delivered collage bytes/hash, full lineage, moderation/public/privacy checks and
 evidence remain unchanged. Both C/F sizing checks,310 harness methods,91 guards,
 E2E types and full lint pass. No application/geometry/JS/policy/timeout change.
-Finite controller **8636** retains11 exact passes and owns failed prerequisite1,
-creator-publishing impact1, then134 remaining cases on preserved data/sessions/
-latest journal. App remains4ca20b735; sourcef02c51801 stays frozen. Status:
-`/private/tmp/tfp-local-two-lanes-20261214/hero-cover-recovery09/status.json`.
+The full failed prerequisite passes1/1 (618862ms), and creator-publishing impact
+passes1/1 (53824ms), zero retries/skips. Thirteen distinct current-app slots now
+pass;134 remain active on preserved data/sessions/latest journal. Original finite
+controller8636 stopped after the actual prerequisite pass because its copied
+discovery retained stale source lines. Fresh actual frozen-source CLI discovery
+validates that exact pass with unchanged strict requirements; no replay occurred.
+Resumed finite controller **15927** owns the134 after source-bound creator closure.
+App remains4ca20b735; sourcef02c51801 stays frozen. Actual status:
+`/private/tmp/tfp-local-two-lanes-20261214/hero-cover-recovery09/status-resume.json`.
+Original validator error/status/log remain preserved; this is not full closure.
 Product `bash scripts/pnpm-node20.sh qa:e2e:watch` follows actual leaves.
 Read the canonical [RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md).
 Preserve every original report/source, DB/media/profile/journal and disabled
