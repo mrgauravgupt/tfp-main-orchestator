@@ -1,5 +1,26 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Fresh shared two-lane local matrix — 14 December 2026
+
+The operator stopped the one-worker local attempt and authorizes another admin-only
+local TEST reset for a performance check. Frozen **205d62ddd**, controller **96989**,
+now runs Chromium, Firefox, mobile Chromium and WebKit sequentially with at most
+two safe business lanes per browser. One shared scheduler owns local/UAT ordering,
+journal isolation, dependency holds and concurrency. No pilot subset is substituted.
+
+The fresh baseline passes 1 admin / 0 business/media/moderation. Services and real UI
+actor setup are active; business outcomes remain pending. Full lint/workspace/E2E
+types, shell syntax and 302 harness checks pass. A setup-only relative-path failure
+executed zero business cases and remains preserved; actual nested config collection
+now passes. Stop-on-first-matrix-failure is enabled to hold later resets on failure.
+
+Run: `/private/tmp/tfp-local-two-lanes-20261214/attempt02`.
+Monitor `tail -f /private/tmp/tfp-local-two-lanes-20261214/attempt02/execution.log`
+or `bash scripts/pnpm-node20.sh qa:e2e:watch` from the product folder. The watch
+shows actual active/max lanes once scheduling starts. Lane timing/max-concurrency
+fields support performance review; the interrupted baseline cannot prove a full
+speedup percentage. UAT/production remain untouched and no recurring job is added.
+
 ## UAT Chromium ordinary complete — 14 December 2026
 
 **150/150 distinct ordinary cases passed**, with **0 failures, retries, skips,

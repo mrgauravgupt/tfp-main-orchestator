@@ -1,5 +1,34 @@
 # Workspace-Wide Agent Notes
 
+## Shared two-lane local performance run — 14 December 2026
+
+The operator stopped local controller 25617 and explicitly permits a fresh local
+admin-only reset to measure two-lane execution. Main now shares one scheduler
+`run-human-parallel.mjs` between local/UAT; the old UAT command delegates to it.
+At most two canonical business children run, one worker each, with disjoint journals
+and the existing independent event-admin jar. Prerequisite content can overlap
+immutable guest documents; opportunity/event catalogues overlap after creator
+setup. Other dependencies stay serial. No subset pilot or unrestricted workers.
+
+Frozen source **205d62ddd**, controller **96989**, runs all four local browser
+profiles sequentially through that same scheduler. Fresh local TEST reset is
+verified 1 admin / 0 business/media/moderation. Real UI actor setup is active; startup
+is not a passing business test. No automatic backup is created. Preserve old reports.
+Actual run root: `/private/tmp/tfp-local-two-lanes-20261214/attempt02`.
+Monitor `tail -f /private/tmp/tfp-local-two-lanes-20261214/attempt02/execution.log`.
+The canonical `qa:e2e:watch` pointer follows setup and then the active lane status,
+including active/maximum lanes and observed concurrency. Each lane retains its
+own source context/evidence/report; the merged parent JSON is diagnostic only.
+
+Initial setup attempt 972f executed zero business cases: the nested coordinator
+config resolved inherited relative paths from scripts/qa. Corrected paths are
+absolute; actual CLI collection is regression-tested. Matrix stop-on-failure is
+enabled for this benchmark so later browser resets do not run after a failure.
+Full lint/types, shell checks and 302 harness checks pass. Keep active source frozen.
+UAT/production data, quotas, MFA, assertions and timeout policies are unchanged.
+The one-worker baseline was interrupted, so no whole-suite speedup is yet proven.
+No new recurring monitor is requested or created.
+
 ## UAT Chromium ordinary verified complete — 14 December 2026
 
 All 150 distinct admitted ordinary cases pass: **150 passed / 0 failed / 0 remaining**,
