@@ -1,6 +1,28 @@
 # Workspace-Wide Agent Notes
 
 
+## Current gallery author hit-target repair — 14 December 2026
+
+MOD002 recovery passes1/1 on frozen45c47c390/app591b22703. Its next winner stage
+stopped0passed/1failed/2unrun: the new duplicate overlay profile link intercepted
+the unchanged native image click for30000ms. This is a product UI defect, separate
+from AI proxy ownership. Both Chromium/Firefox reproduce it in controlled real
+Astro tests before the fix. Product main/frozen source **4ca20b735** removes that
+duplicate link and keeps the canonical footer author link visible on hover/focus.
+No image geometry/JavaScript, normal click assertion, quota or timeout changes.
+All10 browser impacts,1094 Web tests,91 guards,Web lint/E2E types and build pass.
+
+Finite controller **58664** owns preserved-data reruns: the failed contest flow
+and2 other winner impacts, then144 remaining impacted/unrun cases. All147 remain
+pending until actual leaves pass; the earlier MOD002 pass is separate evidence.
+Status: `/private/tmp/tfp-local-two-lanes-20261214/gallery-recovery06/status.json`.
+Product `bash scripts/pnpm-node20.sh qa:e2e:watch` follows this actual owner.
+Read the canonical [RCA](tfpphotographers/docs/operations/HUMAN_E2E_FAILURE_RCA_2026_12_07.md).
+Preserve original95 passes, all failed reports, latest journal, DB/media/profiles
+and frozen sources. The additive migration already preserves19-table old values;
+no replay/reset/seed, new monitor or UAT/production changes. The below owner50220
+entry is historical and must not be restarted; first-failure policy stays intact.
+
 ## Current shared AI transport ownership repair — 14 December 2026
 
 Original clipboard continuation is terminal **95 passed / 1 failed / 87 unrun**
