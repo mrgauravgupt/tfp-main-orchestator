@@ -1,5 +1,34 @@
 # Workspace-Wide Agent Notes
 
+## Shared 90-day cache prepared; UAT recovery active — 15 December 2026
+
+Main AI09290c3, productaeaf702e3 and moderation158d40d implement one configurable
+90-day classification cache owned by the AI gateway. The settings/behavior SSOT
+is the existing [provider guide](tfpphotographers/docs/operations/PROVIDER_PORTS_AND_MODERATION_2026_12_02.md#shared-image-cache--15-december-2026).
+Explicit worker/manual REPORT_RECHECK calls remain fresh; the TFP-specific in-house
+provider endpoint bypasses its older cache. No model/YAML, quota or assertion changes.
+215 AI checks (including isolated PostgreSQL),147 historical-service checks,9 API
+adapter/manual checks,full workspace/E2E types,lint,strict human guard and4 outbox
+contracts pass. One opt-in process/model gate is skipped in each Python suite;
+these are scoped runtime/contracts, not a new human-suite certificate.
+
+The source is merged/pushed but NOT activated: current UAT stays app0516e2b56 /
+AIdiagnostics1608c14 and its frozen recovery86c6572a8. No restart/deploy/reset,media
+or profile deletion,cache-policy switch,new monitor or overlapping actor was run.
+After E2E closes, release the in-house bypass first,app header second,AI API/worker
+last; do not enable the gateway cache ahead of fresh-recheck consumers.
+
+Original full UAT is terminal159passed/2failed of161,zero retries/skips/unrun.
+Owner64787 now runs the two unchanged failures plus PRO016 on the same final
+journal,DB/media and real profiles. Normal UI admin rerun returned200 and restored
+the exact failed contest publicly; that operator recovery is not a business pass.
+The focused run is active with no terminal outcomes at17:09UTC. Read actual leaves
+at `/private/tmp/tfp-uat-phased-20261215/repair03/status.json`; product watch follows
+it. Preserve original159passes and both failure reports. Older waiting/full-active
+notes below are historical. Do not claim either failed slot recovered until its
+actual unchanged rerun passes. Seven delivered-email gates remain BLOCKED.
+
+
 ## Current two-failure UAT follow-up — 15 December 2026
 
 Original full owner67125/coordinator67708 on frozen444ae9553/app0516e2b56 remains

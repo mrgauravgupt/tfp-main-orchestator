@@ -1,5 +1,23 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Shared cache ready in source; preserved UAT reruns still active — 15 December 2026
+
+- Configurable90-day gateway cache is merged/pushed: AI09290c3, productaeaf702e3,
+  moderation158d40d. Existing [provider guide](tfpphotographers/docs/operations/PROVIDER_PORTS_AND_MODERATION_2026_12_02.md#shared-image-cache--15-december-2026)
+  owns configuration,fresh rechecks,cache identity,persistence and coordinated rollout.
+- Validation:215AI,147historical-service,9API/manual and4outbox checks pass;
+  full workspace/E2E types,lint and strict human guard pass. Each Python suite
+  retains one explicit opt-in external/process skip. Human business flows are unchanged.
+- No cache activation or runtime disturbance occurred. UAT remains app0516e2b56 /
+  AI1608c14; release only after frozen E2E cleanup,with provider bypass and app
+  recheck header before enabling the shared gateway cache.
+- Original full UAT is terminal159passed/2failed,zero retries/skips/unrun.
+  Repair03 uses the same final journal,DB/media/profiles and runs those2 plus1impact.
+  Normal UI admin recheck has restored the exact contest; case results remain
+  pending at17:09UTC. Actual status is `/private/tmp/tfp-uat-phased-20261215/repair03/status.json`.
+  Preserve originals; no recovered pass is inferred from operator recovery or static tests.
+
+
 ## Current two-failure UAT follow-up — 15 December 2026
 
 Original full owner67125/coordinator67708 on frozen444ae9553/app0516e2b56 remains
