@@ -1,5 +1,26 @@
 # Workspace-Wide Agent Notes
 
+## Current phased local restart preparation — 15 December 2026
+
+The operator requests fixing the flow first, then one fresh local Chromium TEST
+admin-only reset and the full ordinary Chromium selection. No local DB/storage
+backup, UAT reset, storage deletion, production change or new monitor. Preserve
+all original UAT/local reports. UAT repair02 is now terminal: **2 passed / 3 failed /
+1 interrupted / 20 unrun**; its current catalogue was gracefully interrupted on request.
+
+The candidate stages normal UI creation before exact moderation/media-job readiness
+and full byte/lineage verification, then participant actions. One/two lanes are
+configurable; queued work has the unchanged bounded wait, terminal failures fail,
+and real dependent cases become BLOCKED rather than cascading. Pagination retains
+21 records under one owner, using separate UI-authenticated browser jars for the
+two administrator creation lanes. Mirror readiness requires a live/fresh process receipt;
+transfer ownership waits use the existing API request budget. Read canonical RCA.
+
+Real PostgreSQL 36/36 and final extended 20/20 pass; 315 harness methods, 91 guards and
+focused C/F regressions are recorded privately. A fresh full local runtime is not
+yet claimed. Commit/build/admission must precede the one reset. UAT/prod stay intact.
+GPS remains unresolved manual device proof; no manufactured coordinates or passes.
+
 ## Current preserved UAT repair — 15 December 2026
 
 Original full target run d7370c207 is terminal **149 passed / 19 failed**, zero retries/
