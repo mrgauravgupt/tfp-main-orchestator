@@ -1,5 +1,30 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Current preserved 180-pass repair — 15 December 2026
+
+Original phased run8d4ca75fc is terminal **180 passed / 3 failed / 0 remaining**
+out of183 ordinary Chromium slots, zero retries/skips/interruption. All original
+source-bound reports, TEST DB/media/profiles and journals remain intact.
+
+Product main/frozen source **0e0af2ae4** fixes the optional staging-argument shift
+and makes consumed explicit image rechecks resumable through the existing result
+outbox. Fresh rechecks cannot reuse old decisions; rejection/holds stay protected.
+No migration, new queue, provider/quota/timeout change or business/auth bypass.
+Full build, lint/workspace/E2E types,315 harness checks,91 guards,31 focused API/
+PostgreSQL checks and12 controlled C/F browser outcomes pass. Read canonical RCA.
+
+Finite parent **28687** owns one real headed GPS attempt, then the two failed
+application cases and six additional direct impacts. Actual root:
+`/private/tmp/tfp-local-phased-20261215/repair01`; product
+`bash scripts/pnpm-node20.sh qa:e2e:watch` follows its source-bound ordinary ledger.
+The180 original passes remain retained once; six extra impact reruns are separate
+and do not inflate183. The corrected source has its own new application revision,
+so retained old-app passes are not a full new-build certificate. Browser execution
+is pending/active; no success is inferred from startup. Preserve all new state;
+no reset/seed, revived disabled subject, overlapping owner, deployment or new
+recurring monitor. UAT/production stay untouched. GPS must obtain actual native
+coordinates; an unavailable source remains manual/device proof, never a fake pass.
+
 ## Current phased local Chromium run — 15 December 2026
 
 The new flow is committed/pushed on product main **8d4ca75fc**. Its frozen checkout
