@@ -1,5 +1,32 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## Current preserved UAT repair — 15 December 2026
+
+Original full target run d7370c207 is terminal **149 passed / 19 failed**, zero retries/
+skips/unrun. Main `897abf192` fixes shared collage refresh/byte readiness, hidden
+notification title lookup, contest publication baseline and admin pageshow input
+reset. Explicit console UAT excludes only seven real-delivery journey titles and
+reports them BLOCKED; 249 mapped cases remain intact. Real delivery is a separate
+manual production gate, never console evidence. 314 harness checks, 91 guards,
+1,094 Web tests, full lint/workspace/E2E types and focused C/F regressions pass.
+
+UAT release `20261215T020313Z-897abf19` is deployed and standard stack verification
+passes. No reset/seed or R2/B2 deletion; same profiles/journal/data retained.
+Finite parent **71162** owns 26 failed/direct-impact checks on frozen `897abf192`. Original
+repair01 had a malformed private selection regex and executed zero cases; it is
+preserved. Repair02 validates regex before launching. Actual status:
+`/private/tmp/tfp-uat-fresh-20261214/repair02/status.json`.
+Use product `bash scripts/pnpm-node20.sh qa:e2e:watch`; actual leaves own counts.
+maxFailures=0, retries=0 and one worker; no new recurring monitor or overlapping owner.
+
+The operator approved the test-browser OS location permission; Computer verified
+Google Chrome for Testing Location Services ON. The unchanged actual GPS rerun
+still fails 1/1 with Select manually. This remains unresolved device/provider proof,
+never a manufactured pass. The user permits manual verification if automation
+cannot obtain real coordinates. The remaining queue continues. Preserve original
+149 passes/source-specific reports; they are not a full newer-app certificate.
+See the canonical RCA/runbook for evidence and runtime boundaries.
+
 ## Current fresh UAT execution — 14 December 2026
 
 The operator explicitly authorizes one new UAT-only admin reset and full Chromium
