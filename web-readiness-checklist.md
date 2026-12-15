@@ -2,7 +2,7 @@
 
 ## Current preserved UAT full-run repair — 15 December 2026
 
-Product main/frozen harness **0516e2b56** fixes an image-result receipt write that
+Application **0516e2b56** fixes an image-result receipt write that
 invalidated the outbox lease, reproduced by a real PostgreSQL completion failure.
 Receipt compare-and-set now preserves the claim timestamp; new rechecks, rejection,
 holds and transaction rollback remain strict. All103 original image results needed
@@ -19,7 +19,13 @@ context, exact selection and actual child receipts own status; independent cases
 continue with maxFailures0/retries0 while actual readiness dependencies are BLOCKED.
 No private success-only prerequisite gate or report/count mismatch is reused.
 
-Repair root is `/private/tmp/tfp-uat-phased-20261215/repair01`; use product
+The first repaired parent authenticated all62 profiles but collected zero cases
+because an unset grep became a literal undefined CLI argument. Harness
+**444ae9553** defaults unscoped discovery to `.*`; its actual CLI regression now
+exercises the no-grep path. App/packages/human-spec bytes are unchanged. Reuse
+those62 proven real UI profiles and preserve the zero-case setup failure.
+
+Repair root is `/private/tmp/tfp-uat-phased-20261215/repair02`; use product
 `bash scripts/pnpm-node20.sh qa:e2e:watch` and inspect its current actual phase.
 All161 console-admitted ordinary cases are requested again on preserved UAT data;
 seven real delivered-email cases remain explicitly BLOCKED and never passes.
