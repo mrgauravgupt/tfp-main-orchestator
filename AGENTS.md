@@ -1,5 +1,36 @@
 # Workspace-Wide Agent Notes
 
+## Current two-failure UAT follow-up — 15 December 2026
+
+Original full owner67125/coordinator67708 on frozen444ae9553/app0516e2b56 remains
+active with maxFailures0. Preserve every actual leaf, DB/media/profile and journal;
+no source swap, reset or overlapping actor stack. DAT004's exact banner request
+failed at the external provider (gateway502, retryablefalse), leaving its contest
+AI_PENDING; the same stored-image read-only probe now classifies successfully.
+MOD003 later fails with PrismaClientInitializationError; historical connection
+cause is unproven. Current capacity and connectivity do not establish its cause.
+
+Main/frozen harness86c6572a8 isolates UAT checkpoint DB forwarding on the existing
+supervised per-child SSH process and retains bounded Prisma errorCode diagnostics.
+319 harness checks,39 runner/checkpoint checks,lint/E2E types and the unchanged
+strict-human guard pass. AI main1608c14 adds safe upstream status logs only;67
+provider/transport/worker checks and Ruff pass. Neither change alters decisions,
+retry classifications, quotas, timeouts or ordinary test assertions. Read the RCA.
+
+Finite waiting owner64787 at `/private/tmp/tfp-uat-phased-20261215/repair03/run.py`
+waits for the complete original161 outcomes and owned-process cleanup, then deploys
+only validated AI diagnostics, uses the exact normal admin rerun control, and runs
+DAT004/MOD003 plus PRO016 as a separate impact. Actual CLI collection verifies3.
+It copies the latest final journal only after closure; keeps saved profiles and all
+original reports; and fails closed if sources/target/state change. It does not start
+actors while waiting. Provider-recovery failure remains BLOCKED while independent
+checks run. No new recurring monitor or extra reset. Main watch still follows the
+healthy original queue until this finite follow-up starts; then it follows the
+focused report. Queued work is not a passing rerun or full-source certificate.
+
+The active moderation path has no90-day decision-cache expiry. Same-image-key
+reuse and fresh explicit REPORT_RECHECK are separate; no90-day cache was introduced.
+
 ## Current preserved UAT full-run repair — 15 December 2026
 
 Application **0516e2b56** fixes an image-result receipt write that
