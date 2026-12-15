@@ -1,29 +1,31 @@
 # Workspace-Wide Agent Notes
 
-## Current preserved 180-pass repair — 15 December 2026
+## Preserved 180-pass repair verified complete — 15 December 2026
 
-Original phased run8d4ca75fc is terminal **180 passed / 3 failed / 0 remaining**
-out of183 ordinary Chromium slots, zero retries/skips/interruption. All original
-source-bound reports, TEST DB/media/profiles and journals remain intact.
+**183 distinct ordinary Chromium slots pass: 180 retained + 3 recovered**, with
+zero retries/skips/interruption. Seven additional distinct impacts pass separately;
+PRO016/017 also pass2/2 through the default headless launcher with the owning spec
+selecting a visible browser. Actual native GPS/map/save/reload/persistence passes;
+manual GPS verification is not required on this local setup. Other devices and
+providers still require their own proof. Original180/3 reports remain immutable.
 
-Product main/frozen source **0e0af2ae4** fixes the optional staging-argument shift
-and makes consumed explicit image rechecks resumable through the existing result
-outbox. Fresh rechecks cannot reuse old decisions; rejection/holds stay protected.
-No migration, new queue, provider/quota/timeout change or business/auth bypass.
-Full build, lint/workspace/E2E types,315 harness checks,91 guards,31 focused API/
-PostgreSQL checks and12 controlled C/F browser outcomes pass. Read canonical RCA.
+Application **0e0af2ae4** fixes the staging optional-argument shift and records an
+exact consumed-image decision receipt in the existing result outbox transaction.
+Worker retries resume that decision; new rechecks still require fresh inference,
+and rejection/holds remain enforced. The transient PrismaP1001 origin is unproven.
+Harness **76f5474a0** owns native visible-browser mode without changing assertions.
+Full build/lint/types,316 harness checks,91 guards,31 focused API/PostgreSQL checks,
+12 C/F readiness outcomes and the native-mode contracts pass. Read canonical RCA.
 
-Finite parent **28687** owns one real headed GPS attempt, then the two failed
-application cases and six additional direct impacts. Actual root:
-`/private/tmp/tfp-local-phased-20261215/repair01`; product
-`bash scripts/pnpm-node20.sh qa:e2e:watch` follows its source-bound ordinary ledger.
-The180 original passes remain retained once; six extra impact reruns are separate
-and do not inflate183. The corrected source has its own new application revision,
-so retained old-app passes are not a full new-build certificate. Browser execution
-is pending/active; no success is inferred from startup. Preserve all new state;
-no reset/seed, revived disabled subject, overlapping owner, deployment or new
-recurring monitor. UAT/production stay untouched. GPS must obtain actual native
-coordinates; an unavailable source remains manual/device proof, never a fake pass.
+Independent closure revalidates every exact selected identity and source-bound
+report: `/private/tmp/tfp-local-phased-20261215/repair01/verified-closure.json`.
+Canonical watch follows its terminal `verified-status.json`. Controllers28687 and
+57547 and owned runtime listeners have exited; no new monitor or queued job remains.
+This is preserved continuation across source versions, not a full new-source replay
+or UAT/production certificate. Preserve DB/media/profiles/latest journal and all
+original evidence/frozen checkouts. No reset/seed, migration, authentication bypass,
+weakened assertion/timeout/quota, deployment or UAT/production change occurred.
+Older active-status and unresolved local GPS notes below are historical.
 
 ## Current phased local Chromium run — 15 December 2026
 
