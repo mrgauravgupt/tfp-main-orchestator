@@ -1,25 +1,35 @@
 # Workspace-Wide Agent Notes
 
-## Current phased local restart preparation — 15 December 2026
+## Current phased local Chromium run — 15 December 2026
 
-The operator requests fixing the flow first, then one fresh local Chromium TEST
-admin-only reset and the full ordinary Chromium selection. No local DB/storage
-backup, UAT reset, storage deletion, production change or new monitor. Preserve
-all original UAT/local reports. UAT repair02 is now terminal: **2 passed / 3 failed /
-1 interrupted / 20 unrun**; its current catalogue was gracefully interrupted on request.
+The new flow is committed/pushed on product main **8d4ca75fc**. Its frozen checkout
+is `/Users/hexa/.codex/worktrees/tfp-local-phased-20261215/tfpphotographers`;
+full packages/API/Web build, lint/workspace/E2E types, **315 harness checks**,
+**91 strict-human guards**, real PostgreSQL 36/36 (extended pipeline/lock suite
+20/20), 10 controlled C/F browser outcomes and 11 actor contracts pass.
+These are scoped checks, not full business-suite success.
 
-The candidate stages normal UI creation before exact moderation/media-job readiness
-and full byte/lineage verification, then participant actions. One/two lanes are
-configurable; queued work has the unchanged bounded wait, terminal failures fail,
-and real dependent cases become BLOCKED rather than cascading. Pagination retains
-21 records under one owner, using separate UI-authenticated browser jars for the
-two administrator creation lanes. Mirror readiness requires a live/fresh process receipt;
-transfer ownership waits use the existing API request budget. Read canonical RCA.
+Finite parent **45089** runs **all 183 ordinary Chromium slots**, zero retries,
+maxFailures=0 and two bounded lanes. The one authorized local TEST reset passed
+at **03:19:47.894 UTC**: **1 admin / 0 business / 0 media / 0 moderation**. No local
+DB/storage backup or media deletion. Fresh members/profiles are now created and
+authenticated through normal visible signup/onboarding/OTP/MFA; 69 real browser
+profiles are planned. Actor count is determined by coverage, not limited to six.
 
-Real PostgreSQL 36/36 and final extended 20/20 pass; 315 harness methods, 91 guards and
-focused C/F regressions are recorded privately. A fresh full local runtime is not
-yet claimed. Commit/build/admission must precede the one reset. UAT/prod stay intact.
-GPS remains unresolved manual device proof; no manufactured coordinates or passes.
+Creation submissions drain before exact owner-bound moderation/media readiness,
+original byte/lineage/privacy checks and participant actions. The two admin creation
+lanes reuse separately UI-authenticated jars, while pagination retains 21 records
+under one owner. Queued work has the unchanged bounded wait; terminal failures
+fail, and actual dependent slots become BLOCKED rather than cascading. Independent
+cases continue. No business seed, forced approval, injected auth or weakened checks.
+
+Actual run root: `/private/tmp/tfp-local-phased-20261215`. Product
+`bash scripts/pnpm-node20.sh qa:e2e:watch` follows setup, then the canonical parallel
+child and its actual leaves. Preserve the new DB/media/profiles/journal and every
+original failure/report; no second reset or overlapping owner. No new recurring
+monitor. UAT/prod stay untouched. UAT repair02 is terminal **2 passed / 3 failed /
+1 interrupted / 20 unrun**; older active notes below are historical. Actual native
+GPS remains an unresolved manual/device gate, never manufactured coordinates/pass.
 
 ## Current preserved UAT repair — 15 December 2026
 
