@@ -1,5 +1,34 @@
 # Workspace-Wide Agent Notes
 
+## Current preserved UAT full-run repair — 15 December 2026
+
+Product main/frozen harness **0516e2b56** fixes an image-result receipt write that
+invalidated the outbox lease, reproduced by a real PostgreSQL completion failure.
+Receipt compare-and-set now preserves the claim timestamp; new rechecks, rejection,
+holds and transaction rollback remain strict. All103 original image results needed
+a five-minute stale reclaim. Existing ignored UAT media settings now use batch10 /
+poll1second instead of batch1 / poll10seconds; rendering stays serial and quotas,
+leases, retries, source bytes and deadlines are unchanged. See canonical RCA.
+
+The original prerequisite report is terminal0passed/1failed with160 unrun, not
+160 failures. Preserve `/private/tmp/tfp-uat-phased-20261215/report` and its original
+journal/profiles/media. No second reset or storage deletion. The new canonical
+full UAT launcher authenticates the entire selected roster through visible OTP/MFA,
+then uses the shared two-lane scheduler with one worker per child. Fresh source-bound
+context, exact selection and actual child receipts own status; independent cases
+continue with maxFailures0/retries0 while actual readiness dependencies are BLOCKED.
+No private success-only prerequisite gate or report/count mismatch is reused.
+
+Repair root is `/private/tmp/tfp-uat-phased-20261215/repair01`; use product
+`bash scripts/pnpm-node20.sh qa:e2e:watch` and inspect its current actual phase.
+All161 console-admitted ordinary cases are requested again on preserved UAT data;
+seven real delivered-email cases remain explicitly BLOCKED and never passes.
+Preparation/static checks are not passing human journeys. Full lint/workspace/E2E
+types,316 harness methods,91 guards,31 focused API/PostgreSQL checks and fresh UAT
+CLI positive/negative checks pass. Local/production data and original evidence stay
+untouched. No new monitor or automatic reset is authorized. Earlier UAT active
+notes below are historical. Runtime completion must be read from actual leaves.
+
 ## Preserved 180-pass repair verified complete — 15 December 2026
 
 **183 distinct ordinary Chromium slots pass: 180 retained + 3 recovered**, with
