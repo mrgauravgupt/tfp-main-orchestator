@@ -392,7 +392,8 @@ progress. Invalid and unproven allegations remain outside implementation scope.
 | B1 | Source fixes committed and pushed; human-runtime verification pending | Configuration, literal env/SSH target, private deployment staging, migration argv/grants, QA file containment/streaming, proxy/body/transfer bounds, test headers, dotted routes/HEAD and parser encapsulation. Focused and broad checks below. Actual preserved-state human journeys remain pending. |
 | B2 | Source fixes committed; human-runtime verification pending | Dedicated-session cancellation, conditional retirement/worklist, atomic moderation writes, versioned fingerprints, additive winner index and fenced media/privacy jobs. Isolated PostgreSQL, complete collage, workspace lint/types and consumer checks pass. |
 | B3 | Source fixes committed and pushed; human-runtime verification pending | Server pagination/cursor selection, per-entity evidence/owner counts, bounded bulk work, overlay fencing, API error/cache policy, dependency states and shared interaction lifecycles. Evidence below. |
-| B4–B9 | Pending | Continue in dependency order with the existing owners and acceptance criteria above. |
+| B4 | Source fixes committed and pushed; linguistic/device and human-runtime proof pending | Independent native market/cache identity, market currency, truthful timezone omission, shared routing, semantic poster text and build-enforced fallback declarations. Evidence below. |
+| B5–B9 | Pending | Continue in dependency order with the existing owners and acceptance criteria above. |
 
 ### B1 evidence
 
@@ -443,6 +444,17 @@ B3 product commits: `50a73a113`, `180fb9f66`, `63df83692`, `c5c2319c2`,
 017/023/024/028 and API-001/004/005/007/012. External callers of the previously
 unbounded derived-report endpoint must adopt its explicit cursor response;
 the owning Web consumer is updated in the same commit.
+
+### B4 evidence
+
+- All **95** language catalogs and **5** regional overrides pass value/key/placeholder validation. The existing six empty keys have an explicit English fallback policy; reviewed translations still take precedence. Build and existing CI consume the same policy. Mutation fixtures reject undeclared empty text, mismatched placeholders and markup in the new semantic referral keys while allowing ordinary comparison text.
+- I18n: **155/155** tests pass, including simultaneous IN/US cache identities and unchanged canonical legal copy. The full native suite passed **829/829** before the final mode-label refinement; its affected repository mapper selection then passes **37/37**, including virtual-only/hybrid German labels. Workspace types and lint pass (0 Web errors/warnings, 53 existing hints).
+- The ten referral HTML text sinks now use template-owned text, breaks and accent spans. Compatible keys were added to all catalogs; legacy keys remain. Confirmed Amharic referral corruption and four shared poster headings were corrected mechanically; its wrong organization-name sentence explicitly falls back to English. Corrupt footer tokens in Punjabi/Sesotho/Swahili/Xhosa are repaired. Bengali wording is preserved pending competent linguistic review; no translation-quality certificate is claimed.
+- **10/10** focused browser checks pass, including actual Astro poster rendering, adversarial text escaping, image/font transfers, print bounds and nine representative locales; shared route/lifecycle checks include Chromium/Firefox. A4 screenshots in `test-results/reports/diagnostic-review/referral-poster/semantic-text-oQfcDy/` were visually inspected for English, German, Amharic, Bengali and Arabic across the successive corrected renders. RTL collage position, long-copy wrapping and the clipped footer were repaired in shared print CSS. Original failed diagnostic renders remain preserved.
+- Full Web unit suite passes **1,270/1,270** across 159 files; Web build passes. Native selected market controls new currency defaults without rewriting authored currencies; unavailable device timezone is omitted. Canonical English legal metadata/text remain unchanged. These are scoped render/unit checks, not authenticated human journeys or physical native-device evidence. No application data, media, session, runtime, deployment or monitor was changed.
+
+B4 product commits: `55a6880d0` and `ef6a3c6e5`. Supported scopes: XREP-001,
+WEB-030/031, MOB-009 and PKG-002/003, with the linguistic-review limitation above.
 
 ### Runtime and compatibility notes
 
