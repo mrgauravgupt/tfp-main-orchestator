@@ -390,7 +390,8 @@ progress. Invalid and unproven allegations remain outside implementation scope.
 | Batch | Implementation status | Validation and remaining proof |
 | --- | --- | --- |
 | B1 | Source fixes committed and pushed; human-runtime verification pending | Configuration, literal env/SSH target, private deployment staging, migration argv/grants, QA file containment/streaming, proxy/body/transfer bounds, test headers, dotted routes/HEAD and parser encapsulation. Focused and broad checks below. Actual preserved-state human journeys remain pending. |
-| B2–B9 | Pending | Continue in dependency order with the existing owners and acceptance criteria above. |
+| B2 | Source fixes committed; human-runtime verification pending | Dedicated-session cancellation, conditional retirement/worklist, atomic moderation writes, versioned fingerprints, additive winner index and fenced media/privacy jobs. Isolated PostgreSQL, complete collage, workspace lint/types and consumer checks pass. |
+| B3–B9 | Pending | Continue in dependency order with the existing owners and acceptance criteria above. |
 
 ### B1 evidence
 
@@ -409,6 +410,21 @@ and harness integration). AI `12ccd5b`, collage `3eeea3c`, historical service
 `7133fda`. These cover the B1 portions of WEB-001/002/003/007/008/012/013/014/029,
 API-018, PKG-001/004/007/012, ROOT-001/002/004 and AICOL-001/002. They are source
 and scoped-test evidence; no full business-suite or deployed-source claim follows.
+
+### B2 evidence
+
+- Database package: **24/24** tests, including real PostgreSQL work beyond five seconds, backend termination/abort, lock reacquisition and cleanup failure. The migration-CLI Node test passes **1/1** after moving it outside Vitest's discovery tree; the broad database suite now executes without the incompatible runner collision.
+- API: **77/77** focused checks pass across seven files. Real PostgreSQL proves moderation write rollback at the second and third statements, successful coupled writes and stable same-timestamp selection. Cleanup tests preserve conditional retirement, durable worklists and guarded deletion; existing PostgreSQL source-reference/evidence-hold barriers pass.
+- New fingerprints use the existing private salt and an explicit `v2:` namespace. Existing opaque correlations remain readable; old records are not rewritten and cross-epoch linkage is not inferred.
+- The additive ContestPrize winner index was applied only to the task's isolated database (now **18** migrations). A synthetic 20,000-row lookup changed from sequential scan (~1.17 ms) to index scan (~0.03 ms); this is a controlled query-plan check, not a production latency certificate. Old application rows/databases remain untouched.
+- Collage: **153/153** checks, zero skips, including real PostgreSQL stale/expired claims, terminal-erasure rollback and delayed private analysis writes. Exact private write intents extend the existing durable erasure worklist; a retry deletes bytes arriving after retirement before reporting completion. Existing public byte/hold/lineage checks remain enforced.
+- Full workspace typecheck and lint pass; worker test schemas match migrations. Lint first caught a service-layer runtime database import; the lock wrapper was moved to background orchestration and the complete lint/API checks rerun successfully. No deployment, reset, seed or new monitor occurred.
+
+B2 product commits: `1a46db6f3` (sessions/index/runner ownership), `818c3c95e`
+(moderation atomicity/fingerprint), `ec9a87493` (retirement and cleanup orchestration).
+Collage: `291d9ba`. These implement API-002/008, PKG-008 and AICOL-003's supported
+scope. The existing void queue interface remains unchanged; no stale-claim result
+was added without a consumer contract.
 
 ### Runtime and compatibility notes
 
