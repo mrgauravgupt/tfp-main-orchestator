@@ -394,7 +394,9 @@ progress. Invalid and unproven allegations remain outside implementation scope.
 | B3 | Source fixes committed and pushed; human-runtime verification pending | Server pagination/cursor selection, per-entity evidence/owner counts, bounded bulk work, overlay fencing, API error/cache policy, dependency states and shared interaction lifecycles. Evidence below. |
 | B4 | Source fixes committed and pushed; linguistic/device and human-runtime proof pending | Independent native market/cache identity, market currency, truthful timezone omission, shared routing, semantic poster text and build-enforced fallback declarations. Evidence below. |
 | B5 | Source fixes committed and pushed; historical baseline failures and human-runtime proof remain | Typed receipt/discriminator contracts, quote-aware SQL extraction, 28 shared policy vectors, strict custom configuration, source-aware text signals and terminal invalid-result recovery. Evidence below. |
-| B6–B9 | Pending | Continue in dependency order with the existing owners and acceptance criteria above. |
+| B6 | Source fixes committed and pushed. Native device and signed artifact verification remain open. | Mobile behavior, API lifecycle filtering, Expo release configuration, and existing guest browse journeys. See evidence below. |
+| B7 | In progress | Adapter reliability, bounded caches, and collage geometry. |
+| B8–B9 | Pending | Continue with the owners and acceptance criteria above. |
 
 ### B1 evidence
 
@@ -471,6 +473,17 @@ WEB-030/031, MOB-009 and PKG-002/003, with the linguistic-review limitation abov
 B5 commits: product `fbc0fb968`, gateway `cf31c8d`, historical service `d5ee408`,
 collage `f0b3add`. Supported scopes: API-003/009/010/014, ROOT-003/005,
 PKG-005/006, MOD-001 and AICOL-006/007.
+
+### B6 evidence
+
+- Mobile **851/851**, i18n **155/155**, and isolated API HTTP/PostgreSQL **11/11** pass. The query applies lifecycle filters before counting and paging. Contest creation accepts omitted optional copy and preserves existing bounds, admin permissions and MFA. Interaction checks cover selected-counterpart chat, guest return targets, Button hook order, dropdown state and notification refresh over real loopback HTTP.
+- Unknown cold-start upload attempts are held while live attempts remain owned by their originating process. Drafts are scoped to actor and API origin. Old unscoped draft bytes are retained without assigning them to an unverified origin. Account deletion clears the applicable owner scope and fences a late write. Existing stored profile rate fields are preserved by partial updates.
+- The maintained Expo mods compile into isolated copies of both native projects and set shared version fields, Android permission scope and iOS APNs build settings. The actual Android Gradle signing task rejects an absent store identity. Signing authority and device checks remain open. The existing debug signing recipe for human E2E is separate from store release signing.
+- A live Expo check first caught an i18n import that Metro could not resolve. The revised package builds, Expo web exports, and Chromium renders the login and collaboration aliases at 390×844, with screenshots visually reviewed and zero failed asset responses or uncaught page errors. Evidence is under `test-results/reports/diagnostic-review/native-b6-IBqUYX/`. The three existing native browse scenarios now exercise the visible guest chat gate and back navigation. Native deployment and human device execution remain open.
+- Workspace typecheck, lint, browser E2E typecheck, 91 Web guard checks and the native guard pass. The native registry retains its 82 cases. Existing databases, media, profiles and reports were preserved.
+
+B6 product commits: `3752183e8`, `bb89eda0e`, and `eb8c2af02`. Supported scopes:
+MOB-001–008, MOB-010/011/015/018, plus the B4 Metro adapter correction.
 
 ### Runtime and compatibility notes
 
