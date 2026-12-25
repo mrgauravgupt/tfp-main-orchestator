@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 
+_SERVICE_LOADER_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+source "$_SERVICE_LOADER_ROOT/tfpphotographers/scripts/env/load-deployment-target.sh"
+
 canonical_service_env() {
   case "${1:-}" in
     local|development|uat|production)
@@ -46,29 +49,10 @@ source_env_file_if_present() {
   local env_file="$1"
   [[ -f "$env_file" ]] || return 0
 
-  local line key value
-  while IFS= read -r line || [[ -n "$line" ]]; do
-    line="${line#"${line%%[![:space:]]*}"}"
-    line="${line%"${line##*[![:space:]]}"}"
-    [[ -z "$line" || "${line:0:1}" == "#" ]] && continue
-    [[ "$line" == export\ * ]] && line="${line#export }"
-    [[ "$line" == *=* ]] || continue
-
-    key="${line%%=*}"
-    value="${line#*=}"
-    key="${key%"${key##*[![:space:]]}"}"
-    [[ "$key" =~ ^[A-Za-z_][A-Za-z0-9_]*$ ]] || continue
-
-    if [[ "${#value}" -ge 2 ]]; then
-      if [[ "${value:0:1}" == '"' && "${value: -1}" == '"' ]]; then
-        value="${value:1:${#value}-2}"
-      elif [[ "${value:0:1}" == "'" && "${value: -1}" == "'" ]]; then
-        value="${value:1:${#value}-2}"
-      fi
-    fi
-    [[ "$value" == *'${'* ]] && continue
-    export "$key=$value"
-  done < "$env_file"
+  local assignments
+  assignments="$(bash "$_SERVICE_LOADER_ROOT/tfpphotographers/scripts/run-node20.sh" \
+    "$_SERVICE_LOADER_ROOT/tfpphotographers/scripts/env/parse-env-file.mjs" --shell "$env_file")" || return 1
+  eval "$assignments"
 }
 
 load_service_deploy_env() {
@@ -83,7 +67,7 @@ load_service_deploy_env() {
   if [[ -n "${TFP_ENV_FILE:-}" ]]; then
     [[ -f "$tfp_env_file" ]] || { echo 'The configured service environment file is missing.' >&2; return 1; }
     unset TFP_ENV_TARGET
-    source_env_file_if_present "$tfp_env_file"
+    source_env_file_if_present "$tfp_env_file" || return 1
     if [[ "$deploy_env" == "uat" || "$deploy_env" == "production" ]]; then
       [[ "${TFP_ENV_TARGET:-}" == "$deploy_env" ]] || { echo 'An explicit service environment file must declare its matching TFP_ENV_TARGET.' >&2; return 1; }
     fi
@@ -97,8 +81,8 @@ load_service_deploy_env() {
     eval "$assignments"
   fi
   local canonical_database="${DATABASE_URL:-}"
-  source_env_file_if_present "$root_dir/.env.deploy.local"
-  source_env_file_if_present "$root_dir/.env.deploy.${deploy_env}.local"
+  source_env_file_if_present "$root_dir/.env.deploy.local" || return 1
+  source_env_file_if_present "$root_dir/.env.deploy.${deploy_env}.local" || return 1
 
   if [[ -n "${DEPLOY_DATABASE_HOST_OVERRIDE:-}" ]]; then
     local database_port_override="${DEPLOY_DATABASE_PORT_OVERRIDE:-5432}"
@@ -127,14 +111,9 @@ try {
 JS
   )" || return 1
 
-  if [[ "$deploy_env" == "uat" ]]; then
-    export DEPLOY_HOST="${DEPLOY_HOST:-${OCI_UAT_HOST:-161.118.161.98}}"
-    export DEPLOY_USER="${DEPLOY_USER:-${OCI_UAT_USER:-ubuntu}}"
-  else
-    export DEPLOY_HOST="${DEPLOY_HOST:-}"
-    export DEPLOY_USER="${DEPLOY_USER:-tfpdeploy}"
+  if [[ "$deploy_env" == "uat" || "$deploy_env" == "production" ]]; then
+    load_deployment_target "$deploy_env" "$root_dir" || return 1
   fi
-  export DEPLOY_PORT="${DEPLOY_PORT:-22}"
 
   export TFP_ENV_TARGET="$deploy_env"
   export TFP_DATABASE_URL="$DATABASE_URL"

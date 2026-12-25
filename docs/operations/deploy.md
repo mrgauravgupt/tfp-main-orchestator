@@ -36,23 +36,31 @@ Cloudflare Access and the outbound-only tunnel.
 
 ## Deployment entrypoints
 
-From the orchestrator root, a deliberately fresh full-stack UAT deployment is:
+From the orchestrator root, a routine full-stack UAT deployment is:
 
 ```bash
 bash scripts/oci/deploy-all-uat.sh
 ```
 
-This bootstrap resets the disposable UAT database and runtime directories. It
-must be used only when a fresh UAT is intended. It transfers minimal committed
-runtime sources and explicitly excludes folder-moderation images and reports.
+The default preserves the existing UAT database and host. The separate
+`OCI_UAT_BOOTSTRAP_HOST=true` opt-in recreates UAT databases and must be used only
+when that destructive operation is explicitly authorized. Releases transfer
+committed runtime sources and exclude folder-moderation images and reports.
+
+Host/user/port come from the ignored orchestrator `.env.deploy.uat.local`
+(`DEPLOY_HOST`, `DEPLOY_USER`, `DEPLOY_PORT`). Production has a separate
+`.env.deploy.production.local`. The shared product resolver rejects missing or
+conflicting destinations before SSH. Generic shell overrides additionally need
+`TFP_DEPLOY_TARGET=uat` or `production`; UAT-specific aliases must agree with the
+binding. Operator overlays are parsed literally, never executed as shell code.
+Account-administration credentials are removed locally before application env
+transfer. Private temporary staging is cleaned on success and failure.
 
 For an ordinary application-only release that preserves the active database and
 services:
 
 ```bash
 cd tfpphotographers
-UAT_DEPLOY_HOST=161.118.161.98 \
-UAT_DEPLOY_USER=ubuntu \
 UAT_REQUIRE_CLOUDFLARED=true \
 UAT_DELETE_JSON_REPORTS=false \
   bash scripts/deploy/deploy-main-uat.sh
@@ -60,7 +68,7 @@ UAT_DELETE_JSON_REPORTS=false \
 
 The main application owns its service-local deployment implementation under
 `scripts/deploy/deploy-main-uat.sh`; the orchestrator passes the explicit OCI
-host and user.
+host, user and port through the same validated binding.
 
 Deploy only the stateless AI inference service:
 

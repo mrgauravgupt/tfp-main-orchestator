@@ -13,6 +13,23 @@ spec.loader.exec_module(worker_env)
 
 
 class DatabaseBindings(unittest.TestCase):
+    def test_preparation_and_shell_loader_share_literal_env_semantics(self):
+        import json
+        import subprocess
+        root = Path(__file__).resolve().parents[3]
+        with tempfile.TemporaryDirectory(prefix="tfp-env-literals-") as directory:
+            env_file = Path(directory) / "synthetic.env"
+            env_file.write_text("export A = 'apostrophe $variable `literal` $(literal) \\\\ tail'\n"
+                                'B="${placeholder}"\nC=\nD=  padded value  \ninvalid-key=ignored\n')
+            expected = {"A": "apostrophe $variable `literal` $(literal) \\\\ tail",
+                        "B": "${placeholder}", "C": "", "D": "padded value"}
+            self.assertEqual(worker_env.read_env(env_file), expected)
+            child = subprocess.run(["bash", "-c", 'source "$1/scripts/deploy/load-service-env.sh"; '
+                                    'source_env_file_if_present "$2"; python3 -c '
+                                    "'import os,json; print(json.dumps({k:os.environ[k] for k in [\"A\",\"B\",\"C\",\"D\"]}))'",
+                                    "fixture", str(root), str(env_file)], capture_output=True, text=True, check=True)
+            self.assertEqual(json.loads(child.stdout), expected)
+
     def test_selected_image_provider_matches_its_registered_preprocessing(self):
         for provider, size in [("openrouter", "600"), ("moderation_v2", "1024")]:
             values = {"TFP_AI_IMAGE_PROVIDER": provider, "TFP_AI_IMAGE_MAX_SIDE": size}
@@ -49,9 +66,10 @@ class DatabaseBindings(unittest.TestCase):
             (fixture / "scripts").symlink_to(root / "scripts", target_is_directory=True)
             scripts = fixture / "tfpphotographers/scripts"
             (scripts / "env").mkdir(parents=True)
-            for name in ("resolve-env.mjs", "env-resolver.mjs", "database-target.mjs"):
+            for name in ("resolve-env.mjs", "env-resolver.mjs", "env-file.mjs", "database-target.mjs", "parse-env-file.mjs", "load-deployment-target.sh", "deployment-target.mjs"):
                 (scripts / "env" / name).write_text((root / "tfpphotographers/scripts/env" / name).read_text())
             (scripts / "run-node20.sh").write_text(f'#!/bin/bash\nexec bash "{root}/tfpphotographers/scripts/run-node20.sh" "$@"\n')
+            (fixture / ".env.deploy.uat.local").write_text("DEPLOY_HOST=uat.example.test\nDEPLOY_USER=operator\n")
             (fixture / "tfpphotographers/.env.uat").write_text("DATABASE_URL=postgres://app:fixture@uat-db.internal:6432/uat_data\n")
             previous = {key: os.environ.get(key) for key in ("DATABASE_URL", "TFP_DATABASE_URL", "TFP_ENV_FILE", "DEPLOY_DATABASE_HOST_OVERRIDE")}
             try:
@@ -69,7 +87,7 @@ class DatabaseBindings(unittest.TestCase):
                 (fixture / ".env.deploy.uat.local").write_text("DATABASE_URL=postgres://prod-host/production_data\nTFP_DATABASE_URL=postgres://prod-host/production_data\n")
                 with self.assertRaisesRegex(ValueError, "canonical UAT application environment"):
                     worker_env.load_app_values(fixture)
-                (fixture / ".env.deploy.uat.local").unlink()
+                (fixture / ".env.deploy.uat.local").write_text("DEPLOY_HOST=uat.example.test\nDEPLOY_USER=operator\n")
                 explicit = fixture / "operator.env"
                 explicit.write_text("TFP_ENV_TARGET=production\nDATABASE_URL=postgres://host/app\n")
                 os.environ["TFP_ENV_FILE"] = str(explicit)

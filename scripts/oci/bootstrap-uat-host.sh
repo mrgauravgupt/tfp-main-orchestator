@@ -2,9 +2,8 @@
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
-DEPLOY_HOST="${OCI_UAT_HOST:-161.118.161.98}"
-DEPLOY_USER="${OCI_UAT_USER:-ubuntu}"
-DEPLOY_PORT="${OCI_UAT_PORT:-22}"
+source "$ROOT_DIR/tfpphotographers/scripts/env/load-deployment-target.sh"
+load_deployment_target uat "$ROOT_DIR" || exit 1
 SSH_OPTS=(-p "$DEPLOY_PORT" -o StrictHostKeyChecking=accept-new)
 APP_ENV="$ROOT_DIR/tfpphotographers/.env.uat"
 APP_ENV_LOCAL="$ROOT_DIR/tfpphotographers/.env.uat.local"
@@ -16,14 +15,29 @@ for required_file in "$APP_ENV" "$APP_ENV_LOCAL"; do
   fi
 done
 
-remote_temp="$(ssh "${SSH_OPTS[@]}" "$DEPLOY_USER@$DEPLOY_HOST" 'mktemp -d /tmp/tfp-oci-bootstrap.XXXXXX')"
+local_temp="$(mktemp -d "${TMPDIR:-/tmp}/tfp-oci-bootstrap.XXXXXXXX")"
+remote_temp=""
 cleanup() {
-  ssh "${SSH_OPTS[@]}" "$DEPLOY_USER@$DEPLOY_HOST" "sudo rm -rf -- '$remote_temp'" >/dev/null 2>&1 || true
+  local status=$?
+  trap - EXIT
+  rm -rf -- "$local_temp"
+  if [[ "$remote_temp" =~ ^/tmp/tfp-oci-bootstrap\.[A-Za-z0-9]+$ ]]; then
+    ssh "${SSH_OPTS[@]}" -o BatchMode=yes -o ConnectTimeout=10 "$DEPLOY_USER@$DEPLOY_HOST" \
+      "rm -rf -- '$remote_temp'" >/dev/null 2>&1 || true
+  fi
+  exit "$status"
 }
 trap cleanup EXIT
-
-scp -P "$DEPLOY_PORT" -o StrictHostKeyChecking=accept-new \
-  "$APP_ENV" "$APP_ENV_LOCAL" "$DEPLOY_USER@$DEPLOY_HOST:$remote_temp/" >/dev/null
+trap 'exit 130' INT
+trap 'exit 143' TERM
+# Bootstrap needs only the two database bindings, never account-administration keys.
+(umask 077; bash "$ROOT_DIR/tfpphotographers/scripts/run-node20.sh" \
+  "$ROOT_DIR/tfpphotographers/scripts/env/parse-env-file.mjs" --select=DATABASE_URL,SHADOW_DATABASE_URL \
+  "$APP_ENV" "$APP_ENV_LOCAL" > "$local_temp/bootstrap.json")
+remote_temp="$(ssh "${SSH_OPTS[@]}" "$DEPLOY_USER@$DEPLOY_HOST" 'umask 077; mktemp -d /tmp/tfp-oci-bootstrap.XXXXXXXX')"
+[[ "$remote_temp" =~ ^/tmp/tfp-oci-bootstrap\.[A-Za-z0-9]+$ ]] || { echo "Invalid bootstrap staging directory" >&2; exit 1; }
+scp -p -P "$DEPLOY_PORT" -o StrictHostKeyChecking=accept-new \
+  "$local_temp/bootstrap.json" "$DEPLOY_USER@$DEPLOY_HOST:$remote_temp/" >/dev/null
 
 ssh "${SSH_OPTS[@]}" "$DEPLOY_USER@$DEPLOY_HOST" REMOTE_TEMP="$remote_temp" 'bash -s' <<'EOF'
 set -euo pipefail
@@ -98,24 +112,15 @@ if id tfpai >/dev/null 2>&1; then
 fi
 
 sudo systemctl enable --now postgresql
-sudo python3 - "$REMOTE_TEMP/.env.uat" "$REMOTE_TEMP/.env.uat.local" <<'PY'
+sudo python3 - "$REMOTE_TEMP/bootstrap.json" <<'PY'
 import re
 import subprocess
 import sys
 from urllib.parse import unquote, urlsplit
 
-values = {}
-for env_path in sys.argv[1:]:
-    with open(env_path, encoding="utf-8") as handle:
-        for raw_line in handle:
-            line = raw_line.strip()
-            if not line or line.startswith("#") or "=" not in line:
-                continue
-            key, value = line.split("=", 1)
-            value = value.strip()
-            if len(value) >= 2 and value[0] == value[-1] and value[0] in "\"'":
-                value = value[1:-1]
-            values[key.strip()] = value
+import json
+with open(sys.argv[1], encoding="utf-8") as handle:
+    values = json.load(handle)
 
 database_url = values.get("DATABASE_URL", "")
 shadow_url = values.get("SHADOW_DATABASE_URL", "")

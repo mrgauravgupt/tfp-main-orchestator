@@ -2,9 +2,8 @@
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
-DEPLOY_HOST="${OCI_UAT_HOST:-161.118.161.98}"
-DEPLOY_USER="${OCI_UAT_USER:-ubuntu}"
-DEPLOY_PORT="${OCI_UAT_PORT:-22}"
+source "$ROOT_DIR/tfpphotographers/scripts/env/load-deployment-target.sh"
+load_deployment_target uat "$ROOT_DIR" || exit 1
 BOOTSTRAP_HOST="${OCI_UAT_BOOTSTRAP_HOST:-false}"
 
 if [[ "$BOOTSTRAP_HOST" == "true" ]]; then

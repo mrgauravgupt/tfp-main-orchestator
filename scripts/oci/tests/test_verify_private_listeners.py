@@ -5,12 +5,12 @@ from pathlib import Path
 
 
 class PrivateListenerTest(unittest.TestCase):
-    def check(self, extra="", missing=None):
+    def check(self, extra="", missing=None, provider="moderation_v2"):
         source = (Path(__file__).parents[1] / "verify-uat-stack.sh").read_text()
-        program = re.search(r"awk '\n(.*?)\n}' <<<", source, re.S).group(1) + "\n}"
+        program = re.search(r"^awk[^\n']*'\n(.*?)\n}' <<<", source, re.S | re.M).group(1) + "\n}"
         rows = [f"LISTEN 0 128 127.0.0.1:{port} 0.0.0.0:*" for port in
                 (4000, 5432, 7001, 7003, 7004, 7011, 8080) if port != missing]
-        return subprocess.run(["awk", program], input="\n".join(rows) + "\n" + extra,
+        return subprocess.run(["awk", "-v", f"image_provider={provider}", program], input="\n".join(rows) + "\n" + extra,
                               text=True, capture_output=True)
 
     def test_loopback_and_unrelated_public_port(self):
@@ -36,3 +36,9 @@ class PrivateListenerTest(unittest.TestCase):
         missing = self.check(missing=7001)
         self.assertEqual(missing.returncode, 1)
         self.assertIn("Required loopback listener is missing: 127.0.0.1:7001", missing.stderr)
+
+    def test_remote_provider_requires_no_local_classifier_but_still_rejects_exposure(self):
+        self.assertEqual(self.check(missing=7001, provider="openrouter").returncode, 0)
+        result = self.check("LISTEN 0 128 0.0.0.0:7001 *:*", provider="openrouter")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("exposed beyond loopback: 7001", result.stderr)
