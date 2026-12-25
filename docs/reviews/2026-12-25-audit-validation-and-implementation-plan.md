@@ -518,6 +518,10 @@ The first preserved Chromium attempt `/private/tmp/tfp-audit-20261225-affected-2
 
 The focused preserved Chromium run at `/private/tmp/tfp-audit-20261225-affected-IUTbhW/report/index.html` passed **3/3** with zero retries, skips or failures. The clean application and harness commit was `89ad1fe57`. All six actors authenticated, then the admin workspace and approved-evidence dialog, isolated likes and unlikes with clipboard and persisted counts, and the saved-search create/edit/delete journey completed. Five before/after pairs were retained. This is a focused local run. No database reset, seed, UAT or production deployment was performed.
 
+The second clean Chromium run at `/private/tmp/tfp-audit-20261225-affected-p9FuVy/report/index.html` passed **5/5** on the same application and harness commit, with 22 admitted profiles, no retries or skips and 14 retained before/after pairs. It covered the full RSVP lifecycle including persisted removal, and the four guest journeys. The live event detail read used the resolved record ID. The two focused runs together cover **eight distinct journeys**, with 19 retained evidence pairs. Selected screenshots were visually reviewed. There is no full browser-matrix or release claim.
+
+The six documented architecture suites initially reported 219 passes and two failures. Product `2c71c7750` updates the outdated checks to enforce literal UAT parsing and terminal invalid inference while retaining the missing-result deferral checks. **221/221** passed after correction. This later commit touches only harness contract tests. The original reports retain their exact source bindings. Catalog validation covered 95 languages and five regional overrides.
+
 ### Runtime and compatibility notes
 
 The initial E2E pointer named `/private/tmp/tfp-uat-phased-20261215/repair03/status.json`,
