@@ -389,14 +389,15 @@ progress. Invalid and unproven allegations remain outside implementation scope.
 
 | Batch | Implementation status | Validation and remaining proof |
 | --- | --- | --- |
-| B1 | Source fixes committed and pushed; human-runtime verification pending | Configuration, literal env/SSH target, private deployment staging, migration argv/grants, QA file containment/streaming, proxy/body/transfer bounds, test headers, dotted routes/HEAD and parser encapsulation. Focused and broad checks below. Actual preserved-state human journeys remain pending. |
-| B2 | Source fixes committed; human-runtime verification pending | Dedicated-session cancellation, conditional retirement/worklist, atomic moderation writes, versioned fingerprints, additive winner index and fenced media/privacy jobs. Isolated PostgreSQL, complete collage, workspace lint/types and consumer checks pass. |
-| B3 | Source fixes committed and pushed; human-runtime verification pending | Server pagination/cursor selection, per-entity evidence/owner counts, bounded bulk work, overlay fencing, API error/cache policy, dependency states and shared interaction lifecycles. Evidence below. |
-| B4 | Source fixes committed and pushed; linguistic/device and human-runtime proof pending | Independent native market/cache identity, market currency, truthful timezone omission, shared routing, semantic poster text and build-enforced fallback declarations. Evidence below. |
-| B5 | Source fixes committed and pushed; historical baseline failures and human-runtime proof remain | Typed receipt/discriminator contracts, quote-aware SQL extraction, 28 shared policy vectors, strict custom configuration, source-aware text signals and terminal invalid-result recovery. Evidence below. |
+| B1 | Source fixes committed and pushed; scoped human verification below | Configuration, literal env/SSH target, private deployment staging, migration argv/grants, QA file containment/streaming, proxy/body/transfer bounds, test headers, dotted routes/HEAD and parser encapsulation. Focused and broad checks below. Actual preserved-state human journeys remain pending. |
+| B2 | Source fixes committed; scoped human verification below | Dedicated-session cancellation, conditional retirement/worklist, atomic moderation writes, versioned fingerprints, additive winner index and fenced media/privacy jobs. Isolated PostgreSQL, complete collage, workspace lint/types and consumer checks pass. |
+| B3 | Source fixes committed and pushed; scoped human verification below | Server pagination/cursor selection, per-entity evidence/owner counts, bounded bulk work, overlay fencing, API error/cache policy, dependency states and shared interaction lifecycles. Evidence below. |
+| B4 | Source fixes committed and pushed; linguistic/device and scoped human verification below | Independent native market/cache identity, market currency, truthful timezone omission, shared routing, semantic poster text and build-enforced fallback declarations. Evidence below. |
+| B5 | Source fixes committed and pushed; historical baseline reconciled in B9. Human-runtime verification is scoped | Typed receipt/discriminator contracts, quote-aware SQL extraction, 28 shared policy vectors, strict custom configuration, source-aware text signals and terminal invalid-result recovery. Evidence below. |
 | B6 | Source fixes committed and pushed. Native device and signed artifact verification remain open. | Mobile behavior, API lifecycle filtering, Expo release configuration, and existing guest browse journeys. See evidence below. |
-| B7 | Source fixes committed and pushed. Human-runtime verification remains open. | Adapter reliability, bounded caches, and collage geometry. See evidence below. |
-| B8–B9 | In progress | Maintenance and historical-service work are being validated against their owning consumers. |
+| B7 | Source fixes committed and pushed. Scoped human verification below. | Adapter reliability, bounded caches, and collage geometry. See evidence below. |
+| B8 | Source fixes committed and pushed | Runtime contracts, CI and token checks, canonical detail loading, owned process draining, operator CLI and provider transport. |
+| B9 | Source fixes committed and pushed | Historical service and review worker checks passed. Actual model downloads, deployment, and retired worker activation remain outside this batch. |
 
 ### B1 evidence
 
@@ -495,13 +496,32 @@ MOB-001–008, MOB-010/011/015/018, plus the B4 Metro adapter correction.
 B7 commits: product `d902dcb33` and `c7b19439b`, gateway `2f9f207`, and collage
 `d73c8fd`. Supported scopes: API-011/017, PKG-009/010, WEB-034, AICOL-004/005/008/009/010.
 
+### B8 evidence
+
+- Product `55790b9c7` consolidates report confidence and image identity, resolves event and contest records before dependent requests, removes the inert Unlike button and empty availability map, and keeps the active Like control's DELETE behavior. The stale CSS declaration and unreachable upload handling were removed. The typed numeric policy is shared by runtime and doctor. The live seed-login environment check remains request-time.
+- The latest Web suite passed **1,272/1,272**, alias fixtures **10/10**, and the focused browser suite **53/53**. Native tests passed **851/851**. The expanded audit checks 532 Web files and 180 mobile implementation files. The workspace lint, type checks, 45 package entry targets, 20 doctor/port checks, Web human guard **91/91** and native source guard covering 82 registered cases passed. Typechecking caught a downstream import and an event fee type reference. Both were corrected. Three old source-contract checks now follow the active control and loader.
+- Gateway `95b229a` centralizes bounded private HTTP requests and adds pinned mypy to CI. Six source modules passed mypy, Ruff passed, and **225 tests passed with one opt-in process test skipped**. Collage `42c7098` and `c18ee21` enable unused checks and exercise actual CLI command parsing, terminal requeue and active-asset reconciliation. **156/156** passed with isolated PostgreSQL. Root OCI validation passed five synthetic cases without acquisition.
+- Scope includes WEB-018/020/021/022/026/027/032/033, API-013/016/019/020/021, MOB-013/014/016, ROOT-006/007, PKG-011/013/014, AICOL-011/012/013/014 and MOD-014. Source checks and test scope are incremental. Existing native component-specific geometry and distinct incident-risk thresholds remain independent.
+
+### B9 evidence
+
+- Historical service `6a643d0` and `77cda18` passed **165/165** including a real isolated PostgreSQL stale-claim test, bounded decode, cache eviction, offline checkpoint handling, relative area and zero dimensions. The earlier three configuration/contract failures were reconciled with tracked local settings and the gateway's wire vocabulary. The local configuration assertion exposed a configured historical service key in diagnostic output. Tests now isolate credentials. No key rotation was performed.
+- A model-free Chromium run through the actual playground upload UI confirmed **APPROVED**, **REJECTED**, and **ERROR** from the active policy with a keyed policy request. An unauthenticated policy request returned 401. Evidence is under `/tmp/tfp-audit-playground-gkId6I`. The maintained folder runner uses the private service, checked-in reviewer template and unique output paths. Shell syntax and argument parsing passed. No folder corpus was processed.
+- Product `6e1a10cdf` checks the complete zero-score receipt and critical-model health. The focused API suite passed **46/46** including PostgreSQL. Review worker **34/34** plus explicit allowed/denied origin, local root, OCI timeout and off-thread health checks passed. In-house `dabc253` aligns Pillow with the lock. The clean locked install passed **30/30**. Starlette's installed TestClient resolves httpx2, so its declared dependency is retained.
+- Scope includes MOD-002 through MOD-013 and MOD-015. The historical worker stays disabled. The in-memory limit preserves disk evidence. Live service configuration, signing status and actual native device behavior require separate proof.
+
+### Human journey verification
+
+Four existing guest Chromium journeys passed with zero retries on an isolated local TEST database using the built API and Web runtime and a diagnostic Playwright configuration for guest-only selection. The report records a working-tree run at `tfpphotographers/test-results/reports/diagnostic-review/audit-guest-7X0V4A/results.json`. It covers legal and responsive navigation, empty search, quick-search links, and anonymous locale recovery. The earlier startup failure used bare Node against an API that requires its normal tsx launcher. Both reports were preserved.
+
+The first preserved Chromium attempt `/private/tmp/tfp-audit-20261225-affected-2Myr3b` stopped during preflight with zero business cases because a saved actor reached login. Product `89ad1fe57` adds an explicit local TEST preflight refresh for matching onboarded actors through the real OTP and MFA UI. Seven admission and resume checks, lint, E2E types and the 91 human guard checks passed. Business tests retain saved-only admission. The next run uses a separate journal and report with the original database, media and profiles.
+
+The focused preserved Chromium run at `/private/tmp/tfp-audit-20261225-affected-IUTbhW/report/index.html` passed **3/3** with zero retries, skips or failures. The clean application and harness commit was `89ad1fe57`. All six actors authenticated, then the admin workspace and approved-evidence dialog, isolated likes and unlikes with clipboard and persisted counts, and the saved-search create/edit/delete journey completed. Five before/after pairs were retained. This is a focused local run. No database reset, seed, UAT or production deployment was performed.
+
 ### Runtime and compatibility notes
 
-The current E2E pointer still names `/private/tmp/tfp-uat-phased-20261215/repair03/status.json`,
-which is absent. It is not a passing or active-run receipt. A durable December 9
-checkpoint exists; its actual files, target bindings and actor ownership still
-need inspection before any reuse. No historical session or pass has been claimed
-as current-source proof.
+The initial E2E pointer named `/private/tmp/tfp-uat-phased-20261215/repair03/status.json`,
+which is absent. The focused rerun used the December 21 Chromium database and profiles with a copy of the December 23 continuation journal. Historical results are separate from current-source execution.
 
 Implementation inspection also corrects one route detail in the initial review:
 the current canonical owner emits `/{language}-{region}` routes; slash routes are

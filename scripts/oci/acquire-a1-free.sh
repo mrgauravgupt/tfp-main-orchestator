@@ -5,20 +5,16 @@ usage() {
   cat <<'EOF'
 Acquire an OCI Always Free Ampere A1 Flex instance with bounded, rate-limited retries.
 
-Defaults are based on the current OCI CLI configuration for this workspace:
-  region:              ap-mumbai-1
-  compartment:         tfp-app
-  availability domain: lqoG:AP-MUMBAI-1-AD-1
-  subnet:              root tfp-public-subnet
-  shape:               VM.Standard.A1.Flex
-  sizing:              2 OCPU / 12 GB RAM, the current Always Free-safe target
+The compartment, subnet, and availability domain must be selected explicitly.
+The default region is ap-mumbai-1 and the default size is 2 OCPU / 12 GB RAM.
 
 Usage:
-  scripts/oci/acquire-a1-free.sh [--once] [--daemon] [--name NAME]
+  scripts/oci/acquire-a1-free.sh [--once] [--daemon] [--name NAME] [--validate-target]
 
 Options:
   --once       Try one launch attempt and exit.
   --daemon     Start this script in the background with nohup and exit.
+  --validate-target  Validate target identifiers and exit without calling OCI.
   --name NAME  Instance display name. Default: tfp-a1-free-2ocpu-12gb.
   -h, --help   Show this help.
 
@@ -39,11 +35,11 @@ timestamp() {
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 LOG_DIR="${ROOT_DIR}/.run-state/oci"
-mkdir -p "$LOG_DIR"
 
 INSTANCE_NAME="${INSTANCE_NAME:-tfp-a1-free-2ocpu-12gb}"
 RUN_ONCE=0
 DAEMON=0
+VALIDATE_TARGET=0
 
 while [[ $# -gt 0 ]]; do
   case "$1" in
@@ -53,6 +49,10 @@ while [[ $# -gt 0 ]]; do
       ;;
     --daemon)
       DAEMON=1
+      shift
+      ;;
+    --validate-target)
+      VALIDATE_TARGET=1
       shift
       ;;
     --name)
@@ -71,6 +71,31 @@ while [[ $# -gt 0 ]]; do
   esac
 done
 
+OCI_REGION="${OCI_REGION:-ap-mumbai-1}"
+: "${OCI_COMPARTMENT_ID:?Set OCI_COMPARTMENT_ID for the selected target}"
+: "${OCI_SUBNET_ID:?Set OCI_SUBNET_ID for the selected target}"
+: "${OCI_AVAILABILITY_DOMAIN:?Set OCI_AVAILABILITY_DOMAIN for the selected target}"
+OCI_SSH_PUBLIC_KEY_FILE="${OCI_SSH_PUBLIC_KEY_FILE:-$HOME/.ssh/id_ed25519.pub}"
+
+if [[ ! "$OCI_REGION" =~ ^[a-z]+-[a-z]+-[0-9]+$ || ! "$OCI_COMPARTMENT_ID" =~ ^ocid1\.(compartment|tenancy)\. ]]; then
+  echo "Invalid OCI region or compartment identity." >&2
+  exit 2
+fi
+region_upper="$(printf '%s' "$OCI_REGION" | tr '[:lower:]' '[:upper:]')"
+if [[ ! "$OCI_AVAILABILITY_DOMAIN" =~ (^|:)${region_upper}-AD-[0-9]+$ || ! "$OCI_SUBNET_ID" =~ ^ocid1\.subnet\.[a-z0-9]+\.${OCI_REGION}\.[[:alnum:]]+$ ]]; then
+  echo "OCI availability domain or subnet does not match the selected target format." >&2
+  exit 2
+fi
+if [[ -n "${OCI_IMAGE_ID:-}" && ! "$OCI_IMAGE_ID" =~ ^ocid1\.image\.[a-z0-9]+\.${OCI_REGION}\.[[:alnum:]]+$ ]]; then
+  echo "Invalid OCI image identity." >&2
+  exit 2
+fi
+if [[ "$VALIDATE_TARGET" == "1" ]]; then
+  echo "OCI target identifiers validated."
+  exit 0
+fi
+
+mkdir -p "$LOG_DIR"
 if [[ "$DAEMON" == "1" ]]; then
   log_file="$LOG_DIR/acquire-a1-free-$(date +%Y%m%d-%H%M%S).log"
   nohup "$0" --name "$INSTANCE_NAME" >"$log_file" 2>&1 &
@@ -85,11 +110,6 @@ command -v oci >/dev/null 2>&1 || {
   exit 127
 }
 
-OCI_REGION="${OCI_REGION:-ap-mumbai-1}"
-OCI_COMPARTMENT_ID="${OCI_COMPARTMENT_ID:-ocid1.compartment.oc1..aaaaaaaa3jhlvmtcmrdwj7enlrgj3bdzqe7drehb5lrlkokxrfkncpc3atqq}"
-OCI_AVAILABILITY_DOMAIN="${OCI_AVAILABILITY_DOMAIN:-lqoG:AP-MUMBAI-1-AD-1}"
-OCI_SUBNET_ID="${OCI_SUBNET_ID:-ocid1.subnet.oc1.ap-mumbai-1.aaaaaaaarkqh55u2liopwk2kdef5noeam7hgw4w7di57srcvzma4tftqbfla}"
-OCI_SSH_PUBLIC_KEY_FILE="${OCI_SSH_PUBLIC_KEY_FILE:-$HOME/.ssh/id_ed25519.pub}"
 OCI_OCPUS="${OCI_OCPUS:-2}"
 OCI_MEMORY_GBS="${OCI_MEMORY_GBS:-12}"
 OCI_RETRY_SLEEP_SECONDS="${OCI_RETRY_SLEEP_SECONDS:-90}"
