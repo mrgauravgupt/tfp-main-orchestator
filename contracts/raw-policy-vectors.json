@@ -1,0 +1,725 @@
+[
+  {
+    "name": "enabled true",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "true",
+              "outcome": "REJECTED",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    "input": {},
+    "outcome": "REJECTED",
+    "matched": "rule"
+  },
+  {
+    "name": "disabled true",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "true",
+              "outcome": "REJECTED",
+              "enabled": false
+            }
+          ]
+        }
+      ]
+    },
+    "input": {},
+    "outcome": "APPROVED",
+    "matched": null
+  },
+  {
+    "name": "literal true remains text",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "rawEnvelope.value == \"true\"",
+              "outcome": "REJECTED",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    "input": {
+      "value": "true"
+    },
+    "outcome": "REJECTED",
+    "matched": "rule"
+  },
+  {
+    "name": "operators inside literal",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "rawEnvelope.value == \"true && !null\"",
+              "outcome": "REJECTED",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    "input": {
+      "value": "true && !null"
+    },
+    "outcome": "REJECTED",
+    "matched": "rule"
+  },
+  {
+    "name": "numeric strings are not numeric",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "rawEnvelope.value <= 0",
+              "outcome": "REJECTED",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    "input": {
+      "value": "oops"
+    },
+    "outcome": "APPROVED",
+    "matched": null
+  },
+  {
+    "name": "numeric string does not coerce",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "rawEnvelope.value >= 1",
+              "outcome": "REJECTED",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    "input": {
+      "value": "1"
+    },
+    "outcome": "APPROVED",
+    "matched": null
+  },
+  {
+    "name": "false does not coerce",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "rawEnvelope.value == 0",
+              "outcome": "REJECTED",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    "input": {
+      "value": false
+    },
+    "outcome": "APPROVED",
+    "matched": null
+  },
+  {
+    "name": "null remains null",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "rawEnvelope.value == null",
+              "outcome": "REJECTED",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    "input": {
+      "value": null
+    },
+    "outcome": "REJECTED",
+    "matched": "rule"
+  },
+  {
+    "name": "missing never equals null",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "rawEnvelope.value == null",
+              "outcome": "REJECTED",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    "input": {},
+    "outcome": "APPROVED",
+    "matched": null
+  },
+  {
+    "name": "missing never matches inequality",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "rawEnvelope.value != \"ok\"",
+              "outcome": "REJECTED",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    "input": {},
+    "outcome": "APPROVED",
+    "matched": null
+  },
+  {
+    "name": "indexed path",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "rawEnvelope.scores[0].value > .2",
+              "outcome": "REJECTED",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    "input": {
+      "scores": [
+        {
+          "value": 0.5
+        }
+      ]
+    },
+    "outcome": "REJECTED",
+    "matched": "rule"
+  },
+  {
+    "name": "indexed missing",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "rawEnvelope.scores[1].value < 1",
+              "outcome": "REJECTED",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    "input": {
+      "scores": [
+        {
+          "value": 0.5
+        }
+      ]
+    },
+    "outcome": "APPROVED",
+    "matched": null
+  },
+  {
+    "name": "negative exponent",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "rawEnvelope.value >= -1e-2",
+              "outcome": "REJECTED",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    "input": {
+      "value": -0.005
+    },
+    "outcome": "REJECTED",
+    "matched": "rule"
+  },
+  {
+    "name": "not comparison precedence",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "!rawEnvelope.value == true",
+              "outcome": "REJECTED",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    "input": {
+      "value": false
+    },
+    "outcome": "REJECTED",
+    "matched": "rule"
+  },
+  {
+    "name": "case insensitive boolean",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "TrUe && !FALSE",
+              "outcome": "REJECTED",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    "input": {},
+    "outcome": "REJECTED",
+    "matched": "rule"
+  },
+  {
+    "name": "null vs string",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "rawEnvelope.value != \"null\"",
+              "outcome": "REJECTED",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    "input": {
+      "value": null
+    },
+    "outcome": "REJECTED",
+    "matched": "rule"
+  },
+  {
+    "name": "strict number equality",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "rawEnvelope.value == 1",
+              "outcome": "REJECTED",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    "input": {
+      "value": 1
+    },
+    "outcome": "REJECTED",
+    "matched": "rule"
+  },
+  {
+    "name": "empty string false",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "rawEnvelope.value",
+              "outcome": "REJECTED",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    "input": {
+      "value": ""
+    },
+    "outcome": "APPROVED",
+    "matched": null
+  },
+  {
+    "name": "unsupported version",
+    "policy": {
+      "id": "golden",
+      "version": 3,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "true",
+              "outcome": "REJECTED",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    "input": {},
+    "error": true
+  },
+  {
+    "name": "invalid version",
+    "policy": {
+      "id": "golden",
+      "version": "2",
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "true",
+              "outcome": "REJECTED",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    "input": {},
+    "error": true
+  },
+  {
+    "name": "invalid default",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "ERROR",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "true",
+              "outcome": "REJECTED",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    "input": {},
+    "error": true
+  },
+  {
+    "name": "unsupported stage",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": false,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "true",
+              "outcome": "REJECTED"
+            }
+          ]
+        }
+      ]
+    },
+    "input": {},
+    "error": true
+  },
+  {
+    "name": "invalid enable",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "rules": [
+            {
+              "id": "rule",
+              "when": "true",
+              "outcome": "REJECTED",
+              "enabled": "false"
+            }
+          ]
+        }
+      ]
+    },
+    "input": {},
+    "error": true
+  },
+  {
+    "name": "unsupported rawEnvelope.value + 1 > 0",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "rawEnvelope.value + 1 > 0",
+              "outcome": "REJECTED",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    "input": {},
+    "error": true
+  },
+  {
+    "name": "unsupported fn()",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "fn()",
+              "outcome": "REJECTED",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    "input": {},
+    "error": true
+  },
+  {
+    "name": "left associative chained comparison",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "1 < 2 < 3",
+              "outcome": "REJECTED",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    "input": {},
+    "outcome": "APPROVED",
+    "matched": null
+  },
+  {
+    "name": "unsupported 1e999 > 0",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "1e999 > 0",
+              "outcome": "REJECTED",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    "input": {},
+    "error": true
+  },
+  {
+    "name": "unsupported rawEnvelope.value in [1]",
+    "policy": {
+      "id": "golden",
+      "version": 2,
+      "default_outcome": "APPROVED",
+      "stages": [
+        {
+          "id": "stage",
+          "stop_on_match": true,
+          "rules": [
+            {
+              "id": "rule",
+              "when": "rawEnvelope.value in [1]",
+              "outcome": "REJECTED",
+              "enabled": true
+            }
+          ]
+        }
+      ]
+    },
+    "input": {},
+    "error": true
+  }
+]

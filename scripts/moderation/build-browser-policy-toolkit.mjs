@@ -10,6 +10,14 @@ const ts = require('typescript');
 const runtimePath = 'tfpphotographers/packages/moderation/src/raw-policy/runtime.ts';
 const sourcePath = 'tfp-moderation-service/tooling/browser-policy-toolkit.source.js';
 const outputPath = 'tfp-moderation-service/src/tfp_moderation_service/static/browser_policy_evaluator_toolkit.js';
+const inlinePath = 'tfp-moderation-service/tooling/folder_moderation_policy_reviewer.html';
+
+export function inlineToolkit(html, output) {
+  const first = html.indexOf('<script>');
+  const end = html.indexOf('</script>', first);
+  if (first < 0 || end < 0 || !html.slice(first, end).includes('globalScope.TFPPolicyEvaluatorToolkit')) throw new Error('Expected the maintained inline toolkit');
+  return html.slice(0, first + '<script>'.length) + '\n' + output + '\n' + html.slice(end);
+}
 
 export function generateToolkit() {
   const runtime = fs.readFileSync(resolve(root, runtimePath), 'utf8');
@@ -40,13 +48,17 @@ export function generateToolkit() {
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const output = generateToolkit();
+  const inline = fs.readFileSync(resolve(root, inlinePath), 'utf8');
+  const nextInline = inlineToolkit(inline, output);
   if (process.argv.includes('--check')) {
     if (fs.readFileSync(resolve(root, outputPath), 'utf8') !== output) {
       throw new Error('Browser toolkit is stale; run this script without --check');
     }
+    if (inline !== nextInline) throw new Error('Inline browser toolkit is stale');
     console.log('Browser toolkit matches the canonical runtime and report source');
   } else {
     fs.writeFileSync(resolve(root, outputPath), output);
+    fs.writeFileSync(resolve(root, inlinePath), nextInline);
     console.log(`Generated ${outputPath}`);
   }
 }

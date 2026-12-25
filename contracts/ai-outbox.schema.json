@@ -5,37 +5,114 @@
   "description": "Canonical cross-repository event names and payload discriminators shared by the TFP application and the isolated tfp-ai-interface worker.",
   "type": "object",
   "oneOf": [
-    { "$ref": "#/$defs/processModerationEnvelope" },
-    { "$ref": "#/$defs/processTranslationEnvelope" },
-    { "$ref": "#/$defs/applyModerationResultEnvelope" },
-    { "$ref": "#/$defs/applyTranslationResultEnvelope" }
+    {
+      "$ref": "#/$defs/processModerationEnvelope"
+    },
+    {
+      "$ref": "#/$defs/processTranslationEnvelope"
+    },
+    {
+      "$ref": "#/$defs/applyModerationResultEnvelope"
+    },
+    {
+      "$ref": "#/$defs/applyTranslationResultEnvelope"
+    }
   ],
   "$defs": {
-    "correlationId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[A-Za-z0-9._:-]+$" },
-    "nonEmptyString": { "type": "string", "minLength": 1 },
+    "correlationId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "pattern": "^[A-Za-z0-9._:-]+$"
+    },
+    "nonEmptyString": {
+      "type": "string",
+      "minLength": 1
+    },
     "imageModerationRequest": {
       "type": "object",
-      "required": ["imageKey", "userId", "uploadId", "sourceType"],
+      "required": [
+        "imageKey",
+        "userId",
+        "uploadId",
+        "sourceType"
+      ],
       "properties": {
-        "correlationId": { "$ref": "#/$defs/correlationId" },
-        "imageKey": { "$ref": "#/$defs/nonEmptyString" },
-        "userId": { "$ref": "#/$defs/nonEmptyString" },
-        "uploadId": { "$ref": "#/$defs/nonEmptyString" },
-        "sourceType": { "$ref": "#/$defs/nonEmptyString" }
+        "correlationId": {
+          "$ref": "#/$defs/correlationId"
+        },
+        "imageKey": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "userId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "uploadId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "sourceType": {
+          "enum": [
+            "UPLOAD_AVATAR",
+            "UPLOAD_COVER",
+            "UPLOAD_PORTFOLIO",
+            "UPLOAD_OPPORTUNITY_MOODBOARD",
+            "UPLOAD_OPPORTUNITY_SUBMISSION",
+            "UPLOAD_WORKSPACE_ATTACHMENT",
+            "UPLOAD_EVENT_COVER",
+            "UPLOAD_EVENT_GALLERY",
+            "UPLOAD_CONTEST_BANNER",
+            "UPLOAD_CONTEST_SUBMISSION",
+            "UPLOAD_CONTEST_RESOURCE",
+            "REPORT_RECHECK"
+          ]
+        }
       },
-      "additionalProperties": true
+      "additionalProperties": true,
+      "not": {
+        "required": [
+          "jobType"
+        ]
+      }
     },
     "entityModerationRequest": {
       "type": "object",
-      "required": ["jobType", "sourceEntityType", "sourceEntityId", "userId"],
+      "required": [
+        "jobType",
+        "sourceEntityType",
+        "sourceEntityId",
+        "userId"
+      ],
       "properties": {
-        "correlationId": { "$ref": "#/$defs/correlationId" },
-        "jobType": { "const": "ENTITY" },
-        "sourceEntityType": { "$ref": "#/$defs/nonEmptyString" },
-        "sourceEntityId": { "$ref": "#/$defs/nonEmptyString" },
-        "userId": { "$ref": "#/$defs/nonEmptyString" },
-        "revisionCount": { "type": "integer", "minimum": 0 },
-        "preferredCreatorId": { "$ref": "#/$defs/nonEmptyString" }
+        "correlationId": {
+          "$ref": "#/$defs/correlationId"
+        },
+        "jobType": {
+          "const": "ENTITY"
+        },
+        "sourceEntityType": {
+          "enum": [
+            "OPPORTUNITY",
+            "EVENT",
+            "CONTEST",
+            "USER",
+            "QUICK_REQUEST",
+            "CONTEST_SUBMISSION",
+            "PORTFOLIO_IMAGE"
+          ]
+        },
+        "sourceEntityId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "userId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "revisionCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "preferredCreatorId": {
+          "$ref": "#/$defs/nonEmptyString"
+        }
       },
       "additionalProperties": true
     },
@@ -50,15 +127,34 @@
         "targetLocales"
       ],
       "properties": {
-        "correlationId": { "$ref": "#/$defs/correlationId" },
-        "jobType": { "const": "ENTITY_TRANSLATION" },
-        "entityType": { "enum": ["OPPORTUNITY", "EVENT", "CONTEST"] },
-        "entityId": { "$ref": "#/$defs/nonEmptyString" },
-        "revision": { "type": "integer", "minimum": 0 },
-        "sourceLocale": { "$ref": "#/$defs/nonEmptyString" },
+        "correlationId": {
+          "$ref": "#/$defs/correlationId"
+        },
+        "jobType": {
+          "const": "ENTITY_TRANSLATION"
+        },
+        "entityType": {
+          "enum": [
+            "OPPORTUNITY",
+            "EVENT",
+            "CONTEST"
+          ]
+        },
+        "entityId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sourceLocale": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
         "targetLocales": {
           "type": "array",
-          "items": { "$ref": "#/$defs/nonEmptyString" },
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          },
           "uniqueItems": true
         }
       },
@@ -66,40 +162,112 @@
     },
     "textModerationResult": {
       "type": "object",
-      "required": ["sourceType", "field", "reasons"],
+      "required": [
+        "sourceType",
+        "field",
+        "reasons"
+      ],
       "properties": {
-        "sourceType": { "$ref": "#/$defs/nonEmptyString" },
-        "field": { "$ref": "#/$defs/nonEmptyString" },
-        "value": { "type": ["string", "null"] },
-        "assetKey": { "type": ["string", "null"] },
+        "sourceType": {
+          "enum": [
+            "USER_DISPLAY_NAME",
+            "USER_BIO",
+            "PORTFOLIO_TITLE",
+            "PORTFOLIO_CAPTION",
+            "OPPORTUNITY_TITLE",
+            "OPPORTUNITY_DESCRIPTION",
+            "OPPORTUNITY_APPLICATION_MESSAGE",
+            "EVENT_TITLE",
+            "EVENT_DESCRIPTION",
+            "CONTEST_TITLE",
+            "CONTEST_DESCRIPTION",
+            "CONTEST_SUBMISSION_DESCRIPTION",
+            "DIRECT_MESSAGE",
+            "QUICK_REQUEST_DESCRIPTION",
+            "QUICK_REQUEST_MESSAGE"
+          ]
+        },
+        "field": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "assetKey": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
         "reasons": {
           "type": "array",
-          "items": { "$ref": "#/$defs/nonEmptyString" }
+          "items": {
+            "enum": [
+              "HARASSMENT",
+              "SEXUAL_SOLICITATION",
+              "SEXUAL_CONTENT",
+              "SPAM",
+              "CONTACT_SOLICITATION",
+              "ABUSIVE_LANGUAGE",
+              "PROFANITY"
+            ]
+          }
         }
       },
       "additionalProperties": false
     },
     "translationResultItem": {
       "type": "object",
-      "required": ["field", "targetLocale", "translatedText", "model"],
+      "required": [
+        "field",
+        "targetLocale",
+        "translatedText",
+        "model"
+      ],
       "properties": {
-        "field": { "enum": ["title", "description"] },
-        "targetLocale": { "$ref": "#/$defs/nonEmptyString" },
-        "translatedText": { "type": "string" },
-        "model": { "$ref": "#/$defs/nonEmptyString" },
-        "latencyMs": { "type": "number", "minimum": 0 }
+        "field": {
+          "enum": [
+            "title",
+            "description"
+          ]
+        },
+        "targetLocale": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "translatedText": {
+          "type": "string"
+        },
+        "model": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "latencyMs": {
+          "type": "number",
+          "minimum": 0
+        }
       },
       "additionalProperties": false
     },
     "processModerationEnvelope": {
       "type": "object",
-      "required": ["eventName", "payload"],
+      "required": [
+        "eventName",
+        "payload"
+      ],
       "properties": {
-        "eventName": { "const": "process_moderation" },
+        "eventName": {
+          "const": "process_moderation"
+        },
         "payload": {
           "oneOf": [
-            { "$ref": "#/$defs/imageModerationRequest" },
-            { "$ref": "#/$defs/entityModerationRequest" }
+            {
+              "$ref": "#/$defs/imageModerationRequest"
+            },
+            {
+              "$ref": "#/$defs/entityModerationRequest"
+            }
           ]
         }
       },
@@ -107,34 +275,149 @@
     },
     "processTranslationEnvelope": {
       "type": "object",
-      "required": ["eventName", "payload"],
+      "required": [
+        "eventName",
+        "payload"
+      ],
       "properties": {
-        "eventName": { "const": "process_translation" },
-        "payload": { "$ref": "#/$defs/translationRequest" }
+        "eventName": {
+          "const": "process_translation"
+        },
+        "payload": {
+          "$ref": "#/$defs/translationRequest"
+        }
       },
       "additionalProperties": false
     },
     "applyModerationResultEnvelope": {
       "type": "object",
-      "required": ["eventName", "payload"],
+      "required": [
+        "eventName",
+        "payload"
+      ],
       "properties": {
-        "eventName": { "const": "apply_ai_moderation_result" },
+        "eventName": {
+          "const": "apply_ai_moderation_result"
+        },
         "payload": {
           "type": "object",
-          "required": ["jobType", "requestId", "request"],
+          "required": [
+            "jobType",
+            "requestId",
+            "request"
+          ],
           "properties": {
-            "correlationId": { "$ref": "#/$defs/correlationId" },
-            "jobType": { "enum": ["IMAGE_RESULT", "ENTITY_RESULT"] },
-            "requestId": { "$ref": "#/$defs/nonEmptyString" },
+            "correlationId": {
+              "$ref": "#/$defs/correlationId"
+            },
+            "jobType": {
+              "enum": [
+                "IMAGE_RESULT",
+                "ENTITY_RESULT"
+              ]
+            },
+            "requestId": {
+              "$ref": "#/$defs/nonEmptyString"
+            },
             "request": {
               "oneOf": [
-                { "$ref": "#/$defs/imageModerationRequest" },
-                { "$ref": "#/$defs/entityModerationRequest" }
+                {
+                  "$ref": "#/$defs/imageModerationRequest"
+                },
+                {
+                  "$ref": "#/$defs/entityModerationRequest"
+                }
               ]
             },
             "textResults": {
               "type": "array",
-              "items": { "$ref": "#/$defs/textModerationResult" }
+              "items": {
+                "$ref": "#/$defs/textModerationResult"
+              }
+            },
+            "imageDecisionReceipt": {
+              "$ref": "#/$defs/imageDecisionReceipt"
+            }
+          },
+          "additionalProperties": false,
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "jobType": {
+                    "const": "IMAGE_RESULT"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "request": {
+                    "$ref": "#/$defs/imageModerationRequest"
+                  }
+                },
+                "not": {
+                  "required": [
+                    "textResults"
+                  ]
+                }
+              },
+              "else": {
+                "required": [
+                  "textResults"
+                ],
+                "properties": {
+                  "request": {
+                    "$ref": "#/$defs/entityModerationRequest"
+                  }
+                },
+                "not": {
+                  "required": [
+                    "imageDecisionReceipt"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "applyTranslationResultEnvelope": {
+      "type": "object",
+      "required": [
+        "eventName",
+        "payload"
+      ],
+      "properties": {
+        "eventName": {
+          "const": "apply_ai_translation_result"
+        },
+        "payload": {
+          "type": "object",
+          "required": [
+            "jobType",
+            "requestId",
+            "request",
+            "translations"
+          ],
+          "properties": {
+            "correlationId": {
+              "$ref": "#/$defs/correlationId"
+            },
+            "jobType": {
+              "const": "ENTITY_TRANSLATION_RESULT"
+            },
+            "requestId": {
+              "$ref": "#/$defs/nonEmptyString"
+            },
+            "request": {
+              "$ref": "#/$defs/translationRequest"
+            },
+            "translations": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/translationResultItem"
+              }
             }
           },
           "additionalProperties": false
@@ -142,25 +425,18 @@
       },
       "additionalProperties": false
     },
-    "applyTranslationResultEnvelope": {
+    "imageDecisionReceipt": {
       "type": "object",
-      "required": ["eventName", "payload"],
+      "required": [
+        "moderationId",
+        "resultId"
+      ],
       "properties": {
-        "eventName": { "const": "apply_ai_translation_result" },
-        "payload": {
-          "type": "object",
-          "required": ["jobType", "requestId", "request", "translations"],
-          "properties": {
-            "correlationId": { "$ref": "#/$defs/correlationId" },
-            "jobType": { "const": "ENTITY_TRANSLATION_RESULT" },
-            "requestId": { "$ref": "#/$defs/nonEmptyString" },
-            "request": { "$ref": "#/$defs/translationRequest" },
-            "translations": {
-              "type": "array",
-              "items": { "$ref": "#/$defs/translationResultItem" }
-            }
-          },
-          "additionalProperties": false
+        "moderationId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "resultId": {
+          "$ref": "#/$defs/nonEmptyString"
         }
       },
       "additionalProperties": false

@@ -1,0 +1,90 @@
+{
+  "database": [
+    {
+      "url": "postgresql://one:private@db.internal:6432/uat_data?schema=public",
+      "same": "postgres://two:other@db.internal:6432/uat_data",
+      "canonical": "postgresql://db.internal:6432/uat_data?schema=public"
+    },
+    {
+      "url": "postgres://one:private@[::1]/owned%5Ftest",
+      "same": "postgresql://two:other@[::1]:5432/owned_test?schema=public",
+      "canonical": "postgresql://[::1]:5432/owned_test?schema=public"
+    }
+  ],
+  "invalidDatabase": [
+    "postgres://host/db?host=other",
+    "postgres://host/db?schema=a&schema=b",
+    "postgres://host/db%2Fother",
+    "https://host/db",
+    "postgres://host/db#fragment"
+  ],
+  "storage": [
+    {
+      "app": "local",
+      "gateway": "local",
+      "image": "local",
+      "semantic": "local"
+    },
+    {
+      "app": "backblaze",
+      "gateway": "s3",
+      "image": "b2",
+      "semantic": "object"
+    },
+    {
+      "app": "s3-compatible",
+      "gateway": "s3",
+      "image": "s3-compatible",
+      "semantic": "object"
+    },
+    {
+      "app": "filesystem",
+      "gateway": "local",
+      "image": "local",
+      "semantic": "local"
+    }
+  ],
+  "recipeVersion": "media-rendition-recipes-v2",
+  "collage": [
+    {
+      "variant": "collage-s",
+      "width": 480,
+      "quality": 82,
+      "fit": "inside",
+      "format": "webp",
+      "intents": [
+        "card",
+        "detail"
+      ]
+    },
+    {
+      "variant": "collage-m",
+      "width": 960,
+      "quality": 82,
+      "fit": "inside",
+      "format": "webp",
+      "intents": [
+        "card",
+        "detail",
+        "hero",
+        "lightbox"
+      ]
+    },
+    {
+      "variant": "collage-master",
+      "width": 1600,
+      "quality": 86,
+      "fit": "inside",
+      "format": "webp",
+      "intents": [
+        "detail",
+        "hero",
+        "lightbox"
+      ]
+    }
+  ],
+  "aiContracts": {
+    "image": "tfp-openrouter-explicit-content-v2",
+    "text": "tfp-text-moderation-v2"
+  }
+}

@@ -5,7 +5,7 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import test from 'node:test';
 import vm from 'node:vm';
-import { generateToolkit } from './build-browser-policy-toolkit.mjs';
+import { generateToolkit, inlineToolkit } from './build-browser-policy-toolkit.mjs';
 import { exerciseToolkit } from './toolkit-cases.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
@@ -16,6 +16,17 @@ const digest = (value) => createHash('sha256').update(JSON.stringify(value)).dig
 
 test('committed browser artifact matches both canonical inputs', () => {
   assert.equal(artifact, generateToolkit());
+  const inline = fs.readFileSync(resolve(root, 'tfp-moderation-service/tooling/folder_moderation_policy_reviewer.html'), 'utf8');
+  assert.equal(inline, inlineToolkit(inline, artifact));
+});
+
+test('browser policy consumers skip disabled rules and reject unsupported stage semantics', () => {
+  const context = { window: {} }; vm.runInNewContext(artifact, context);
+  const toolkit = context.window.TFPPolicyEvaluatorToolkit;
+  const text = 'id: disabled\nversion: 2\ndefault_outcome: APPROVED\nstages:\n  - id: first\n    stop_on_match: true\n    rules:\n      - id: disabled\n        enabled: false\n        when: true\n        outcome: REJECTED\n';
+  assert.equal(toolkit.evaluateCompiledPolicy(toolkit.compilePolicy(toolkit.parseSimpleYamlPolicy(text)), {}).outcome, 'APPROVED');
+  assert.equal(toolkit.evaluateInvestigatorRules({}, text).matchedRule, null);
+  assert.throws(() => toolkit.compilePolicy(toolkit.parseSimpleYamlPolicy(text.replace('stop_on_match: true', 'stop_on_match: false'))), /stop_on_match/);
 });
 
 for (const mode of ['browser', 'commonjs']) {

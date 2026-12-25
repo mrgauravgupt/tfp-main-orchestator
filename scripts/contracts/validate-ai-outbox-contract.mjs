@@ -1,6 +1,8 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { compileAiOutboxValidator, invalidAiOutboxEnvelopes } from './ai-outbox-validator.mjs';
+import { applicationOutboxRequests, pythonOutboxResults } from './ai-outbox-producers.mjs';
 
 const ROOT = path.resolve(
   path.dirname(fileURLToPath(import.meta.url)),
@@ -101,6 +103,13 @@ export function findMissingConsumerValues(contents, values) {
 export async function validateAiOutboxContract() {
   const schema = JSON.parse(await fs.readFile(CONTRACT_PATH, "utf8"));
   const errors = validateContractShape(schema);
+  const validate = compileAiOutboxValidator(schema);
+  for (const envelope of [...applicationOutboxRequests(), ...pythonOutboxResults()]) {
+    if (!validate(envelope)) errors.push('AI outbox producer does not satisfy its structural contract');
+  }
+  for (const envelope of invalidAiOutboxEnvelopes()) {
+    if (validate(envelope)) errors.push('AI outbox contract admits a forbidden structural mutation');
+  }
   for (const consumer of CONSUMERS) {
     let contents;
     try {
@@ -129,7 +138,7 @@ if (isMain) {
     process.exitCode = 1;
   } else {
     process.stdout.write(
-      "AI outbox contract matches every TypeScript and Python consumer.\n",
+      "AI outbox vocabulary, producer fixtures and negative structural mutations pass.\n",
     );
   }
 }

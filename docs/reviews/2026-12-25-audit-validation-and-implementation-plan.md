@@ -393,7 +393,8 @@ progress. Invalid and unproven allegations remain outside implementation scope.
 | B2 | Source fixes committed; human-runtime verification pending | Dedicated-session cancellation, conditional retirement/worklist, atomic moderation writes, versioned fingerprints, additive winner index and fenced media/privacy jobs. Isolated PostgreSQL, complete collage, workspace lint/types and consumer checks pass. |
 | B3 | Source fixes committed and pushed; human-runtime verification pending | Server pagination/cursor selection, per-entity evidence/owner counts, bounded bulk work, overlay fencing, API error/cache policy, dependency states and shared interaction lifecycles. Evidence below. |
 | B4 | Source fixes committed and pushed; linguistic/device and human-runtime proof pending | Independent native market/cache identity, market currency, truthful timezone omission, shared routing, semantic poster text and build-enforced fallback declarations. Evidence below. |
-| B5–B9 | Pending | Continue in dependency order with the existing owners and acceptance criteria above. |
+| B5 | Source fixes committed and pushed; historical baseline failures and human-runtime proof remain | Typed receipt/discriminator contracts, quote-aware SQL extraction, 28 shared policy vectors, strict custom configuration, source-aware text signals and terminal invalid-result recovery. Evidence below. |
+| B6–B9 | Pending | Continue in dependency order with the existing owners and acceptance criteria above. |
 
 ### B1 evidence
 
@@ -455,6 +456,21 @@ the owning Web consumer is updated in the same commit.
 
 B4 product commits: `55a6880d0` and `ef6a3c6e5`. Supported scopes: XREP-001,
 WEB-030/031, MOB-009 and PKG-002/003, with the linguistic-review limitation above.
+
+### B5 evidence
+
+- **17/17** root contract/browser checks pass. The existing Ajv owner now validates actual TypeScript producers, gateway fixtures bound to actual Python completion methods, compatible receipt-free events and strictly typed optional image receipts. Discriminators, enums, malformed receipts and wrong-result receipts are rejected. The CLI consumes the same structural validator and mutations. Cross-repository CI includes these owners, SQL extraction, semantic adapter vectors and the maintained policy UI.
+- **28** shared positive/negative vectors run in TypeScript and Python: disabled rules, preserved quoted literals, array indexes, strict numbers/booleans/null/missing values, negative exponents and explicit version/default/stage rejection. Existing left-associative chained-comparison semantics remain compatible. False stage continuation is explicitly unsupported rather than silently ignored. Calibrated YAML/model thresholds are unchanged.
+- Generated external and inline browser evaluators share the canonical runtime and report source. Frozen public toolkit snapshots still pass. A real Chromium UI check uploads synthetic JSON, edits actual controls and proves disabled/enabled outcomes, version retention through builder edits and visible unsupported-stage errors; its screenshot was visually reviewed under `test-results/reports/diagnostic-review/policy-semantics/browser-9OykxL/`. This is a controlled operator-tool check, not a production inference or business journey.
+- API **70/70** focused checks pass across eight files on the isolated database. Invalid inference is atomically consumed and terminal for that request, with no orphan RETRY state, automatic fresh identity or retry-budget reset. The applying outbox row becomes FAILED; the existing explicit fresh recheck remains the recovery path. Original results/evidence are retained. Receipt idempotency/rollback/claim preservation, real safety rejection and source/owner-bound MIME checks pass. The legacy strategy column follows configured compatibility policy; raw provenance explicitly names the external decision owner and prevents treating that label as the inference policy.
+- Shared/config vocabularies replace duplicated API lists and protocol literals. Unsupported report-form entity values return false without querying users; wider admin entity types remain intact. Existing slug helpers already share lookup normalization where semantics match; legacy slug creation remains distinct. Database target, intentional provider-alias boundaries, rendition recipes/versions and actual consumer parsing pass cross-language/adapter vectors.
+- Config **146/146** passes: malformed/unknown overrides fail with the configuration key only, custom rules require explicit match/value/queue, reorder/insertion cannot inherit another rule by index, new source/category overrides are honored and identical text defaults are shared. Gateway **219 passed / 1 opt-in process gate skipped**, with real isolated PostgreSQL and scoped Ruff passing. Token/phrase boundaries preserve genuine safety prohibitions, including punctuation, without matching cocktail/peacock/Unicode word interiors. Application context owns remote contact-solicitation signals; unrelated remote safety categories are retained.
+- Collage compiled validation plus explicit isolated PostgreSQL passes **153/153**, zero skips. Its first invocation omitted the DB environment and returned 97 passed/5 skipped; only the later complete invocation is the PostgreSQL evidence. Workspace typecheck/lint and API build pass. The growth guard required extracting terminal recovery into its own application seam; no cap was raised. A producer test launched during a package rebuild failed on missing dist and was rerun successfully only after the build completed.
+- Broader historical service execution is **145 passed / 3 failed**. Its focused policy suites pass **11/11** and Ruff passes. The three failures are outside the changed policy path: tests expect remote URLs enabled although checked-in base/model defaults are false, a private-host test reaches that disabled-feature gate, and a cross-app translation test searches for a removed NLLB constant. They remain visible for B9 reconciliation; assertions were not weakened or skipped. No historical worker/model, deployment, data reset, seed or recurring monitor was activated.
+
+B5 commits: product `fbc0fb968`, gateway `cf31c8d`, historical service `d5ee408`,
+collage `f0b3add`. Supported scopes: API-003/009/010/014, ROOT-003/005,
+PKG-005/006, MOD-001 and AICOL-006/007.
 
 ### Runtime and compatibility notes
 

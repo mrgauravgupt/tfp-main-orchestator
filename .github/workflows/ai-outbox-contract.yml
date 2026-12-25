@@ -41,8 +41,22 @@ jobs:
       - name: Validate the cross-repository wire contract
         run: node --test scripts/contracts/validate-ai-outbox-contract.test.mjs
       - name: Check worker integration schemas against application migrations
-        run: node scripts/contracts/worker-test-schema.mjs
+        run: |
+          node --test scripts/contracts/sql-statements.test.mjs
+          node scripts/contracts/worker-test-schema.mjs
+      - name: Verify cross-language raw policy grammar and outcomes
+        run: node --test scripts/contracts/raw-policy-parity.test.mjs
+      - name: Install pinned image adapter dependencies for semantic contracts
+        working-directory: tfp-collage-service
+        run: bash scripts/pnpm-node.sh install --frozen-lockfile
+      - name: Verify independent adapter identities and rendition recipes
+        run: node --test scripts/contracts/adapter-semantics.test.mjs
       - name: Check AI enrichment queries against application domain columns
         run: python3 -B scripts/contracts/test_ai_domain_schema.py
       - name: Check generated historical browser evaluator and compatibility
         run: node --test scripts/moderation/browser-policy-toolkit.test.mjs
+      - name: Install browser for maintained policy UI checks
+        working-directory: tfpphotographers
+        run: pnpm exec playwright install --with-deps chromium
+      - name: Verify policy editor controls preserve executable semantics
+        run: node --test scripts/moderation/browser-policy-ui.test.mjs
