@@ -395,8 +395,8 @@ progress. Invalid and unproven allegations remain outside implementation scope.
 | B4 | Source fixes committed and pushed; linguistic/device and human-runtime proof pending | Independent native market/cache identity, market currency, truthful timezone omission, shared routing, semantic poster text and build-enforced fallback declarations. Evidence below. |
 | B5 | Source fixes committed and pushed; historical baseline failures and human-runtime proof remain | Typed receipt/discriminator contracts, quote-aware SQL extraction, 28 shared policy vectors, strict custom configuration, source-aware text signals and terminal invalid-result recovery. Evidence below. |
 | B6 | Source fixes committed and pushed. Native device and signed artifact verification remain open. | Mobile behavior, API lifecycle filtering, Expo release configuration, and existing guest browse journeys. See evidence below. |
-| B7 | In progress | Adapter reliability, bounded caches, and collage geometry. |
-| B8–B9 | Pending | Continue with the owners and acceptance criteria above. |
+| B7 | Source fixes committed and pushed. Human-runtime verification remains open. | Adapter reliability, bounded caches, and collage geometry. See evidence below. |
+| B8–B9 | In progress | Maintenance and historical-service work are being validated against their owning consumers. |
 
 ### B1 evidence
 
@@ -484,6 +484,16 @@ PKG-005/006, MOD-001 and AICOL-006/007.
 
 B6 product commits: `3752183e8`, `bb89eda0e`, and `eb8c2af02`. Supported scopes:
 MOB-001–008, MOB-010/011/015/018, plus the B4 Metro adapter correction.
+
+### B7 evidence
+
+- API **33/33** in the isolated Redis selection and **51/51** in the later API and storage selection. Exactly one half-open probe runs. Calls admitted before opening cannot close the circuit. Redis increments assign a missing expiry atomically and preserve an existing expiry. Memory follows the same fixed-window semantics. Signed URL caching is bounded, and public cache keys reorder only distinct scalar paging/sort arguments.
+- Email **44/44**, storage **81/81** and edge **19/19** pass. Real sockets prove stalled email/storage transfers cancel, retry keeps the same delivery identity, and the storage copy fallback preserves metadata, content type, size and private cache policy. Local path handling checks the real root and rejects symlinks. Known private namespaces and corrupt sidecars cannot grant public visibility. Legacy public namespace compatibility is retained for absent sidecars. Workerd proves brief receipt cooldown, bounded retry and preservation of the original transfer result.
+- Gateway **225 passed and 1 opt-in process gate skipped**, with isolated PostgreSQL and scoped Ruff. Both audit scripts submit actual prepared bytes and media type through the existing provider protocol. A response beyond the byte limit is terminal, malformed response data remains retryable, and existing authentication/status failure categories are preserved. Preload uses the resolved service instances and fails on false readiness. SQLite adds the expiry index in place. Query plans and reopen tests prove the indexed path while preserving rows and the configured TTL.
+- Collage **154/154** including isolated PostgreSQL, with valid output for two through five extreme-aspect sources and a typed error for an impossible canvas. Worker database waits are bounded. Workspace types, lint and browser E2E TypeScript pass. Dry-run edge build passed. Existing data and reports were preserved.
+
+B7 commits: product `d902dcb33` and `c7b19439b`, gateway `2f9f207`, and collage
+`d73c8fd`. Supported scopes: API-011/017, PKG-009/010, WEB-034, AICOL-004/005/008/009/010.
 
 ### Runtime and compatibility notes
 
