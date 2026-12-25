@@ -391,7 +391,8 @@ progress. Invalid and unproven allegations remain outside implementation scope.
 | --- | --- | --- |
 | B1 | Source fixes committed and pushed; human-runtime verification pending | Configuration, literal env/SSH target, private deployment staging, migration argv/grants, QA file containment/streaming, proxy/body/transfer bounds, test headers, dotted routes/HEAD and parser encapsulation. Focused and broad checks below. Actual preserved-state human journeys remain pending. |
 | B2 | Source fixes committed; human-runtime verification pending | Dedicated-session cancellation, conditional retirement/worklist, atomic moderation writes, versioned fingerprints, additive winner index and fenced media/privacy jobs. Isolated PostgreSQL, complete collage, workspace lint/types and consumer checks pass. |
-| B3–B9 | Pending | Continue in dependency order with the existing owners and acceptance criteria above. |
+| B3 | Source fixes committed and pushed; human-runtime verification pending | Server pagination/cursor selection, per-entity evidence/owner counts, bounded bulk work, overlay fencing, API error/cache policy, dependency states and shared interaction lifecycles. Evidence below. |
+| B4–B9 | Pending | Continue in dependency order with the existing owners and acceptance criteria above. |
 
 ### B1 evidence
 
@@ -425,6 +426,23 @@ B2 product commits: `1a46db6f3` (sessions/index/runner ownership), `818c3c95e`
 Collage: `291d9ba`. These implement API-002/008, PKG-008 and AICOL-003's supported
 scope. The existing void queue interface remains unchanged; no stale-claim result
 was added without a consumer contract.
+
+### B3 evidence
+
+- API/admin selection: **194/194** checks across 22 files pass. The isolated PostgreSQL fixture covers sparse forward/backward derived filtering, global display-label ordering, distinct bounded recheck windows, skewed image/text evidence and an owner with **5,002** images. A further real Fastify encapsulation-order check passes with the production cache-hook registration order.
+- Base list filters retain numeric pages and exact totals. Derived report filters explicitly return cursor mode, unknown total (`null`), at most **100** scanned rows and bounded returned results; continuation is never silently truncated or presented as an exact count. SSR and controls consume that contract. A numeric derived page without its cursor fails clearly instead of silently repeating page one. Public/private authentication and admin/MFA admission are retained.
+- Recheck requests admit **1–50** targets per batch and expose continuation and partial failures. The browser continues explicit windows, prevents overlapping clicks and stops on an error. Distinct operator rate-limit groups retain each operation's existing effective maximum/window; no environment allowance was lowered. Raw request bodies and item errors are absent from that bulk error log.
+- The final combined controlled browser selection passes **86/86** across eight files in Chromium/Firefox: delayed overlay selection/action ownership, server pagination/history/filter reset, bulk continuation, one focus trap per open lifecycle, preview URL replacement/load/error/disposal, opposing RSVP clicks, timezone-midnight date checks and uploads. These use real browser/HTTP boundaries with controlled inputs, not authenticated business/persistence/provider evidence.
+- Full Web unit suite: **1,270/1,270**, 159 files. Full workspace types and lint pass with 0 Web errors/warnings (53 existing hints); Web build, E2E TypeScript and all **91** strict-human guard tests pass. The registry remains 249 cases. No ordinary human case was added, skipped or weakened.
+- The first browser invocation accidentally admitted the full browser glob through a literal `--`; it was stopped and the explicit selection rerun. Its two original fixture failures remain preserved. Fixture repairs retain the current resource-format allowlist and bundle real client dependencies. A separate upload import-map omission caused setup failures before transfer; correcting the map restores the intended test path.
+- Upload tests caught an introduced timeout-fallback regression. It was corrected before closure: client timeout/abort and unknown completion never initiate another upload. The complete **52/52** upload selection then passes, including permanent 400/403, real stalled sockets, transient failures and exact transfer counts.
+- The report-list SQL selection seam was extracted because of the existing growth guard; the original query owner's cap was tightened from 1,020 to 970 lines after shrinking it. No guard was relaxed. No application database/media/profile, provider policy or deployment was changed.
+
+B3 product commits: `50a73a113`, `180fb9f66`, `63df83692`, `c5c2319c2`,
+`13d6b7ada`, `e45efef7e`. Supported scopes: WEB-004/005/006/009/010/011/015/016/
+017/023/024/028 and API-001/004/005/007/012. External callers of the previously
+unbounded derived-report endpoint must adopt its explicit cursor response;
+the owning Web consumer is updated in the same commit.
 
 ### Runtime and compatibility notes
 
