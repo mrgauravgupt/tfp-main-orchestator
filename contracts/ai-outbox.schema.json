@@ -29,6 +29,10 @@
       "type": "string",
       "minLength": 1
     },
+    "localeCode": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,8}(?:[-_][A-Za-z0-9]{1,8})*$"
+    },
     "imageModerationRequest": {
       "type": "object",
       "required": [
@@ -50,6 +54,16 @@
         "uploadId": {
           "$ref": "#/$defs/nonEmptyString"
         },
+        "sourceEntityType": {
+          "anyOf": [
+            { "$ref": "#/$defs/entityModerationRequest/properties/sourceEntityType" },
+            { "const": "MESSAGE" }
+          ]
+        },
+        "sourceEntityId": { "$ref": "#/$defs/nonEmptyString" },
+        "ipAddress": { "type": "string" },
+        "deviceFingerprint": { "type": "string" },
+        "forcedOutcome": { "enum": ["APPROVED", "FLAGGED", "REJECTED"] },
         "sourceType": {
           "enum": [
             "UPLOAD_AVATAR",
@@ -67,7 +81,7 @@
           ]
         }
       },
-      "additionalProperties": true,
+      "additionalProperties": false,
       "not": {
         "required": [
           "jobType"
@@ -114,7 +128,7 @@
           "$ref": "#/$defs/nonEmptyString"
         }
       },
-      "additionalProperties": true
+      "additionalProperties": false
     },
     "translationRequest": {
       "type": "object",
@@ -148,17 +162,18 @@
           "minimum": 0
         },
         "sourceLocale": {
-          "$ref": "#/$defs/nonEmptyString"
+          "$ref": "#/$defs/localeCode"
         },
+        "tier": { "enum": ["primary", "fanout"] },
         "targetLocales": {
           "type": "array",
           "items": {
-            "$ref": "#/$defs/nonEmptyString"
+            "$ref": "#/$defs/localeCode"
           },
           "uniqueItems": true
         }
       },
-      "additionalProperties": true
+      "additionalProperties": false
     },
     "textModerationResult": {
       "type": "object",
@@ -188,7 +203,8 @@
           ]
         },
         "field": {
-          "$ref": "#/$defs/nonEmptyString"
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
         },
         "value": {
           "type": [
@@ -235,13 +251,14 @@
           ]
         },
         "targetLocale": {
-          "$ref": "#/$defs/nonEmptyString"
+          "$ref": "#/$defs/localeCode"
         },
         "translatedText": {
           "type": "string"
         },
         "model": {
-          "$ref": "#/$defs/nonEmptyString"
+          "type": "string",
+          "pattern": "^\\S+$"
         },
         "latencyMs": {
           "type": "number",

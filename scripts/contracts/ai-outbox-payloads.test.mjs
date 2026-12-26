@@ -1,14 +1,25 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { applicationOutboxRequests, pythonOutboxResults } from './ai-outbox-producers.mjs';
-import { compileAiOutboxValidator, invalidAiOutboxEnvelopes } from './ai-outbox-validator.mjs';
+import { aiOutboxSchema, compileAiOutboxValidator, invalidAiOutboxEnvelopes } from './ai-outbox-validator.mjs';
 
 const validate = compileAiOutboxValidator();
 
 test('actual application producers and correlated result envelopes satisfy the wire schema', () => {
   const requests = applicationOutboxRequests();
+  const { imageModerationRequest, entityModerationRequest, translationRequest } = aiOutboxSchema.$defs;
+  for (const [key, definition] of [
+    ['sourceType', imageModerationRequest],
+    ['sourceEntityType', entityModerationRequest],
+    ['entityType', translationRequest],
+  ]) {
+    const covered = requests.filter(({ payload }) => definition.properties.jobType?.const === payload.jobType)
+      .map(({ payload }) => payload[key]);
+    assert.deepEqual(new Set(covered), new Set(definition.properties[key].enum));
+  }
   for (const request of requests) {
     assert.equal(validate(request), true, JSON.stringify(validate.errors));
+    assert.equal(validate({ ...request, payload: { ...request.payload, unexpected: true } }), false);
     const isTranslation = request.eventName === 'process_translation';
     const result = {
       eventName: isTranslation ? 'apply_ai_translation_result' : 'apply_ai_moderation_result',

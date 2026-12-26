@@ -22,6 +22,7 @@ Useful environment overrides:
   OCI_COMPARTMENT_ID, OCI_AVAILABILITY_DOMAIN, OCI_SUBNET_ID, OCI_IMAGE_ID
   OCI_SSH_PUBLIC_KEY_FILE, OCI_RETRY_SLEEP_SECONDS, OCI_MAX_ATTEMPTS
   OCI_OCPUS, OCI_MEMORY_GBS, OCI_REGION
+  OCI_MANAGED_BY (default: codex), OCI_ACQUISITION_PURPOSE (default: tfp-a1-free-acquisition)
 
 Safety:
   By default this script refuses requests above 2 OCPU or 12 GB RAM. Set
@@ -72,6 +73,13 @@ while [[ $# -gt 0 ]]; do
 done
 
 OCI_REGION="${OCI_REGION:-ap-mumbai-1}"
+OCI_MANAGED_BY="${OCI_MANAGED_BY:-codex}"
+OCI_ACQUISITION_PURPOSE="${OCI_ACQUISITION_PURPOSE:-tfp-a1-free-acquisition}"
+if [[ ! "$OCI_MANAGED_BY" =~ ^[a-zA-Z0-9._:-]{1,128}$ || ! "$OCI_ACQUISITION_PURPOSE" =~ ^[a-zA-Z0-9._:-]{1,128}$ ]]; then
+  echo 'Invalid acquisition tag. Use a short identifier for OCI_MANAGED_BY and OCI_ACQUISITION_PURPOSE.' >&2
+  exit 1
+fi
+export OCI_MANAGED_BY OCI_ACQUISITION_PURPOSE
 : "${OCI_COMPARTMENT_ID:?Set OCI_COMPARTMENT_ID for the selected target}"
 : "${OCI_SUBNET_ID:?Set OCI_SUBNET_ID for the selected target}"
 : "${OCI_AVAILABILITY_DOMAIN:?Set OCI_AVAILABILITY_DOMAIN for the selected target}"
@@ -206,7 +214,7 @@ while true; do
       --subnet-id "$OCI_SUBNET_ID" \
       --assign-public-ip true \
       --metadata "file://$metadata_file" \
-      --freeform-tags '{"managed_by":"codex","purpose":"tfp-a1-free-acquisition"}' \
+      --freeform-tags "{\"managed_by\":\"$OCI_MANAGED_BY\",\"purpose\":\"$OCI_ACQUISITION_PURPOSE\"}" \
       --query 'data.{id:id,name:"display-name",state:"lifecycle-state",shape:shape,ocpus:"shape-config".ocpus,memory:"shape-config"."memory-in-gbs"}' \
       --output json 2>&1
   )"

@@ -105,7 +105,12 @@ export async function validateAiOutboxContract() {
   const errors = validateContractShape(schema);
   const validate = compileAiOutboxValidator(schema);
   for (const envelope of [...applicationOutboxRequests(), ...pythonOutboxResults()]) {
-    if (!validate(envelope)) errors.push('AI outbox producer does not satisfy its structural contract');
+    if (!validate(envelope)) {
+      // Never log request values, private media paths or user content.
+      const violations = validate.errors.map(({ instancePath, schemaPath, keyword }) =>
+        [instancePath || '/', schemaPath, keyword].join(' '));
+      errors.push(`AI outbox producer does not satisfy its structural contract: ${violations.join(', ')}`);
+    }
   }
   for (const envelope of invalidAiOutboxEnvelopes()) {
     if (validate(envelope)) errors.push('AI outbox contract admits a forbidden structural mutation');
