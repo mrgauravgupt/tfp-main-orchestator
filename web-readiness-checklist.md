@@ -1,5 +1,37 @@
 # ✅ TFP Web — readiness and pending verification checklist
 
+## GlamCollab UAT repair candidate — 2 January 2027
+
+**Not yet a go-live certificate.** The original 42-item audit remains intact;
+implementation status, source evidence and marked screenshots are in
+[the fix review](qa/uat-review-2027-01-02/fixes/review.html) and
+[the issue matrix](qa/uat-review-2027-01-02/fixes/REVIEW.md).
+
+Confirmed code gaps now include safe/nonempty profile inputs, required/reset report
+reasons, Settings/Messages navigation, private Follow/Save, entry text edit/withdraw,
+workflow-aware status, contextual notices and persisted AI declarations, localized
+referrals/time, Hindi UI, consistent counts, delete feedback and actual portfolio
+upload progress. The five direct social destinations are operator-confirmed; the
+separate Website icon was explicitly declined. Preserve existing attempts,
+moderation, legal holds, private sources, OTP/MFA and exact test assertions.
+
+Approved legal operator details will be supplied later. The original unavailable
+UAT media card, native GPS/reverse lookup, final deployed SEO/signed-in journeys
+and exact TEST-content cleanup still need actual closure. The local QA account
+policy acceptance is authorized; browser access became unavailable before completion.
+No UAT/production deployment or reset was run. Historical December run states
+below must not be read as the current repair's all-pass evidence.
+
+Product candidate: `f419ef0b9`. Apply the additive
+`20270102130000_member_library` migration before activating its API/worker.
+Web 1,282, shared 333, i18n 342 and focused API 123 checks pass; the account-erasure
+subset passes 10 separately (overlapping checks are not added to the API total).
+Controlled browser coverage passes 102 portfolio/layout, 24 report/collection/
+footer/auth and 2 anonymous-report checks. Build/types/lint, 47 architecture
+checks and 91 strict-human guards pass. These results do not certify full human
+journeys, deployed UAT media, device GPS or production launch.
+
+
 ## Shared cache ready in source; preserved UAT reruns still active — 15 December 2026
 
 - Configurable90-day gateway cache is merged/pushed: AI09290c3, productaeaf702e3,
